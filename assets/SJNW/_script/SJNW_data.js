@@ -131,10 +131,11 @@ var exp_SJNW_data = function () {
           score: i.base,
           double: i.mul
         };
-        if (typeof gConfig !== "undefined" && gConfig.unlimitedGold) {
+                if (typeof gConfig !== "undefined" && gConfig.unlimitedGold) {
+          var self = this;
           var bet = e;
           var mulTbl = $SJNW_config.SJNW_config.item_mul;
-          var wts = [[8, 14], [7, 13], [6, 12], [5, 9], [4, 7], [3, 5], [2, 4], [0, 3], [1, 2]];
+          var wts = [[8, 14], [7, 13], [6, 12], [5, 9], [4, 7], [3, 5], [2, 4], [0, 3], [1, 8]];
           var wsum = 0, wi;
           for (wi = 0; wi < wts.length; wi++) wsum += wts[wi][1];
           var rndSym = function () {
@@ -142,32 +143,89 @@ var exp_SJNW_data = function () {
             for (var i2 = 0; i2 < wts.length; i2++) { x -= wts[i2][1]; if (x < 0) return wts[i2][0]; }
             return 8;
           };
-          var reels = [], c, k;
-          for (c = 0; c < 5; c++) { var col = []; for (k = 0; k < 4; k++) col.push(rndSym()); reels.push(col); }
-          var totalWays = 0;
-          for (var sym = 2; sym <= 8; sym++) {
-            var cnts = [];
-            for (c = 0; c < 5; c++) {
-              var cnt = 0;
-              for (k = 0; k < 3; k++) { var v = reels[c][k]; if (v === sym || v === 0) cnt++; }
-              if (cnt === 0) break;
-              cnts.push(cnt);
+          var makeGrid = function () {
+            var g = [], c, kk;
+            for (c = 0; c < 5; c++) { var col = []; for (kk = 0; kk < 4; kk++) col.push(rndSym()); g.push(col); }
+            return g;
+          };
+          var evalWays = function (g) {
+            var cells = [], amount = 0;
+            for (var sym = 2; sym <= 8; sym++) {
+              var cnts = [];
+              for (var c = 0; c < 5; c++) {
+                var cnt = 0;
+                for (var rr = 0; rr < 3; rr++) { var v = g[c][rr]; if (v === sym || v === 0) cnt++; }
+                if (cnt === 0) break;
+                cnts.push(cnt);
+              }
+              if (cnts.length >= 3) {
+                var ways = 1;
+                for (var ci = 0; ci < cnts.length; ci++) ways *= cnts[ci];
+                amount += (mulTbl[sym][cnts.length] || 0) * ways;
+                for (var c2 = 0; c2 < cnts.length; c2++)
+                  for (var r2 = 0; r2 < 3; r2++) {
+                    var v2 = g[c2][r2];
+                    if (v2 === sym || v2 === 0) cells.push([c2, r2]);
+                  }
+              }
             }
-            if (cnts.length >= 3) {
-              var ways = 1;
-              for (var ci = 0; ci < cnts.length; ci++) ways *= cnts[ci];
-              totalWays += (mulTbl[sym][cnts.length] || 0) * ways;
+            var seen = {}, uniq = [];
+            for (var q = 0; q < cells.length; q++) { var key = cells[q][0] + "_" + cells[q][1]; if (!seen[key]) { seen[key] = 1; uniq.push(cells[q]); } }
+            return { amount: amount, cells: uniq };
+          };
+          var L = self._local;
+          if (!L) L = self._local = { freeLeft: 0, inFree: false };
+          var isFreeSpin = L.inFree;
+          var mulArr = isFreeSpin ? (self.stageConfig[self.satgeSel] || [1, 2, 3, 5]) : [1, 2, 3, 5];
+          var mulIdx = 0;
+          var steps = [], scores = [], diss = [], totalWin = 0, guard = 0;
+          var grid = makeGrid();
+          var scCount = 0;
+          for (var cc = 0; cc < 5; cc++) for (var rr2 = 0; rr2 < 3; rr2++) if (grid[cc][rr2] === 1) scCount++;
+          var triggerFree = !isFreeSpin && scCount >= 3;
+          while (true) {
+            var ev = evalWays(grid);
+            steps.push(grid);
+            if (ev.cells.length > 0 && guard < 6) {
+              var m = mulArr[Math.min(mulIdx, mulArr.length - 1)];
+              var w = Math.round(ev.amount * bet / 30 * m);
+              scores.push(w); totalWin += w;
+              var pos = [];
+              for (var pi = 0; pi < ev.cells.length; pi++) pos.push(ev.cells[pi][0] * 10 + ev.cells[pi][1]);
+              diss.push(pos);
+              mulIdx++; guard++;
+              grid = makeGrid();
+            } else {
+              scores.push(0);
+              break;
             }
           }
-          var win = Math.round(totalWays * bet / 30);
+          var freeVal = 0, getfreeVal = 0;
+          if (isFreeSpin) {
+            freeVal = L.freeLeft;
+            if (L.freeLeft <= 0) L.inFree = false; else L.freeLeft--;
+          } else if (triggerFree) {
+            getfreeVal = 1;
+          }
+          if (L.balance == null) {
+            L.balance = 200;
+            try { if (typeof gPlayer != "undefined" && gPlayer.getInfo) { var gg = Number(gPlayer.getInfo("gold")); if (gg > 0) L.balance = gg; } } catch (e9) {}
+          }
+          if (!isFreeSpin) {
+            if (L.balance < bet) L.balance = 200;
+            L.balance -= bet;
+          }
+          L.balance += totalWin;
+          var disArr = diss.slice();
+          disArr.push([]);
           var localData = {
-            map: [reels],
-            disappear: [],
-            score: [win],
-            free: 0,
-            getfree: 0,
-            user_gold: 999999999,
-            all_score: win,
+            map: steps,
+            disappear: disArr,
+            score: scores,
+            free: freeVal,
+            getfree: getfreeVal,
+            user_gold: L.balance,
+            all_score: totalWin,
             all_free: 0
           };
           setTimeout(function () {
@@ -175,6 +233,7 @@ var exp_SJNW_data = function () {
           }, 250);
           return [2];
         }
+
         return [2, gNetWork.send($SJNW_config.SJNW_config.msg.start, l)];
       });
     });
@@ -193,6 +252,16 @@ var exp_SJNW_data = function () {
         break;
       case 3:
         i = 5;
+    }
+    if (typeof gConfig !== "undefined" && gConfig.unlimitedGold) {
+      var fsSelf = this;
+      if (!this._local) this._local = { freeLeft: 0, inFree: false };
+      this._local.inFree = true;
+      this._local.freeLeft = i - 1;
+      setTimeout(function () {
+        fsSelf.freeSelectCB_ok && fsSelf.freeSelectCB_ok(i);
+      }, 300);
+      return;
     }
     gNetWork.send($SJNW_config.SJNW_config.msg.select, {
       circle: i

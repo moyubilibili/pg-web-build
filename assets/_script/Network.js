@@ -186,7 +186,6 @@ var exp_NetWork = function () {
       } else if (n == t.ENTER_ROOM) {
         gPlayer.setInfo("rid", e.data.rid);
       } else if (n == t.ROOM_INFO) {
-        if (typeof gConfig !== "undefined" && gConfig.unlimitedGold) { e.data.gold = 999999999; }
         gPlayer.setInfo("roomInfo", e.data);
       } else if (n == t.GAME_HOT) {
         gPlayer.setHotGame(e.data.gtypes);

@@ -244,7 +244,7 @@ var exp_SJNW_main = function (e) {
   };
   _ctor.prototype.updateUserInfo = function (e) {
     console.log("更新玩家信息", e);
-    this.myGold = gConfig.unlimitedGold ? 999999999 : e.gold;
+    this.myGold = e.gold;
     this.setGoldNum(c.bag, this.myGold);
   };
   _ctor.prototype.initBetPanel = function () {
@@ -255,7 +255,7 @@ var exp_SJNW_main = function (e) {
       e.curGameState = s.ready;
       e.curBet = e.preData.curgrade * e.preData.curdouble * e.preData.base_arr[0];
       e.setGoldNum(c.bet, e.curBet);
-      e.myGold = gConfig.unlimitedGold ? 999999999 : e.preData.gold;
+      e.myGold = e.preData.gold;
       e.setGoldNum(c.bag, e.myGold);
       if (e.preData.free) {
         e.freeTotalGet = e.preData.all_score;
@@ -398,7 +398,7 @@ var exp_SJNW_main = function (e) {
                 return n = function () {
                   l.curGameState = s.roll;
                   if (!l.isFree) {
-                    l.myGold = gConfig.unlimitedGold ? 999999999 : l.myGold - l.curBet;
+                    l.myGold = l.myGold - l.curBet;
                     l.setGoldNum(c.bag, l.myGold);
                   }
                   var e = l.isSpeed && !l.isFree ? 0 : .15;
@@ -1271,8 +1271,8 @@ var exp_SJNW_main = function (e) {
         }
       }
     };
-    this.myGold = gConfig.unlimitedGold ? 999999999 : this.testServer.curResult.user_gold;
-    this.setGoldNum(c.bag, gConfig.unlimitedGold ? 999999999 : this.testServer.curResult.user_gold);
+    this.myGold = this.testServer.curResult.user_gold;
+    this.setGoldNum(c.bag, this.testServer.curResult.user_gold);
     var i = this.testServer.curResult;
     var n = 0;
     if (this.isFree && i.free > this.freeCount) {
