@@ -133,13 +133,33 @@ var exp_SJNW_data = function () {
         };
         if (typeof gConfig !== "undefined" && gConfig.unlimitedGold) {
           var bet = e;
-          var win = Math.max(1, Math.round(bet * 8));
-          var reels = [];
-          for (var r0 = 0; r0 < 5; r0++) {
-            var col = [];
-            for (var r1 = 0; r1 < 4; r1++) { col.push(r0 < 3 ? 2 : 7); }
-            reels.push(col);
+          var mulTbl = $SJNW_config.SJNW_config.item_mul;
+          var wts = [[8, 14], [7, 13], [6, 12], [5, 9], [4, 7], [3, 5], [2, 4], [0, 3], [1, 2]];
+          var wsum = 0, wi;
+          for (wi = 0; wi < wts.length; wi++) wsum += wts[wi][1];
+          var rndSym = function () {
+            var x = Math.random() * wsum;
+            for (var i2 = 0; i2 < wts.length; i2++) { x -= wts[i2][1]; if (x < 0) return wts[i2][0]; }
+            return 8;
+          };
+          var reels = [], c, k;
+          for (c = 0; c < 5; c++) { var col = []; for (k = 0; k < 4; k++) col.push(rndSym()); reels.push(col); }
+          var totalWays = 0;
+          for (var sym = 2; sym <= 8; sym++) {
+            var cnts = [];
+            for (c = 0; c < 5; c++) {
+              var cnt = 0;
+              for (k = 0; k < 3; k++) { var v = reels[c][k]; if (v === sym || v === 0) cnt++; }
+              if (cnt === 0) break;
+              cnts.push(cnt);
+            }
+            if (cnts.length >= 3) {
+              var ways = 1;
+              for (var ci = 0; ci < cnts.length; ci++) ways *= cnts[ci];
+              totalWays += (mulTbl[sym][cnts.length] || 0) * ways;
+            }
           }
+          var win = Math.round(totalWays * bet / 30);
           var localData = {
             map: [reels],
             disappear: [],
@@ -152,7 +172,7 @@ var exp_SJNW_data = function () {
           };
           setTimeout(function () {
             gEvent.emit($SJNW_config.SJNW_config.msg.start, { status: 1, data: localData });
-          }, 350);
+          }, 250);
           return [2];
         }
         return [2, gNetWork.send($SJNW_config.SJNW_config.msg.start, l)];
