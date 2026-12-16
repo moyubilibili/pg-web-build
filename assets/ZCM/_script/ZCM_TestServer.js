@@ -203,6 +203,89 @@ var exp_ZCM_TestServer = function () {
           score: o.base,
           double: o.mul
         };
+        if (typeof gConfig !== "undefined" && gConfig.unlimitedGold) {
+          var self = this;
+          var cfg = $ZCM_config.ZCM_config;
+          var bet = e;
+          var it = cfg.item_type;
+          var mt = cfg.item_mul;
+          var W = cfg.w, H = cfg.h;
+          var L = self._local;
+          if (!L) L = self._local = { freeLeft: 0, inFree: false };
+          var isFree = L.inFree;
+          var wildSym = it.baida, scatterSym = it.free;
+          var paySyms = [];
+          for (var pk in mt) { var pkn = Number(pk); if (pkn !== wildSym && pkn !== scatterSym) paySyms.push(pkn); }
+          paySyms.sort(function (a, b) {
+            var ma = 0, mb = 0;
+            for (var k in mt[a]) ma = Math.max(ma, mt[a][k]);
+            for (var k2 in mt[b]) mb = Math.max(mb, mt[b][k2]);
+            return mb - ma;
+          });
+          var wts = [];
+          for (var wi = 0; wi < paySyms.length; wi++) wts.push([paySyms[wi], Math.max(3, 10 - wi)]);
+          wts.push([wildSym, 2]);
+          wts.push([scatterSym, 6]);
+          var wsum = 0;
+          for (wi = 0; wi < wts.length; wi++) wsum += wts[wi][1];
+          var rndSym = function () {
+            var x = Math.random() * wsum;
+            for (var i2 = 0; i2 < wts.length; i2++) { x -= wts[i2][1]; if (x < 0) return wts[i2][0]; }
+            return paySyms[0];
+          };
+          var heights = [];
+          for (var hh = 0; hh < W; hh++) heights.push(H + ((hh === 0 || hh === W - 1) ? 0 : 1));
+          var map = [], c, r;
+          for (c = 0; c < W; c++) { var col = []; for (r = 0; r < heights[c]; r++) col.push(rndSym()); map.push(col); }
+          var amount = 0;
+          for (var qi = 0; qi < paySyms.length; qi++) {
+            var sym = paySyms[qi], cnts = [];
+            for (c = 0; c < W; c++) {
+              var cnt = 0;
+              for (r = 0; r < map[c].length; r++) { var v = map[c][r]; if (v === sym || v === wildSym) cnt++; }
+              if (cnt === 0) break;
+              cnts.push(cnt);
+            }
+            if (cnts.length >= 3) {
+              var ways = 1;
+              for (var ci = 0; ci < cnts.length; ci++) ways *= cnts[ci];
+              amount += (mt[sym][cnts.length] || 0) * ways;
+            }
+          }
+          var totalWin = Math.round(amount * bet / 10);
+          var scCount = 0;
+          for (c = 0; c < W; c++) for (r = 0; r < map[c].length; r++) if (map[c][r] === scatterSym) scCount++;
+          var freeVal = 0;
+          if (isFree) {
+            if (L.freeLeft <= 0) L.inFree = false; else L.freeLeft--;
+          } else if (scCount >= 3) {
+            freeVal = 10;
+            L.inFree = true;
+            L.freeLeft = 9;
+          }
+          if (L.balance == null) {
+            L.balance = 200;
+            try { if (typeof gPlayer != "undefined" && gPlayer.getInfo) { var gg = Number(gPlayer.getInfo("gold")); if (gg > 0) L.balance = gg; } } catch (e9) {}
+          }
+          if (!isFree) {
+            if (L.balance < bet) L.balance = 200;
+            L.balance -= bet;
+          }
+          L.balance += totalWin;
+          var localData = {
+            map: [map],
+            score: [totalWin],
+            free: freeVal,
+            getfree: 0,
+            user_gold: L.balance,
+            all_score: totalWin,
+            all_free: 0
+          };
+          setTimeout(function () {
+            gEvent.emit(cfg.msg.start, { status: 1, data: localData });
+          }, 250);
+          return [2];
+        }
         return [2, gNetWork.send($ZCM_config.ZCM_config.msg.start, c)];
       });
     });
