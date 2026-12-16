@@ -92,6 +92,73 @@ var exp_HHSC_TestServer = function () {
           score: o.base,
           double: o.mul
         };
+        if (typeof gConfig !== "undefined" && gConfig.unlimitedGold) {
+          var self = this;
+          var cfg = $HHSC_config.HHSC_config;
+          var bet = e;
+          var it = cfg.item_type;
+          var mt = cfg.item_mul;
+          var W = cfg.w, H = cfg.h;
+          var L = self._local;
+          if (!L) L = self._local = {};
+          var wildSym = it.baida;
+          var paySyms = [];
+          for (var pk in mt) { if (Number(pk) !== wildSym) paySyms.push(Number(pk)); }
+          paySyms.sort(function (a, b) { return (mt[b][3] || 0) - (mt[a][3] || 0); });
+          var wts = [];
+          for (var wi = 0; wi < paySyms.length; wi++) wts.push([paySyms[wi], Math.max(3, 10 - wi)]);
+          wts.push([wildSym, 2]);
+          var wsum = 0;
+          for (wi = 0; wi < wts.length; wi++) wsum += wts[wi][1];
+          var rndSym = function () {
+            var x = Math.random() * wsum;
+            for (var i2 = 0; i2 < wts.length; i2++) { x -= wts[i2][1]; if (x < 0) return wts[i2][0]; }
+            return paySyms[0];
+          };
+          var map = [], c, r;
+          for (c = 0; c < W; c++) { var col = []; for (r = 0; r < H; r++) col.push(rndSym()); map.push(col); }
+          var lines = cfg.line || [];
+          var lineWin = {}, totalWin = 0;
+          for (var li = 0; li < lines.length; li++) {
+            var ln = lines[li];
+            var best = 0, allWild = true;
+            for (var si = 0; si < paySyms.length; si++) {
+              var s = paySyms[si], ok = true;
+              for (c = 0; c < W; c++) {
+                var v = map[c][ln[c] - 1];
+                if (v !== s && v !== wildSym) { ok = false; break; }
+              }
+              if (ok && (mt[s][3] || 0) > best) best = mt[s][3] || 0;
+            }
+            for (c = 0; c < W; c++) { if (map[c][ln[c] - 1] !== wildSym) { allWild = false; break; } }
+            if (allWild && (mt[wildSym][3] || 0) > best) best = mt[wildSym][3] || 0;
+            if (best > 0) {
+              var w = Math.round(best * bet / 10);
+              lineWin[li] = w;
+              totalWin += w;
+            }
+          }
+          if (L.balance == null) {
+            L.balance = 200;
+            try { if (typeof gPlayer != "undefined" && gPlayer.getInfo) { var gg = Number(gPlayer.getInfo("gold")); if (gg > 0) L.balance = gg; } } catch (e9) {}
+          }
+          if (L.balance < bet) L.balance = 200;
+          L.balance -= bet;
+          L.balance += totalWin;
+          var localData = {
+            map: map,
+            win: totalWin,
+            line: lineWin,
+            is_all: false,
+            is_fu: false,
+            user_gold: L.balance,
+            all_score: totalWin
+          };
+          setTimeout(function () {
+            gEvent.emit(cfg.msg.start, { status: 1, data: localData });
+          }, 250);
+          return [2];
+        }
         return [2, gNetWork.send($HHSC_config.HHSC_config.msg.start, c)];
       });
     });
