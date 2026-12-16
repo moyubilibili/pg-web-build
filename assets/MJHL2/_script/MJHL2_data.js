@@ -119,6 +119,124 @@ var exp_MJHL2_data = function () {
           score: i.base,
           double: i.mul
         };
+        if (typeof gConfig !== "undefined" && gConfig.unlimitedGold) {
+          var self = this;
+          var cfg = $MJHL2_config.MJHL2_config;
+          var bet = e;
+          var it = cfg.item_type;
+          var mulTbl = cfg.item_mul;
+          var wildSym = it.baida;
+          var freeSym = it.free;
+          var W = cfg.w, H = cfg.h;
+          var L = self._local;
+          if (!L) L = self._local = { freeLeft: 0, inFree: false };
+          var isFree = L.inFree;
+          var mulArr = isFree ? self.freeMul : self.normalMul;
+          var paySyms = Object.keys(mulTbl).map(Number);
+          var wts = [];
+          paySyms.sort(function (a, b) {
+            var ma = 0, mb = 0;
+            for (var k in mulTbl[a]) ma = Math.max(ma, mulTbl[a][k]);
+            for (var k2 in mulTbl[b]) mb = Math.max(mb, mulTbl[b][k2]);
+            return mb - ma;
+          });
+          for (var wi = 0; wi < paySyms.length; wi++) wts.push([paySyms[wi], Math.max(3, 10 - wi)]);
+          wts.push([wildSym, 3]);
+          wts.push([freeSym, 8]);
+          var wsum = 0;
+          for (wi = 0; wi < wts.length; wi++) wsum += wts[wi][1];
+          var rndSym = function () {
+            var x = Math.random() * wsum;
+            for (var i2 = 0; i2 < wts.length; i2++) { x -= wts[i2][1]; if (x < 0) return wts[i2][0]; }
+            return paySyms[0];
+          };
+          var makeGrid = function () {
+            var g = [], c, kk;
+            for (c = 0; c < W; c++) { var col = []; for (kk = 0; kk < H + 1; kk++) col.push(rndSym()); g.push(col); }
+            return g;
+          };
+          var evalWays = function (g) {
+            var cells = [], amount = 0;
+            for (var qi = 0; qi < paySyms.length; qi++) {
+              var sym = paySyms[qi];
+              var cnts = [];
+              for (var c = 0; c < W; c++) {
+                var cnt = 0;
+                for (var rr = 0; rr < H; rr++) { var v = g[c][rr]; if (v === sym || v === wildSym) cnt++; }
+                if (cnt === 0) break;
+                cnts.push(cnt);
+              }
+              if (cnts.length >= 3) {
+                var ways = 1;
+                for (var ci = 0; ci < cnts.length; ci++) ways *= cnts[ci];
+                amount += (mulTbl[sym][cnts.length] || 0) * ways;
+                for (var c2 = 0; c2 < cnts.length; c2++) for (var r2 = 0; r2 < H; r2++) {
+                  var v2 = g[c2][r2];
+                  if (v2 === sym || v2 === wildSym) cells.push([c2, r2]);
+                }
+              }
+            }
+            var seen = {}, uniq = [];
+            for (var q = 0; q < cells.length; q++) { var key = cells[q][0] + "_" + cells[q][1]; if (!seen[key]) { seen[key] = 1; uniq.push(cells[q]); } }
+            return { amount: amount, cells: uniq };
+          };
+          var steps = [], scores = [], diss = [], totalWin = 0, mulIdx = 0, guard = 0;
+          var grid = makeGrid();
+          var scCount = 0;
+          for (var cc2 = 0; cc2 < W; cc2++) for (var rr2 = 0; rr2 < H; rr2++) if (grid[cc2][rr2] === freeSym) scCount++;
+          var triggerFree = !isFree && scCount >= 3;
+          while (true) {
+            var ev = evalWays(grid);
+            steps.push(grid);
+            if (ev.cells.length > 0 && guard < 6) {
+              var m = mulArr[Math.min(mulIdx, mulArr.length - 1)];
+              var w = Math.round(ev.amount * bet / 10 * m);
+              scores.push(w); totalWin += w;
+              var pos = [];
+              for (var pi = 0; pi < ev.cells.length; pi++) pos.push(ev.cells[pi][0] * 10 + ev.cells[pi][1]);
+              diss.push(pos);
+              mulIdx++; guard++;
+              grid = makeGrid();
+            } else {
+              scores.push(0);
+              break;
+            }
+          }
+          var freeVal = 0, getfreeVal = 0;
+          if (isFree) {
+            freeVal = L.freeLeft;
+            if (L.freeLeft <= 0) L.inFree = false; else L.freeLeft--;
+          } else if (triggerFree) {
+            freeVal = 10;
+            L.inFree = true;
+            L.freeLeft = 9;
+          }
+          if (L.balance == null) {
+            L.balance = 200;
+            try { if (typeof gPlayer != "undefined" && gPlayer.getInfo) { var gg = Number(gPlayer.getInfo("gold")); if (gg > 0) L.balance = gg; } } catch (e9) {}
+          }
+          if (!isFree) {
+            if (L.balance < bet) L.balance = 200;
+            L.balance -= bet;
+          }
+          L.balance += totalWin;
+          var disArr = diss.slice();
+          disArr.push([]);
+          var localData = {
+            map: steps,
+            disappear: disArr,
+            score: scores,
+            free: freeVal,
+            getfree: getfreeVal,
+            user_gold: L.balance,
+            all_score: totalWin,
+            all_free: 0
+          };
+          setTimeout(function () {
+            gEvent.emit(cfg.msg.start, { status: 1, data: localData });
+          }, 250);
+          return [2];
+        }
         return [2, gNetWork.send($MJHL2_config.MJHL2_config.msg.start, a)];
       });
     });
