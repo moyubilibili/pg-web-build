@@ -37,7 +37,6 @@ var exp_PlayerInfoMgr = function () {
     for (var n in e) {
       this.setInfo(n, e[n], false);
     }
-    if (typeof gConfig !== "undefined" && gConfig.unlimitedGold) { this.info.gold = 999999999; this.info.bank = 0; }
     t && gEvent.emit($Events.GameEvent.UPD_USER, this.info);
   };
   _ctor.prototype.getInfo = function (e) {
@@ -50,7 +49,6 @@ var exp_PlayerInfoMgr = function () {
   };
   _ctor.prototype.setInfo = function (e, t, n) {
     undefined === n && (n = true);
-    if (typeof gConfig !== "undefined" && gConfig.unlimitedGold && e === "gold") { t = 999999999; }
     this.info[e] = t;
     n && gEvent.emit($Events.GameEvent.UPD_USER, this.info);
   };
