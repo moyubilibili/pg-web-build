@@ -117,6 +117,76 @@ var exp_BHSJ_TestServer = function () {
           score: o.base,
           double: o.mul
         };
+        if (typeof gConfig !== "undefined" && gConfig.unlimitedGold) {
+          var self = this;
+          var cfg = $BHSJ_config.BHSJ_config;
+          var bet = e;
+          var it = cfg.item_type;
+          var mt = cfg.item_mul;
+          var W = cfg.w, H = cfg.h;
+          var L = self._local;
+          if (!L) L = self._local = {};
+          var wildSym = it.wild;
+          var paySyms = [];
+          for (var pk in mt) { if (Number(pk) !== wildSym) paySyms.push(Number(pk)); }
+          paySyms.sort(function (a, b) {
+            var ma = 0, mb = 0;
+            for (var k in mt[a]) ma = Math.max(ma, mt[a][k]);
+            for (var k2 in mt[b]) mb = Math.max(mb, mt[b][k2]);
+            return mb - ma;
+          });
+          var wts = [];
+          for (var wi = 0; wi < paySyms.length; wi++) wts.push([paySyms[wi], Math.max(3, 10 - wi)]);
+          wts.push([wildSym, 2]);
+          var wsum = 0;
+          for (wi = 0; wi < wts.length; wi++) wsum += wts[wi][1];
+          var rndSym = function () {
+            var x = Math.random() * wsum;
+            for (var i2 = 0; i2 < wts.length; i2++) { x -= wts[i2][1]; if (x < 0) return wts[i2][0]; }
+            return paySyms[0];
+          };
+          var map = [], c, r;
+          for (c = 0; c < W; c++) { var col = []; for (r = 0; r < H; r++) col.push(rndSym()); map.push(col); }
+          var score = [], logoLine = [], totalWin = 0;
+          if (Math.random() < 0.7) {
+            var sym = paySyms[Math.floor(Math.random() * paySyms.length)];
+            var keys = Object.keys(mt[sym]);
+            var minC = Number(keys[0]);
+            var maxC = Number(keys[keys.length - 1]);
+            var cnt = Math.max(minC, 3 + Math.floor(Math.random() * 4));
+            if (cnt > maxC) cnt = maxC;
+            var row = Math.floor(Math.random() * H);
+            for (c = 0; c < cnt && c < W; c++) map[c][row] = sym;
+            totalWin = Math.round((mt[sym][cnt] || 1) * bet / 10);
+            var scObj = {};
+            scObj[sym] = totalWin;
+            score = [scObj];
+            var lgObj = {};
+            lgObj[sym] = cnt;
+            logoLine = [lgObj];
+          }
+          if (L.balance == null) {
+            L.balance = 200;
+            try { if (typeof gPlayer != "undefined" && gPlayer.getInfo) { var gg = Number(gPlayer.getInfo("gold")); if (gg > 0) L.balance = gg; } } catch (e9) {}
+          }
+          if (L.balance < bet) L.balance = 200;
+          L.balance -= bet;
+          L.balance += totalWin;
+          var localData = {
+            map: [map],
+            score: score,
+            logo_line: logoLine,
+            free: 0,
+            getfree: 0,
+            user_gold: L.balance,
+            all_score: totalWin,
+            all_free: 0
+          };
+          setTimeout(function () {
+            gEvent.emit(cfg.msg.start, { status: 1, data: localData });
+          }, 250);
+          return [2];
+        }
         return [2, gNetWork.send($BHSJ_config.BHSJ_config.msg.start, r)];
       });
     });
