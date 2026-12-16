@@ -1,0 +1,55 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "ingotsweep",
+  "_duration": 0.6166666666666667,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "78ae69fa-2005-4416-9308-c6ba820c2e13"
+            }
+          },
+          {
+            "frame": 0.1,
+            "value": {
+              "__uuid__": "6b8d0dc9-8f43-4319-a9c3-ce8d384e14b4"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "cac7563f-85aa-4816-a448-1217f13d1f85"
+            }
+          },
+          {
+            "frame": 0.3,
+            "value": {
+              "__uuid__": "4ac18cb7-3144-43ef-bfc9-33b9ef33bc06"
+            }
+          },
+          {
+            "frame": 0.4,
+            "value": {
+              "__uuid__": "0289d7ba-0db8-4e7f-8678-5f23e2aeeeef"
+            }
+          },
+          {
+            "frame": 0.5,
+            "value": {
+              "__uuid__": "070d6167-f365-429a-925b-690397107e66"
+            }
+          },
+          {
+            "frame": 0.6,
+            "value": {
+              "__uuid__": "4db73150-4f62-45d1-8545-0499c58b8444"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

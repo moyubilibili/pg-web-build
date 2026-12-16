@@ -1,0 +1,104 @@
+
+mianfei-cishu.png
+size: 1924,585
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_board
+  rotate: false
+  xy: 1166, 379
+  size: 756, 204
+  orig: 756, 204
+  offset: 0, 0
+  index: -1
+bonus_glow
+  rotate: false
+  xy: 1166, 173
+  size: 756, 204
+  orig: 756, 204
+  offset: 0, 0
+  index: -1
+bonus_particle_00
+  rotate: false
+  xy: 1454, 6
+  size: 182, 165
+  orig: 368, 311
+  offset: 101, 89
+  index: -1
+bonus_particle_01
+  rotate: true
+  xy: 2, 13
+  size: 238, 201
+  orig: 368, 311
+  offset: 69, 68
+  index: -1
+bonus_particle_02
+  rotate: false
+  xy: 592, 32
+  size: 264, 223
+  orig: 368, 311
+  offset: 54, 55
+  index: -1
+bonus_particle_03
+  rotate: false
+  xy: 205, 18
+  size: 284, 233
+  orig: 368, 311
+  offset: 44, 48
+  index: -1
+bonus_particle_04
+  rotate: true
+  xy: 902, 285
+  size: 298, 213
+  orig: 368, 311
+  offset: 37, 42
+  index: -1
+bonus_particle_05
+  rotate: false
+  xy: 858, 46
+  size: 306, 217
+  orig: 368, 311
+  offset: 33, 38
+  index: -1
+bonus_particle_06
+  rotate: true
+  xy: 683, 265
+  size: 318, 217
+  orig: 368, 311
+  offset: 27, 41
+  index: -1
+bonus_particle_07
+  rotate: true
+  xy: 458, 257
+  size: 326, 223
+  orig: 368, 311
+  offset: 24, 37
+  index: -1
+bonus_particle_08
+  rotate: true
+  xy: 2, 253
+  size: 330, 225
+  orig: 368, 311
+  offset: 22, 35
+  index: -1
+bonus_particle_09
+  rotate: true
+  xy: 229, 255
+  size: 328, 227
+  orig: 368, 311
+  offset: 27, 34
+  index: -1
+bonus_particle_10
+  rotate: false
+  xy: 1166, 2
+  size: 286, 169
+  orig: 368, 311
+  offset: 65, 69
+  index: -1
+bonus_particle_11
+  rotate: true
+  xy: 491, 29
+  size: 226, 99
+  orig: 368, 311
+  offset: 75, 137
+  index: -1

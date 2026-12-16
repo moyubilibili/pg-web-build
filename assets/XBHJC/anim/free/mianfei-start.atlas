@@ -1,0 +1,27 @@
+
+mianfei-start.png
+size: 646,1020
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_a_normal
+  rotate: false
+  xy: 2, 2
+  size: 469, 1016
+  orig: 469, 1016
+  offset: 0, 0
+  index: -1
+ib_vfx_f_add
+  rotate: false
+  xy: 473, 845
+  size: 171, 173
+  orig: 171, 173
+  offset: 0, 0
+  index: -1
+ib_vfx_g_add
+  rotate: false
+  xy: 473, 765
+  size: 79, 78
+  orig: 79, 78
+  offset: 0, 0
+  index: -1

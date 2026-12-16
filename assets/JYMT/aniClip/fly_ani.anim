@@ -1,0 +1,67 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "fly_ani",
+  "_duration": 0.4166666666666667,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "7c525ae8-ef01-4ab7-bc0d-976dba703991"
+            }
+          },
+          {
+            "frame": 0.05,
+            "value": {
+              "__uuid__": "bf7b424b-7aa9-4f3e-ace5-f2d4d13d4d4c"
+            }
+          },
+          {
+            "frame": 0.1,
+            "value": {
+              "__uuid__": "a6f66cbd-b6dc-4e0f-8234-129260de6ea4"
+            }
+          },
+          {
+            "frame": 0.15,
+            "value": {
+              "__uuid__": "3967a888-4907-48c0-aea3-19d3e10eb763"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "5614549a-1f3d-429d-b1d9-ad7c3f367b81"
+            }
+          },
+          {
+            "frame": 0.25,
+            "value": {
+              "__uuid__": "7fce3e06-b29c-425e-9ab2-e73ad6d63f17"
+            }
+          },
+          {
+            "frame": 0.3,
+            "value": {
+              "__uuid__": "e639838a-dfbf-4834-8c00-b62272bb6adc"
+            }
+          },
+          {
+            "frame": 0.35,
+            "value": {
+              "__uuid__": "fc633247-b250-4fe7-8f0e-38e81672b5d1"
+            }
+          },
+          {
+            "frame": 0.4,
+            "value": {
+              "__uuid__": "881e754c-dd1d-4d34-bd89-7a8f887a937d"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

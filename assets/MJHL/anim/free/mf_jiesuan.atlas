@@ -1,0 +1,341 @@
+
+mf_jiesuan.png
+size: 1954,1837
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_particle_a_00
+  rotate: false
+  xy: 446, 1739
+  size: 96, 96
+  orig: 104, 104
+  offset: 4, 4
+  index: -1
+bw_particle_a_01
+  rotate: true
+  xy: 88, 1752
+  size: 83, 84
+  orig: 96, 96
+  offset: 7, 6
+  index: -1
+bw_particle_a_02
+  rotate: true
+  xy: 174, 1752
+  size: 83, 84
+  orig: 96, 96
+  offset: 7, 6
+  index: -1
+bw_particle_a_03
+  rotate: true
+  xy: 544, 1736
+  size: 99, 102
+  orig: 110, 110
+  offset: 7, 4
+  index: -1
+bw_particle_a_04
+  rotate: false
+  xy: 971, 1728
+  size: 107, 107
+  orig: 114, 114
+  offset: 4, 4
+  index: -1
+bw_particle_a_05
+  rotate: false
+  xy: 648, 1730
+  size: 105, 105
+  orig: 112, 112
+  offset: 4, 3
+  index: -1
+bw_particle_a_06
+  rotate: false
+  xy: 260, 1748
+  size: 88, 87
+  orig: 98, 96
+  offset: 6, 5
+  index: -1
+bw_particle_a_07
+  rotate: true
+  xy: 2, 1754
+  size: 81, 84
+  orig: 94, 94
+  offset: 7, 5
+  index: -1
+bw_particle_a_08
+  rotate: true
+  xy: 350, 1743
+  size: 92, 94
+  orig: 104, 104
+  offset: 6, 5
+  index: -1
+bw_particle_a_09
+  rotate: false
+  xy: 862, 1729
+  size: 107, 106
+  orig: 114, 114
+  offset: 3, 4
+  index: -1
+bw_particle_a_10
+  rotate: false
+  xy: 755, 1730
+  size: 105, 105
+  orig: 112, 112
+  offset: 4, 4
+  index: -1
+total_bg
+  rotate: true
+  xy: 1080, 1511
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+total_glow_a_00
+  rotate: false
+  xy: 328, 1226
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_16
+  rotate: false
+  xy: 328, 1226
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_32
+  rotate: false
+  xy: 328, 1226
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_01
+  rotate: false
+  xy: 870, 1008
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_17
+  rotate: false
+  xy: 870, 1008
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_02
+  rotate: false
+  xy: 1412, 1008
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_18
+  rotate: false
+  xy: 1412, 1008
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_03
+  rotate: false
+  xy: 2, 723
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_19
+  rotate: false
+  xy: 2, 723
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_04
+  rotate: false
+  xy: 544, 505
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_20
+  rotate: false
+  xy: 544, 505
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_05
+  rotate: false
+  xy: 1086, 505
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_21
+  rotate: false
+  xy: 1086, 505
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_06
+  rotate: false
+  xy: 2, 220
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_22
+  rotate: false
+  xy: 2, 220
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_07
+  rotate: false
+  xy: 544, 2
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_23
+  rotate: false
+  xy: 544, 2
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_08
+  rotate: false
+  xy: 1086, 2
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_24
+  rotate: false
+  xy: 1086, 2
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_c
+  rotate: false
+  xy: 2, 1422
+  size: 324, 324
+  orig: 324, 324
+  offset: 0, 0
+  index: -1
+
+mf_jiesuan2.png
+size: 2034,1589
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_particle_c_01
+  rotate: false
+  xy: 2, 563
+  size: 1024, 1024
+  orig: 1024, 1024
+  offset: 0, 0
+  index: -1
+total_glow_a_09
+  rotate: true
+  xy: 1028, 1047
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_25
+  rotate: true
+  xy: 1028, 1047
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_10
+  rotate: true
+  xy: 1028, 505
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_26
+  rotate: true
+  xy: 1028, 505
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_11
+  rotate: false
+  xy: 2, 60
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_27
+  rotate: false
+  xy: 2, 60
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_12
+  rotate: false
+  xy: 544, 2
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_28
+  rotate: false
+  xy: 544, 2
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_13
+  rotate: false
+  xy: 1086, 2
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_29
+  rotate: false
+  xy: 1086, 2
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_14
+  rotate: true
+  xy: 1531, 1047
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_30
+  rotate: true
+  xy: 1531, 1047
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_15
+  rotate: true
+  xy: 1531, 505
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1
+total_glow_a_31
+  rotate: true
+  xy: 1531, 505
+  size: 540, 501
+  orig: 540, 501
+  offset: 0, 0
+  index: -1

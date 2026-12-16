@@ -1,0 +1,536 @@
+
+pmd.png
+size: 2041,1987
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ib_bar_a
+  rotate: false
+  xy: 1000, 1881
+  size: 774, 104
+  orig: 774, 104
+  offset: 0, 0
+  index: -1
+ib_bar_a_mask
+  rotate: false
+  xy: 893, 1888
+  size: 105, 97
+  orig: 106, 97
+  offset: 0, 0
+  index: -1
+ib_bar_b
+  rotate: false
+  xy: 692, 1586
+  size: 783, 134
+  orig: 783, 134
+  offset: 0, 0
+  index: -1
+ib_bar_c
+  rotate: false
+  xy: 698, 1062
+  size: 793, 165
+  orig: 793, 165
+  offset: 0, 0
+  index: -1
+ib_vfx_a_bw_01_add
+  rotate: true
+  xy: 2, 1943
+  size: 42, 43
+  orig: 42, 43
+  offset: 0, 0
+  index: -1
+ib_vfx_a_bw_02_add
+  rotate: false
+  xy: 714, 1935
+  size: 69, 50
+  orig: 69, 50
+  offset: 0, 0
+  index: -1
+ib_vfx_a_bw_03_add
+  rotate: false
+  xy: 1897, 1853
+  size: 137, 132
+  orig: 137, 132
+  offset: 0, 0
+  index: -1
+ib_vfx_a_mw_01_normal
+  rotate: true
+  xy: 1776, 1881
+  size: 104, 119
+  orig: 104, 119
+  offset: 0, 0
+  index: -1
+ib_vfx_a_mw_02_normal
+  rotate: false
+  xy: 785, 1910
+  size: 106, 75
+  orig: 106, 75
+  offset: 0, 0
+  index: -1
+ib_vfx_b_screen_00
+  rotate: false
+  xy: 760, 823
+  size: 360, 237
+  orig: 578, 291
+  offset: 118, 28
+  index: -1
+ib_vfx_b_screen_01
+  rotate: false
+  xy: 1518, 480
+  size: 436, 237
+  orig: 578, 291
+  offset: 80, 28
+  index: -1
+ib_vfx_b_screen_02
+  rotate: false
+  xy: 1518, 241
+  size: 444, 237
+  orig: 578, 291
+  offset: 77, 28
+  index: -1
+ib_vfx_b_screen_03
+  rotate: false
+  xy: 1518, 2
+  size: 426, 237
+  orig: 578, 291
+  offset: 85, 28
+  index: -1
+ib_vfx_b_screen_04
+  rotate: false
+  xy: 1493, 897
+  size: 458, 219
+  orig: 578, 291
+  offset: 69, 36
+  index: -1
+ib_vfx_b_screen_05
+  rotate: false
+  xy: 2, 1066
+  size: 468, 215
+  orig: 578, 291
+  offset: 64, 37
+  index: -1
+ib_vfx_e_mw_add
+  rotate: false
+  xy: 2, 884
+  size: 756, 176
+  orig: 756, 176
+  offset: 0, 0
+  index: -1
+ib_vfx_e_sw_add
+  rotate: false
+  xy: 1122, 719
+  size: 756, 176
+  orig: 756, 176
+  offset: 0, 0
+  index: -1
+ib_vfx_f_mw_normal_00
+  rotate: false
+  xy: 47, 1937
+  size: 665, 48
+  orig: 756, 255
+  offset: 46, 23
+  index: -1
+ib_vfx_f_mw_normal_01
+  rotate: false
+  xy: 746, 1401
+  size: 756, 147
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+ib_vfx_f_mw_normal_02
+  rotate: false
+  xy: 2, 95
+  size: 756, 201
+  orig: 756, 255
+  offset: 0, 18
+  index: -1
+ib_vfx_f_mw_normal_03
+  rotate: false
+  xy: 2, 499
+  size: 756, 199
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+ib_vfx_f_mw_normal_09
+  rotate: false
+  xy: 760, 323
+  size: 756, 199
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+ib_vfx_f_mw_normal_13
+  rotate: false
+  xy: 760, 121
+  size: 756, 200
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+ib_vfx_f_mw_normal_14
+  rotate: false
+  xy: 2, 298
+  size: 756, 199
+  orig: 756, 255
+  offset: 0, 18
+  index: -1
+ib_vfx_f_mw_normal_17
+  rotate: false
+  xy: 760, 524
+  size: 756, 193
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+ib_vfx_f_mw_normal_18
+  rotate: false
+  xy: 2, 700
+  size: 756, 182
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+ib_vfx_f_mw_normal_19
+  rotate: false
+  xy: 746, 1229
+  size: 756, 170
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+ib_vfx_f_mw_normal_20
+  rotate: false
+  xy: 2, 1283
+  size: 742, 157
+  orig: 756, 255
+  offset: 8, 18
+  index: -1
+ib_vfx_f_mw_normal_21
+  rotate: false
+  xy: 2, 1442
+  size: 742, 142
+  orig: 756, 255
+  offset: 8, 18
+  index: -1
+ib_vfx_f_mw_normal_22
+  rotate: false
+  xy: 1363, 1722
+  size: 676, 129
+  orig: 756, 255
+  offset: 41, 17
+  index: -1
+ib_vfx_f_mw_normal_23
+  rotate: false
+  xy: 2, 1629
+  size: 688, 126
+  orig: 756, 255
+  offset: 35, 18
+  index: -1
+ib_vfx_f_mw_normal_24
+  rotate: false
+  xy: 662, 1757
+  size: 699, 122
+  orig: 756, 255
+  offset: 29, 18
+  index: -1
+pmd-glow
+  rotate: false
+  xy: 334, 1788
+  size: 149, 147
+  orig: 201, 190
+  offset: 19, 22
+  index: -1
+wc_vfx_e_add_00
+  rotate: false
+  xy: 173, 1795
+  size: 159, 140
+  orig: 301, 290
+  offset: 74, 76
+  index: -1
+wc_vfx_e_add_01
+  rotate: true
+  xy: 472, 1066
+  size: 215, 224
+  orig: 301, 290
+  offset: 45, 46
+  index: -1
+wc_vfx_e_add_02
+  rotate: true
+  xy: 1707, 1118
+  size: 209, 210
+  orig: 301, 290
+  offset: 48, 48
+  index: -1
+wc_vfx_e_add_03
+  rotate: false
+  xy: 1504, 1156
+  size: 201, 198
+  orig: 301, 290
+  offset: 50, 56
+  index: -1
+wc_vfx_e_add_04
+  rotate: false
+  xy: 1707, 1329
+  size: 201, 192
+  orig: 301, 290
+  offset: 51, 62
+  index: -1
+wc_vfx_e_add_05
+  rotate: false
+  xy: 1504, 1356
+  size: 201, 190
+  orig: 301, 290
+  offset: 46, 66
+  index: -1
+wc_vfx_e_add_06
+  rotate: true
+  xy: 1853, 1523
+  size: 197, 176
+  orig: 301, 290
+  offset: 53, 65
+  index: -1
+wc_vfx_e_add_07
+  rotate: false
+  xy: 1656, 1548
+  size: 195, 172
+  orig: 301, 290
+  offset: 56, 64
+  index: -1
+wc_vfx_e_add_08
+  rotate: false
+  xy: 485, 1767
+  size: 175, 168
+  orig: 301, 290
+  offset: 58, 62
+  index: -1
+wc_vfx_e_add_09
+  rotate: false
+  xy: 1477, 1550
+  size: 177, 170
+  orig: 301, 290
+  offset: 57, 62
+  index: -1
+wc_vfx_e_add_10
+  rotate: false
+  xy: 2, 1817
+  size: 169, 118
+  orig: 301, 290
+  offset: 66, 114
+  index: -1
+
+pmd2.png
+size: 1930,2018
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ib_vfx_d_screen_00
+  rotate: false
+  xy: 760, 2
+  size: 579, 286
+  orig: 595, 312
+  offset: 6, 15
+  index: -1
+ib_vfx_d_screen_01
+  rotate: false
+  xy: 1344, 290
+  size: 579, 286
+  orig: 595, 312
+  offset: 6, 15
+  index: -1
+ib_vfx_d_screen_16
+  rotate: false
+  xy: 1341, 2
+  size: 579, 286
+  orig: 595, 312
+  offset: 4, 16
+  index: -1
+ib_vfx_d_screen_17
+  rotate: true
+  xy: 1519, 677
+  size: 581, 286
+  orig: 595, 312
+  offset: 4, 15
+  index: -1
+ib_vfx_d_screen_18
+  rotate: false
+  xy: 761, 290
+  size: 581, 286
+  orig: 595, 312
+  offset: 4, 15
+  index: -1
+ib_vfx_f_mw_normal_04
+  rotate: true
+  xy: 1725, 1260
+  size: 756, 203
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+ib_vfx_f_mw_normal_05
+  rotate: false
+  xy: 2, 171
+  size: 756, 205
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+ib_vfx_f_mw_normal_06
+  rotate: false
+  xy: 761, 1605
+  size: 756, 204
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+ib_vfx_f_mw_normal_07
+  rotate: false
+  xy: 761, 1811
+  size: 756, 205
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+ib_vfx_f_mw_normal_08
+  rotate: false
+  xy: 761, 1399
+  size: 756, 204
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+ib_vfx_f_mw_normal_10
+  rotate: false
+  xy: 761, 1193
+  size: 756, 204
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+ib_vfx_f_mw_normal_11
+  rotate: true
+  xy: 1519, 1260
+  size: 756, 204
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+ib_vfx_f_mw_normal_12
+  rotate: false
+  xy: 761, 987
+  size: 756, 204
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+ib_vfx_f_mw_normal_15
+  rotate: false
+  xy: 761, 578
+  size: 756, 202
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+ib_vfx_f_mw_normal_16
+  rotate: false
+  xy: 761, 782
+  size: 756, 203
+  orig: 756, 255
+  offset: 0, 17
+  index: -1
+财富旋转模式1
+  rotate: false
+  xy: 2, 378
+  size: 757, 1638
+  orig: 757, 1638
+  offset: 0, 0
+  index: -1
+
+pmd3.png
+size: 1995,1150
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ib_vfx_d_screen_02
+  rotate: true
+  xy: 290, 573
+  size: 575, 284
+  orig: 595, 312
+  offset: 9, 15
+  index: -1
+ib_vfx_d_screen_03
+  rotate: true
+  xy: 856, 2
+  size: 571, 282
+  orig: 595, 312
+  offset: 11, 16
+  index: -1
+ib_vfx_d_screen_04
+  rotate: true
+  xy: 862, 577
+  size: 571, 282
+  orig: 595, 312
+  offset: 11, 16
+  index: -1
+ib_vfx_d_screen_05
+  rotate: true
+  xy: 1140, 4
+  size: 571, 280
+  orig: 595, 312
+  offset: 11, 16
+  index: -1
+ib_vfx_d_screen_06
+  rotate: true
+  xy: 2, 2
+  size: 567, 282
+  orig: 595, 312
+  offset: 13, 16
+  index: -1
+ib_vfx_d_screen_07
+  rotate: false
+  xy: 1430, 866
+  size: 563, 282
+  orig: 595, 312
+  offset: 16, 16
+  index: -1
+ib_vfx_d_screen_08
+  rotate: false
+  xy: 1430, 580
+  size: 561, 284
+  orig: 595, 312
+  offset: 15, 16
+  index: -1
+ib_vfx_d_screen_09
+  rotate: true
+  xy: 1422, 21
+  size: 557, 282
+  orig: 595, 312
+  offset: 15, 17
+  index: -1
+ib_vfx_d_screen_10
+  rotate: true
+  xy: 1706, 21
+  size: 557, 282
+  orig: 595, 312
+  offset: 15, 17
+  index: -1
+ib_vfx_d_screen_11
+  rotate: true
+  xy: 570, 2
+  size: 569, 284
+  orig: 595, 312
+  offset: 10, 16
+  index: -1
+ib_vfx_d_screen_12
+  rotate: true
+  xy: 286, 4
+  size: 565, 282
+  orig: 595, 312
+  offset: 10, 17
+  index: -1
+ib_vfx_d_screen_13
+  rotate: true
+  xy: 1146, 583
+  size: 565, 282
+  orig: 595, 312
+  offset: 10, 17
+  index: -1
+ib_vfx_d_screen_14
+  rotate: true
+  xy: 576, 575
+  size: 573, 284
+  orig: 595, 312
+  offset: 5, 17
+  index: -1
+ib_vfx_d_screen_15
+  rotate: true
+  xy: 2, 571
+  size: 577, 286
+  orig: 595, 312
+  offset: 4, 16
+  index: -1

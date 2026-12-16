@@ -1,0 +1,34 @@
+
+bs-zj.png
+size: 718,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_mtp_glow
+  rotate: true
+  xy: 560, 385
+  size: 157, 156
+  orig: 175, 165
+  offset: 11, 2
+  index: -1
+bw_shine
+  rotate: true
+  xy: 2, 2
+  size: 540, 556
+  orig: 540, 556
+  offset: 0, 0
+  index: -1
+ui_mtp_glow
+  rotate: true
+  xy: 560, 232
+  size: 151, 147
+  orig: 169, 153
+  offset: 9, 3
+  index: -1
+ui_mtp_sweep
+  rotate: true
+  xy: 560, 123
+  size: 107, 74
+  orig: 107, 74
+  offset: 0, 0
+  index: -1

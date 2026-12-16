@@ -1,0 +1,35 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "freetip",
+  "_duration": 0.8333333333333334,
+  "curveData": {
+    "props": {
+      "scale": [
+        {
+          "frame": 0,
+          "value": {
+            "x": 1,
+            "y": 1,
+            "__type__": "cc.Vec2"
+          }
+        },
+        {
+          "frame": 0.4166666666666667,
+          "value": {
+            "x": 1.1,
+            "y": 1.1,
+            "__type__": "cc.Vec2"
+          }
+        },
+        {
+          "frame": 0.8333333333333334,
+          "value": {
+            "x": 1,
+            "y": 1,
+            "__type__": "cc.Vec2"
+          }
+        }
+      ]
+    }
+  }
+}

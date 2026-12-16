@@ -1,0 +1,307 @@
+
+dajiang.png
+size: 994,1007
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_cc_normal
+  rotate: false
+  xy: 2, 2
+  size: 324, 65
+  orig: 324, 70
+  offset: 0, 2
+  index: -1
+bw_vfx_f_01
+  rotate: false
+  xy: 328, 8
+  size: 56, 59
+  orig: 346, 749
+  offset: 145, 345
+  index: -1
+bw_vfx_f_02
+  rotate: false
+  xy: 870, 767
+  size: 86, 99
+  orig: 346, 749
+  offset: 130, 325
+  index: -1
+bw_vfx_f_03
+  rotate: false
+  xy: 870, 868
+  size: 122, 137
+  orig: 346, 749
+  offset: 112, 306
+  index: -1
+particle_a_loop_add
+  rotate: false
+  xy: 2, 69
+  size: 432, 936
+  orig: 432, 936
+  offset: 0, 0
+  index: -1
+particle_b_loop_add
+  rotate: false
+  xy: 436, 69
+  size: 432, 936
+  orig: 432, 936
+  offset: 0, 0
+  index: -1
+
+dajiang2.png
+size: 1008,1009
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_text
+  rotate: false
+  xy: 185, 824
+  size: 312, 183
+  orig: 587, 212
+  offset: 138, 14
+  index: -1
+bw_vfx_e_normal
+  rotate: false
+  xy: 2, 343
+  size: 432, 257
+  orig: 432, 268
+  offset: 0, 6
+  index: -1
+bw_vfx_f_04
+  rotate: true
+  xy: 2, 849
+  size: 158, 181
+  orig: 346, 749
+  offset: 96, 286
+  index: -1
+bw_vfx_f_05
+  rotate: false
+  xy: 810, 782
+  size: 196, 225
+  orig: 346, 749
+  offset: 80, 264
+  index: -1
+bw_vfx_f_06
+  rotate: true
+  xy: 589, 548
+  size: 232, 273
+  orig: 346, 749
+  offset: 66, 239
+  index: -1
+bw_vfx_f_07
+  rotate: true
+  xy: 436, 276
+  size: 270, 321
+  orig: 346, 749
+  offset: 50, 214
+  index: -1
+bw_vfx_f_19
+  rotate: true
+  xy: 367, 2
+  size: 272, 459
+  orig: 346, 749
+  offset: 53, 141
+  index: -1
+bw_vfx_f_21
+  rotate: true
+  xy: 2, 65
+  size: 276, 363
+  orig: 346, 749
+  offset: 55, 127
+  index: -1
+mw_text
+  rotate: false
+  xy: 499, 816
+  size: 309, 191
+  orig: 587, 212
+  offset: 139, 10
+  index: -1
+smw_text
+  rotate: false
+  xy: 2, 602
+  size: 585, 212
+  orig: 587, 212
+  offset: 1, 0
+  index: -1
+
+dajiang3.png
+size: 996,954
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_coin_02_normal
+  rotate: true
+  xy: 2, 41
+  size: 325, 327
+  orig: 336, 336
+  offset: 6, 5
+  index: -1
+bw_vfx_f_08
+  rotate: true
+  xy: 2, 368
+  size: 310, 367
+  orig: 346, 749
+  offset: 32, 188
+  index: -1
+bw_vfx_f_11
+  rotate: true
+  xy: 479, 646
+  size: 306, 515
+  orig: 346, 749
+  offset: 1, 104
+  index: -1
+bw_vfx_f_12
+  rotate: true
+  xy: 371, 328
+  size: 316, 545
+  orig: 346, 749
+  offset: 1, 75
+  index: -1
+bw_vfx_f_13
+  rotate: true
+  xy: 331, 2
+  size: 324, 601
+  orig: 346, 749
+  offset: 1, 44
+  index: -1
+bw_vfx_f_20
+  rotate: true
+  xy: 2, 680
+  size: 272, 475
+  orig: 346, 749
+  offset: 56, 133
+  index: -1
+
+dajiang4.png
+size: 1009,988
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_vfx_c_add
+  rotate: false
+  xy: 350, 2
+  size: 654, 650
+  orig: 654, 650
+  offset: 0, 0
+  index: -1
+bw_vfx_f_14
+  rotate: true
+  xy: 350, 654
+  size: 332, 657
+  orig: 346, 749
+  offset: 1, 11
+  index: -1
+bw_vfx_f_17
+  rotate: false
+  xy: 2, 249
+  size: 346, 737
+  orig: 346, 749
+  offset: 0, 1
+  index: -1
+
+dajiang5.png
+size: 1021,772
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_cc_a_normal
+  rotate: false
+  xy: 2, 68
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bw_vfx_f_16
+  rotate: true
+  xy: 328, 2
+  size: 346, 691
+  orig: 346, 749
+  offset: 0, 14
+  index: -1
+smw_vfx_b_add
+  rotate: false
+  xy: 328, 350
+  size: 420, 420
+  orig: 420, 420
+  offset: 0, 0
+  index: -1
+
+dajiang6.png
+size: 1008,694
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_coin_01_normal
+  rotate: true
+  xy: 647, 2
+  size: 356, 359
+  orig: 366, 368
+  offset: 5, 5
+  index: -1
+bw_vfx_d
+  rotate: false
+  xy: 2, 364
+  size: 540, 328
+  orig: 540, 342
+  offset: 0, 10
+  index: -1
+bw_vfx_f_09
+  rotate: true
+  xy: 544, 360
+  size: 332, 417
+  orig: 346, 749
+  offset: 14, 160
+  index: -1
+bw_vfx_f_15
+  rotate: true
+  xy: 2, 18
+  size: 340, 643
+  orig: 346, 749
+  offset: 1, 40
+  index: -1
+
+dajiang7.png
+size: 762,993
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_solid_a_add
+  rotate: false
+  xy: 350, 581
+  size: 410, 410
+  orig: 410, 410
+  offset: 0, 0
+  index: -1
+bw_vfx_b_add
+  rotate: false
+  xy: 2, 2
+  size: 390, 390
+  orig: 390, 390
+  offset: 0, 0
+  index: -1
+bw_vfx_f_10
+  rotate: false
+  xy: 394, 112
+  size: 346, 467
+  orig: 346, 749
+  offset: 0, 132
+  index: -1
+bw_vfx_f_18
+  rotate: false
+  xy: 2, 394
+  size: 346, 597
+  orig: 346, 749
+  offset: 0, 152
+  index: -1
+
+dajiang8.png
+size: 394,394
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mw_vfx_b_add
+  rotate: false
+  xy: 2, 2
+  size: 390, 390
+  orig: 390, 390
+  offset: 0, 0
+  index: -1

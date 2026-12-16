@@ -1,0 +1,76 @@
+
+mianfei-icon-sg.png
+size: 1958,1358
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_b_screen_01_00
+  rotate: false
+  xy: 2, 654
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_01
+  rotate: false
+  xy: 328, 654
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_02
+  rotate: false
+  xy: 654, 654
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_03
+  rotate: true
+  xy: 2, 328
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_04
+  rotate: false
+  xy: 980, 654
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_05
+  rotate: true
+  xy: 2, 2
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_06
+  rotate: false
+  xy: 1306, 654
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_07
+  rotate: true
+  xy: 706, 328
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_08
+  rotate: false
+  xy: 1632, 654
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_09
+  rotate: true
+  xy: 706, 2
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1

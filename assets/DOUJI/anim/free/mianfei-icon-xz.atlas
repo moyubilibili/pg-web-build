@@ -1,0 +1,111 @@
+
+mianfei-icon-xz.png
+size: 942,922
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wild_vfx_a_screen_00
+  rotate: false
+  xy: 2, 442
+  size: 228, 238
+  orig: 228, 238
+  offset: 0, 0
+  index: -1
+wild_vfx_a_screen_01
+  rotate: false
+  xy: 2, 202
+  size: 228, 238
+  orig: 228, 238
+  offset: 0, 0
+  index: -1
+wild_vfx_a_screen_02
+  rotate: true
+  xy: 232, 692
+  size: 228, 238
+  orig: 228, 238
+  offset: 0, 0
+  index: -1
+wild_vfx_a_screen_03
+  rotate: true
+  xy: 472, 692
+  size: 228, 238
+  orig: 228, 238
+  offset: 0, 0
+  index: -1
+wild_vfx_a_screen_04
+  rotate: false
+  xy: 712, 682
+  size: 228, 238
+  orig: 228, 238
+  offset: 0, 0
+  index: -1
+wild_vfx_a_screen_05
+  rotate: true
+  xy: 232, 462
+  size: 228, 238
+  orig: 228, 238
+  offset: 0, 0
+  index: -1
+wild_vfx_a_screen_06
+  rotate: true
+  xy: 472, 462
+  size: 228, 238
+  orig: 228, 238
+  offset: 0, 0
+  index: -1
+wild_vfx_a_screen_07
+  rotate: false
+  xy: 712, 442
+  size: 228, 238
+  orig: 228, 238
+  offset: 0, 0
+  index: -1
+wild_vfx_a_screen_08
+  rotate: false
+  xy: 232, 222
+  size: 228, 238
+  orig: 228, 238
+  offset: 0, 0
+  index: -1
+wild_vfx_a_screen_09
+  rotate: true
+  xy: 462, 232
+  size: 228, 238
+  orig: 228, 238
+  offset: 0, 0
+  index: -1
+wild_vfx_a_screen_10
+  rotate: true
+  xy: 702, 212
+  size: 228, 238
+  orig: 228, 238
+  offset: 0, 0
+  index: -1
+wild_vfx_a_screen_11
+  rotate: true
+  xy: 462, 2
+  size: 228, 238
+  orig: 228, 238
+  offset: 0, 0
+  index: -1
+wild_vfx_a_screen_14
+  rotate: false
+  xy: 2, 682
+  size: 228, 238
+  orig: 228, 238
+  offset: 0, 0
+  index: -1
+wild_vfx_a_screen_12
+  rotate: false
+  xy: 2, 682
+  size: 228, 238
+  orig: 228, 238
+  offset: 0, 0
+  index: -1
+wild_vfx_a_screen_13
+  rotate: false
+  xy: 2, 682
+  size: 228, 238
+  orig: 228, 238
+  offset: 0, 0
+  index: -1

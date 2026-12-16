@@ -1,0 +1,265 @@
+
+touzhu_anniu.png
+size: 912,665
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sb_auto
+  rotate: false
+  xy: 154, 460
+  size: 203, 203
+  orig: 207, 207
+  offset: 2, 2
+  index: -1
+sb_hover_screen
+  rotate: false
+  xy: 2, 513
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+sb_vfx_a_screen
+  rotate: false
+  xy: 595, 418
+  size: 245, 245
+  orig: 245, 245
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_00
+  rotate: false
+  xy: 2, 13
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_01
+  rotate: false
+  xy: 457, 2
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_d_screen
+  rotate: false
+  xy: 359, 429
+  size: 234, 234
+  orig: 234, 234
+  offset: 0, 0
+  index: -1
+
+touzhu_anniu2.png
+size: 912,834
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sb_vfx_b_screen_02
+  rotate: false
+  xy: 2, 418
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_03
+  rotate: false
+  xy: 2, 2
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_04
+  rotate: false
+  xy: 457, 418
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_05
+  rotate: false
+  xy: 457, 2
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+
+touzhu_anniu3.png
+size: 912,834
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sb_vfx_b_screen_06
+  rotate: false
+  xy: 2, 418
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_07
+  rotate: false
+  xy: 2, 2
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_08
+  rotate: false
+  xy: 457, 418
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_09
+  rotate: false
+  xy: 457, 2
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+
+touzhu_anniu4.png
+size: 912,834
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sb_vfx_b_screen_10
+  rotate: false
+  xy: 2, 418
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_11
+  rotate: false
+  xy: 2, 2
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_12
+  rotate: false
+  xy: 457, 418
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_13
+  rotate: false
+  xy: 457, 2
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+
+touzhu_anniu5.png
+size: 912,834
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sb_vfx_b_screen_14
+  rotate: false
+  xy: 2, 418
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_15
+  rotate: false
+  xy: 2, 2
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_16
+  rotate: false
+  xy: 457, 418
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_17
+  rotate: false
+  xy: 457, 2
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+
+touzhu_anniu6.png
+size: 912,834
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sb_vfx_b_screen_18
+  rotate: false
+  xy: 2, 418
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_19
+  rotate: false
+  xy: 2, 2
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_20
+  rotate: false
+  xy: 457, 418
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_21
+  rotate: false
+  xy: 457, 2
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+
+touzhu_anniu7.png
+size: 912,834
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sb_vfx_b_screen_22
+  rotate: false
+  xy: 2, 418
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_23
+  rotate: false
+  xy: 2, 2
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_24
+  rotate: false
+  xy: 457, 418
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+sb_vfx_b_screen_25
+  rotate: false
+  xy: 457, 2
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1
+
+touzhu_anniu8.png
+size: 457,418
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sb_vfx_b_screen_26
+  rotate: false
+  xy: 2, 2
+  size: 453, 414
+  orig: 453, 414
+  offset: 0, 0
+  index: -1

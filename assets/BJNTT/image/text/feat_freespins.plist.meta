@@ -1,0 +1,34 @@
+{
+  "ver": "1.2.4",
+  "uuid": "e82073e5-f95c-464b-8a06-09a79d60cdfd",
+  "rawTextureUuid": "bab47d2b-27a9-4b27-8b62-3bce11871abf",
+  "size": {
+    "width": 468,
+    "height": 470
+  },
+  "type": "Texture Packer",
+  "subMetas": {
+    "feat_freespins": {
+      "ver": "1.0.4",
+      "uuid": "c619f50d-b10d-46dc-8a43-b177741b024f",
+      "rawTextureUuid": "bab47d2b-27a9-4b27-8b62-3bce11871abf",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 10,
+      "offsetY": -1,
+      "trimX": 96,
+      "trimY": 6,
+      "width": 297,
+      "height": 461,
+      "rawWidth": 468,
+      "rawHeight": 470,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "spriteType": "normal",
+      "subMetas": {}
+    }
+  }
+}

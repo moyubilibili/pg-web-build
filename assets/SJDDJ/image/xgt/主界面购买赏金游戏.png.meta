@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "b949fda0-541f-4bb7-bc07-49d3a58fe11d",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 757,
+  "height": 1638,
+  "platformSettings": {},
+  "subMetas": {
+    "主界面购买赏金游戏": {
+      "ver": "1.0.4",
+      "uuid": "18c80b9e-bf7e-4536-8f15-ea8a737f95ff",
+      "rawTextureUuid": "b949fda0-541f-4bb7-bc07-49d3a58fe11d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 756,
+      "height": 1638,
+      "rawWidth": 757,
+      "rawHeight": 1638,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

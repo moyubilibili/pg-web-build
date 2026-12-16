@@ -1,0 +1,125 @@
+
+mianfei-jiesuan.png
+size: 1831,1767
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_button
+  rotate: false
+  xy: 404, 91
+  size: 370, 165
+  orig: 372, 167
+  offset: 1, 1
+  index: -1
+button_hover
+  rotate: false
+  xy: 514, 258
+  size: 476, 203
+  orig: 476, 203
+  offset: 0, 0
+  index: -1
+bw_particle_a_screen
+  rotate: false
+  xy: 992, 57
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+collect_btn
+  rotate: true
+  xy: 1754, 1078
+  size: 174, 73
+  orig: 176, 74
+  offset: 1, 1
+  index: -1
+tw_a
+  rotate: false
+  xy: 2, 1029
+  size: 540, 736
+  orig: 540, 736
+  offset: 0, 0
+  index: -1
+tw_a_02
+  rotate: false
+  xy: 544, 1264
+  size: 675, 501
+  orig: 675, 501
+  offset: 0, 0
+  index: -1
+tw_a_03
+  rotate: false
+  xy: 544, 789
+  size: 646, 473
+  orig: 646, 473
+  offset: 0, 0
+  index: -1
+tw_bg
+  rotate: true
+  xy: 514, 463
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+tw_bg_02
+  rotate: false
+  xy: 1218, 364
+  size: 536, 502
+  orig: 536, 502
+  offset: 0, 0
+  index: -1
+tw_cock
+  rotate: true
+  xy: 1221, 1254
+  size: 511, 608
+  orig: 511, 612
+  offset: 0, 0
+  index: -1
+tw_money_01
+  rotate: false
+  xy: 992, 259
+  size: 213, 202
+  orig: 216, 206
+  offset: 1, 2
+  index: -1
+tw_money_02
+  rotate: true
+  xy: 776, 69
+  size: 187, 209
+  orig: 191, 213
+  offset: 2, 2
+  index: -1
+tw_money_03
+  rotate: true
+  xy: 1569, 38
+  size: 324, 150
+  orig: 327, 152
+  offset: 0, 0
+  index: -1
+tw_vfx_a_screen
+  rotate: false
+  xy: 2, 325
+  size: 510, 702
+  orig: 510, 702
+  offset: 0, 0
+  index: -1
+tw_vfx_b_screen
+  rotate: false
+  xy: 1207, 2
+  size: 360, 360
+  orig: 360, 360
+  offset: 0, 0
+  index: -1
+tw_vfx_c_add
+  rotate: true
+  xy: 1192, 868
+  size: 384, 560
+  orig: 384, 560
+  offset: 0, 0
+  index: -1
+tw_vfx_d_screen
+  rotate: false
+  xy: 2, 23
+  size: 400, 300
+  orig: 400, 300
+  offset: 0, 0
+  index: -1

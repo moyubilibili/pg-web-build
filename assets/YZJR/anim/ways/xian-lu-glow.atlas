@@ -1,0 +1,20 @@
+
+xian-lu-glow.png
+size: 762,101
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ways_bar_vfx_a_screen_01
+  rotate: false
+  xy: 382, 2
+  size: 378, 97
+  orig: 378, 97
+  offset: 0, 0
+  index: -1
+ways_bar_vfx_a_screen_02
+  rotate: false
+  xy: 2, 2
+  size: 378, 97
+  orig: 378, 97
+  offset: 0, 0
+  index: -1

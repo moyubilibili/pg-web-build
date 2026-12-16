@@ -1,0 +1,20 @@
+
+mf_db_guang.png
+size: 382,188
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_glow_e
+  rotate: true
+  xy: 282, 24
+  size: 162, 98
+  orig: 162, 98
+  offset: 0, 0
+  index: -1
+spin_flare_a
+  rotate: false
+  xy: 2, 2
+  size: 278, 184
+  orig: 278, 184
+  offset: 0, 0
+  index: -1

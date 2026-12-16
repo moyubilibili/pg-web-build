@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "5b28387f-0e0b-43bf-8e05-37bd67f93c20",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1010,
+  "height": 934,
+  "platformSettings": {},
+  "subMetas": {
+    "ICON_bianhua2": {
+      "ver": "1.0.4",
+      "uuid": "c3c0076d-e62a-45cb-ac98-83f8bde96e2c",
+      "rawTextureUuid": "5b28387f-0e0b-43bf-8e05-37bd67f93c20",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 1006,
+      "height": 930,
+      "rawWidth": 1010,
+      "rawHeight": 934,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

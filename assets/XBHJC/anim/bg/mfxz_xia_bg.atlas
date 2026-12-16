@@ -1,0 +1,159 @@
+
+mfxz_xia_bg.png
+size: 980,878
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg_spark_add_06
+  rotate: false
+  xy: 2, 668
+  size: 324, 208
+  orig: 324, 208
+  offset: 0, 0
+  index: -1
+bg_spark_add_07
+  rotate: false
+  xy: 654, 662
+  size: 324, 214
+  orig: 324, 214
+  offset: 0, 0
+  index: -1
+bg_spark_add_08
+  rotate: false
+  xy: 2, 452
+  size: 324, 214
+  orig: 324, 214
+  offset: 0, 0
+  index: -1
+bg_spark_add_09
+  rotate: false
+  xy: 654, 224
+  size: 324, 218
+  orig: 324, 218
+  offset: 0, 0
+  index: -1
+bg_spark_add_11
+  rotate: false
+  xy: 2, 14
+  size: 324, 218
+  orig: 324, 218
+  offset: 0, 0
+  index: -1
+bg_spark_add_12
+  rotate: false
+  xy: 654, 444
+  size: 324, 216
+  orig: 324, 216
+  offset: 0, 0
+  index: -1
+bg_spark_add_14
+  rotate: false
+  xy: 328, 448
+  size: 324, 214
+  orig: 324, 214
+  offset: 0, 0
+  index: -1
+bg_spark_add_15
+  rotate: false
+  xy: 2, 234
+  size: 324, 216
+  orig: 324, 216
+  offset: 0, 0
+  index: -1
+bg_spark_add_16
+  rotate: false
+  xy: 328, 230
+  size: 324, 216
+  orig: 324, 216
+  offset: 0, 0
+  index: -1
+bg_spark_add_18
+  rotate: false
+  xy: 328, 664
+  size: 324, 212
+  orig: 324, 212
+  offset: 0, 0
+  index: -1
+bg_spark_add_19
+  rotate: false
+  xy: 328, 10
+  size: 324, 218
+  orig: 324, 218
+  offset: 0, 0
+  index: -1
+bg_spark_add_20
+  rotate: false
+  xy: 654, 2
+  size: 324, 220
+  orig: 324, 220
+  offset: 0, 0
+  index: -1
+
+mfxz_xia_bg2.png
+size: 980,674
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg_spark_add_00
+  rotate: false
+  xy: 326, 228
+  size: 324, 222
+  orig: 324, 222
+  offset: 0, 0
+  index: -1
+bg_spark_add_01
+  rotate: false
+  xy: 652, 228
+  size: 324, 222
+  orig: 324, 222
+  offset: 0, 0
+  index: -1
+bg_spark_add_02
+  rotate: false
+  xy: 2, 4
+  size: 324, 222
+  orig: 324, 222
+  offset: 0, 0
+  index: -1
+bg_spark_add_03
+  rotate: false
+  xy: 654, 2
+  size: 324, 224
+  orig: 324, 224
+  offset: 0, 0
+  index: -1
+bg_spark_add_04
+  rotate: false
+  xy: 2, 452
+  size: 324, 220
+  orig: 324, 220
+  offset: 0, 0
+  index: -1
+bg_spark_add_05
+  rotate: false
+  xy: 328, 4
+  size: 324, 222
+  orig: 324, 222
+  offset: 0, 0
+  index: -1
+bg_spark_add_10
+  rotate: false
+  xy: 328, 452
+  size: 324, 220
+  orig: 324, 220
+  offset: 0, 0
+  index: -1
+bg_spark_add_13
+  rotate: false
+  xy: 654, 452
+  size: 324, 220
+  orig: 324, 220
+  offset: 0, 0
+  index: -1
+bg_spark_add_17
+  rotate: false
+  xy: 2, 230
+  size: 322, 220
+  orig: 322, 220
+  offset: 0, 0
+  index: -1

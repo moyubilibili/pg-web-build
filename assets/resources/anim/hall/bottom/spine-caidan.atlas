@@ -1,0 +1,460 @@
+
+spine-caidan.png
+size: 1024,1004
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+7_1
+  rotate: true
+  xy: 16, 979
+  size: 23, 56
+  orig: 23, 56
+  offset: 0, 0
+  index: -1
+7_2
+  rotate: true
+  xy: 297, 965
+  size: 37, 38
+  orig: 37, 38
+  offset: 0, 0
+  index: -1
+7_4
+  rotate: false
+  xy: 680, 397
+  size: 174, 113
+  orig: 174, 113
+  offset: 0, 0
+  index: -1
+7_5
+  rotate: false
+  xy: 856, 396
+  size: 166, 114
+  orig: 166, 115
+  offset: 0, 1
+  index: -1
+7_51
+  rotate: false
+  xy: 157, 337
+  size: 166, 115
+  orig: 178, 137
+  offset: 6, 13
+  index: -1
+7_52
+  rotate: false
+  xy: 641, 2
+  size: 178, 137
+  orig: 178, 137
+  offset: 0, 0
+  index: -1
+7_6
+  rotate: false
+  xy: 590, 942
+  size: 61, 60
+  orig: 61, 60
+  offset: 0, 0
+  index: -1
+7_61
+  rotate: true
+  xy: 337, 960
+  size: 42, 60
+  orig: 61, 60
+  offset: 8, 0
+  index: -1
+7_7
+  rotate: true
+  xy: 177, 973
+  size: 29, 34
+  orig: 29, 34
+  offset: 0, 0
+  index: -1
+7_8
+  rotate: false
+  xy: 763, 625
+  size: 171, 111
+  orig: 171, 111
+  offset: 0, 0
+  index: -1
+avbn
+  rotate: true
+  xy: 513, 303
+  size: 127, 139
+  orig: 141, 142
+  offset: 1, 1
+  index: -1
+coin
+  rotate: false
+  xy: 213, 972
+  size: 30, 30
+  orig: 40, 40
+  offset: 5, 5
+  index: -1
+di
+  rotate: false
+  xy: 325, 316
+  size: 186, 114
+  orig: 188, 120
+  offset: 1, 5
+  index: -1
+game
+  rotate: false
+  xy: 654, 271
+  size: 188, 124
+  orig: 220, 200
+  offset: 31, 40
+  index: -1
+jackpot
+  rotate: false
+  xy: 502, 32
+  size: 137, 137
+  orig: 200, 200
+  offset: 32, 15
+  index: -1
+refer0
+  rotate: false
+  xy: 2, 344
+  size: 153, 121
+  orig: 200, 200
+  offset: 27, 0
+  index: -1
+refer1
+  rotate: true
+  xy: 507, 171
+  size: 130, 141
+  orig: 200, 200
+  offset: 32, 29
+  index: -1
+sg
+  rotate: true
+  xy: 2, 906
+  size: 67, 115
+  orig: 75, 124
+  offset: 4, 4
+  index: -1
+shop
+  rotate: false
+  xy: 199, 51
+  size: 153, 132
+  orig: 200, 200
+  offset: 22, 41
+  index: -1
+sloticon111/sloticon_00001
+  rotate: false
+  xy: 2, 1001
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+sloticon111/sloticon_00002
+  rotate: true
+  xy: 105, 975
+  size: 27, 70
+  orig: 249, 161
+  offset: 28, 19
+  index: -1
+sloticon111/sloticon_00003
+  rotate: true
+  xy: 399, 956
+  size: 46, 101
+  orig: 249, 161
+  offset: 27, 19
+  index: -1
+sloticon111/sloticon_00004
+  rotate: true
+  xy: 869, 937
+  size: 65, 109
+  orig: 249, 161
+  offset: 26, 18
+  index: -1
+sloticon111/sloticon_00005
+  rotate: true
+  xy: 731, 854
+  size: 84, 110
+  orig: 249, 161
+  offset: 25, 18
+  index: -1
+sloticon111/sloticon_00006
+  rotate: true
+  xy: 104, 791
+  size: 102, 111
+  orig: 249, 161
+  offset: 25, 18
+  index: -1
+sloticon111/sloticon_00007
+  rotate: false
+  xy: 304, 568
+  size: 121, 111
+  orig: 249, 161
+  offset: 24, 18
+  index: -1
+sloticon111/sloticon_00008
+  rotate: false
+  xy: 719, 512
+  size: 139, 111
+  orig: 249, 161
+  offset: 24, 18
+  index: -1
+sloticon111/sloticon_00009
+  rotate: false
+  xy: 2, 467
+  size: 156, 112
+  orig: 249, 161
+  offset: 24, 18
+  index: -1
+sloticon111/sloticon_00010
+  rotate: false
+  xy: 160, 454
+  size: 165, 112
+  orig: 249, 161
+  offset: 25, 18
+  index: -1
+sloticon111/sloticon_00011
+  rotate: false
+  xy: 327, 432
+  size: 172, 112
+  orig: 249, 161
+  offset: 26, 18
+  index: -1
+sloticon111/sloticon_00012
+  rotate: false
+  xy: 501, 432
+  size: 177, 112
+  orig: 249, 161
+  offset: 27, 18
+  index: -1
+sloticon111/sloticon_00013
+  rotate: false
+  xy: 133, 208
+  size: 189, 127
+  orig: 249, 161
+  offset: 28, 18
+  index: -1
+sloticon111/sloticon_00014
+  rotate: false
+  xy: 2, 78
+  size: 195, 128
+  orig: 249, 161
+  offset: 29, 18
+  index: -1
+sloticon111/sloticon_00015
+  rotate: false
+  xy: 650, 141
+  size: 192, 128
+  orig: 249, 161
+  offset: 33, 18
+  index: -1
+sloticon111/sloticon_00016
+  rotate: false
+  xy: 324, 185
+  size: 181, 129
+  orig: 249, 161
+  offset: 45, 18
+  index: -1
+sloticon111/sloticon_00017
+  rotate: false
+  xy: 844, 265
+  size: 164, 129
+  orig: 249, 161
+  offset: 63, 18
+  index: -1
+sloticon111/sloticon_00018
+  rotate: false
+  xy: 844, 133
+  size: 146, 130
+  orig: 249, 161
+  offset: 81, 18
+  index: -1
+sloticon111/sloticon_00019
+  rotate: false
+  xy: 2, 213
+  size: 129, 129
+  orig: 249, 161
+  offset: 99, 19
+  index: -1
+sloticon111/sloticon_00020
+  rotate: true
+  xy: 860, 512
+  size: 111, 129
+  orig: 249, 161
+  offset: 117, 19
+  index: -1
+sloticon111/sloticon_00021
+  rotate: true
+  xy: 843, 842
+  size: 93, 125
+  orig: 249, 161
+  offset: 135, 23
+  index: -1
+sloticon111/sloticon_00022
+  rotate: true
+  xy: 119, 895
+  size: 75, 108
+  orig: 249, 161
+  offset: 153, 39
+  index: -1
+sloticon111/sloticon_00023
+  rotate: true
+  xy: 502, 946
+  size: 56, 86
+  orig: 249, 161
+  offset: 171, 61
+  index: -1
+sloticon111/sloticon_00024
+  rotate: true
+  xy: 245, 972
+  size: 30, 50
+  orig: 249, 161
+  offset: 195, 96
+  index: -1
+sloticon111/sloticon_00025
+  rotate: true
+  xy: 74, 978
+  size: 24, 29
+  orig: 249, 161
+  offset: 201, 117
+  index: -1
+sloticon111/sloticon_00026
+  rotate: true
+  xy: 5, 998
+  size: 4, 9
+  orig: 249, 161
+  offset: 220, 131
+  index: -1
+sloticon111/sloticon_00027
+  rotate: true
+  xy: 5, 998
+  size: 4, 9
+  orig: 249, 161
+  offset: 220, 131
+  index: -1
+sloticon111/sloticon_00028
+  rotate: true
+  xy: 5, 998
+  size: 4, 9
+  orig: 249, 161
+  offset: 220, 131
+  index: -1
+sloticon111/sloticon_00029
+  rotate: true
+  xy: 5, 998
+  size: 4, 9
+  orig: 249, 161
+  offset: 220, 131
+  index: -1
+social
+  rotate: false
+  xy: 354, 48
+  size: 146, 135
+  orig: 200, 200
+  offset: 26, 17
+  index: -1
+star_small
+  rotate: false
+  xy: 2, 804
+  size: 100, 100
+  orig: 128, 128
+  offset: 16, 12
+  index: -1
+up/image01
+  rotate: true
+  xy: 692, 747
+  size: 105, 127
+  orig: 150, 300
+  offset: 22, 0
+  index: -1
+up/image03
+  rotate: true
+  xy: 2, 685
+  size: 104, 155
+  orig: 150, 300
+  offset: 23, 0
+  index: -1
+up/image05
+  rotate: true
+  xy: 821, 738
+  size: 102, 180
+  orig: 150, 300
+  offset: 24, 0
+  index: -1
+up/image07
+  rotate: true
+  xy: 473, 759
+  size: 101, 217
+  orig: 150, 300
+  offset: 24, 0
+  index: -1
+up/image09
+  rotate: true
+  xy: 217, 778
+  size: 100, 254
+  orig: 150, 300
+  offset: 25, 0
+  index: -1
+up/image11
+  rotate: true
+  xy: 427, 546
+  size: 100, 290
+  orig: 150, 300
+  offset: 26, 0
+  index: -1
+up/image13
+  rotate: true
+  xy: 2, 581
+  size: 98, 300
+  orig: 150, 300
+  offset: 27, 0
+  index: -1
+up/image15
+  rotate: true
+  xy: 461, 648
+  size: 97, 300
+  orig: 150, 300
+  offset: 28, 0
+  index: -1
+up/image17
+  rotate: true
+  xy: 159, 681
+  size: 95, 300
+  orig: 150, 300
+  offset: 28, 0
+  index: -1
+up/image19
+  rotate: true
+  xy: 485, 862
+  size: 76, 244
+  orig: 150, 300
+  offset: 29, 33
+  index: -1
+up/image21
+  rotate: true
+  xy: 229, 880
+  size: 74, 254
+  orig: 150, 300
+  offset: 31, 40
+  index: -1
+up/image23
+  rotate: true
+  xy: 653, 940
+  size: 62, 214
+  orig: 150, 300
+  offset: 43, 40
+  index: -1
+
+spine-caidan2.png
+size: 392,174
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+7_3
+  rotate: false
+  xy: 2, 34
+  size: 216, 138
+  orig: 216, 138
+  offset: 0, 0
+  index: -1
+7day_glow_02
+  rotate: false
+  xy: 220, 2
+  size: 170, 170
+  orig: 170, 170
+  offset: 0, 0
+  index: -1

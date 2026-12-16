@@ -1,0 +1,179 @@
+
+com_butt_mf.png
+size: 978,984
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_button
+  rotate: false
+  xy: 294, 774
+  size: 382, 141
+  orig: 382, 141
+  offset: 0, 0
+  index: -1
+bonus_glow_a
+  rotate: false
+  xy: 359, 917
+  size: 179, 65
+  orig: 179, 65
+  offset: 0, 0
+  index: -1
+collect
+  rotate: false
+  xy: 828, 913
+  size: 148, 69
+  orig: 150, 70
+  offset: 1, 1
+  index: -1
+collect_pressed
+  rotate: false
+  xy: 540, 917
+  size: 145, 65
+  orig: 146, 65
+  offset: 0, 0
+  index: -1
+kk/bonus_button_vfx_00
+  rotate: false
+  xy: 2, 788
+  size: 290, 129
+  orig: 540, 307
+  offset: 125, 91
+  index: -1
+kk/bonus_button_vfx_01
+  rotate: false
+  xy: 452, 538
+  size: 380, 213
+  orig: 540, 307
+  offset: 86, 50
+  index: -1
+kk/bonus_button_vfx_08
+  rotate: false
+  xy: 2, 2
+  size: 540, 297
+  orig: 540, 307
+  offset: 0, 7
+  index: -1
+kk/bonus_button_vfx_09
+  rotate: false
+  xy: 252, 305
+  size: 270, 231
+  orig: 540, 307
+  offset: 143, 44
+  index: -1
+kk/bonus_button_vfx_10
+  rotate: false
+  xy: 524, 301
+  size: 248, 235
+  orig: 540, 307
+  offset: 142, 43
+  index: -1
+kk/bonus_button_vfx_11
+  rotate: false
+  xy: 2, 339
+  size: 248, 223
+  orig: 540, 307
+  offset: 143, 56
+  index: -1
+kk/bonus_button_vfx_12
+  rotate: true
+  xy: 2, 578
+  size: 208, 221
+  orig: 540, 307
+  offset: 176, 59
+  index: -1
+kk/bonus_button_vfx_13
+  rotate: true
+  xy: 225, 564
+  size: 208, 225
+  orig: 540, 307
+  offset: 177, 56
+  index: -1
+kk/bonus_button_vfx_14
+  rotate: true
+  xy: 678, 753
+  size: 158, 223
+  orig: 540, 307
+  offset: 177, 59
+  index: -1
+kk/bonus_button_vfx_15
+  rotate: false
+  xy: 110, 947
+  size: 108, 35
+  orig: 540, 307
+  offset: 227, 64
+  index: -1
+kk/bonus_button_vfx_16
+  rotate: false
+  xy: 2, 951
+  size: 106, 31
+  orig: 540, 307
+  offset: 229, 67
+  index: -1
+start
+  rotate: false
+  xy: 687, 916
+  size: 139, 66
+  orig: 141, 68
+  offset: 1, 2
+  index: -1
+start_pressed
+  rotate: false
+  xy: 220, 919
+  size: 137, 63
+  orig: 137, 63
+  offset: 0, 0
+  index: -1
+
+com_butt_mf2.png
+size: 853,853
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kk/bonus_button_vfx_02
+  rotate: false
+  xy: 2, 544
+  size: 540, 307
+  orig: 540, 307
+  offset: 0, 0
+  index: -1
+kk/bonus_button_vfx_03
+  rotate: true
+  xy: 544, 311
+  size: 540, 307
+  orig: 540, 307
+  offset: 0, 0
+  index: -1
+kk/bonus_button_vfx_04
+  rotate: true
+  xy: 2, 2
+  size: 540, 307
+  orig: 540, 307
+  offset: 0, 0
+  index: -1
+kk/bonus_button_vfx_05
+  rotate: false
+  xy: 311, 2
+  size: 540, 307
+  orig: 540, 307
+  offset: 0, 0
+  index: -1
+
+com_butt_mf3.png
+size: 620,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kk/bonus_button_vfx_06
+  rotate: true
+  xy: 2, 2
+  size: 540, 307
+  orig: 540, 307
+  offset: 0, 0
+  index: -1
+kk/bonus_button_vfx_07
+  rotate: true
+  xy: 311, 2
+  size: 540, 307
+  orig: 540, 307
+  offset: 0, 0
+  index: -1

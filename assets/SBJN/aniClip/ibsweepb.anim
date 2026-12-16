@@ -1,0 +1,167 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "ibsweepb",
+  "_duration": 1.0833333333333333,
+  "curveData": {
+    "props": {
+      "opacity": [
+        {
+          "frame": 0,
+          "value": 255
+        },
+        {
+          "frame": 1.05,
+          "value": 255
+        },
+        {
+          "frame": 1.0833333333333333,
+          "value": 0
+        }
+      ]
+    },
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": -0.016666666666666666,
+            "value": {
+              "__uuid__": "57c5d37b-643e-46cf-a036-1b521cc51e76"
+            }
+          },
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "3c400731-e006-4be9-b4cd-5f835a2acc8c"
+            }
+          },
+          {
+            "frame": 0.05,
+            "value": {
+              "__uuid__": "43bb63c3-e4d7-43b2-8447-bc1884443b5c"
+            }
+          },
+          {
+            "frame": 0.1,
+            "value": {
+              "__uuid__": "86dbdf2b-7393-4d12-9133-f794629b023a"
+            }
+          },
+          {
+            "frame": 0.15,
+            "value": {
+              "__uuid__": "b8be8f58-2352-4938-bf5f-c9b302d1718e"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "f2647a8a-f55b-4e02-9abb-da38f1b0ae17"
+            }
+          },
+          {
+            "frame": 0.25,
+            "value": {
+              "__uuid__": "be0b1c06-343c-4029-bd59-5922e3fd944c"
+            }
+          },
+          {
+            "frame": 0.3,
+            "value": {
+              "__uuid__": "c06902e8-accb-4ea7-802b-80c971e3ebe0"
+            }
+          },
+          {
+            "frame": 0.35,
+            "value": {
+              "__uuid__": "a2495263-150a-46bb-bef8-7daa8df8d3fc"
+            }
+          },
+          {
+            "frame": 0.4,
+            "value": {
+              "__uuid__": "302b4c40-f965-411f-a8af-f9303e16567a"
+            }
+          },
+          {
+            "frame": 0.45,
+            "value": {
+              "__uuid__": "90720c49-9415-4cc0-82d5-ec5ec08260ba"
+            }
+          },
+          {
+            "frame": 0.5,
+            "value": {
+              "__uuid__": "2ced8d1f-9453-4e2a-b1f2-09adc3d038a9"
+            }
+          },
+          {
+            "frame": 0.55,
+            "value": {
+              "__uuid__": "e9d1d7f6-e34a-4482-a09c-674156db6a9a"
+            }
+          },
+          {
+            "frame": 0.6,
+            "value": {
+              "__uuid__": "fde8ee8f-ff13-4092-9e5f-2bb7df50f69d"
+            }
+          },
+          {
+            "frame": 0.65,
+            "value": {
+              "__uuid__": "63aa7258-be66-4da0-840b-ad89ce074acb"
+            }
+          },
+          {
+            "frame": 0.7,
+            "value": {
+              "__uuid__": "1f1cc5ff-8b9f-4c36-bc78-034f0eb6d9dc"
+            }
+          },
+          {
+            "frame": 0.75,
+            "value": {
+              "__uuid__": "a2a405c0-d895-4837-bfcc-5af0eda4fe56"
+            }
+          },
+          {
+            "frame": 0.8,
+            "value": {
+              "__uuid__": "4d8fe16c-18ea-4e68-a81f-0e71132a1198"
+            }
+          },
+          {
+            "frame": 0.85,
+            "value": {
+              "__uuid__": "283c71c3-dd4e-41e5-b1f0-64540a8dfcb7"
+            }
+          },
+          {
+            "frame": 0.9,
+            "value": {
+              "__uuid__": "0a970a7e-44fa-4abd-83b2-076fb091d513"
+            }
+          },
+          {
+            "frame": 0.95,
+            "value": {
+              "__uuid__": "952f39ee-b0b4-485d-b2e8-76745dd0242b"
+            }
+          },
+          {
+            "frame": 1,
+            "value": {
+              "__uuid__": "f460af82-f8b0-4f43-98cd-e2e3ea2f4bbb"
+            }
+          },
+          {
+            "frame": 1.05,
+            "value": {
+              "__uuid__": "07843ada-5e00-4dce-bbb8-3cf539804621"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

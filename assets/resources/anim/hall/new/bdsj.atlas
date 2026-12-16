@@ -1,0 +1,55 @@
+
+bdsj.png
+size: 269,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/hongbao-01
+  rotate: true
+  xy: 97, 2
+  size: 66, 74
+  orig: 66, 74
+  offset: 0, 0
+  index: -1
+image/hongbao-02
+  rotate: false
+  xy: 173, 6
+  size: 52, 62
+  orig: 52, 62
+  offset: 0, 0
+  index: -1
+image/jin-bi
+  rotate: true
+  xy: 227, 33
+  size: 41, 40
+  orig: 41, 40
+  offset: 0, 0
+  index: -1
+image/jin-bi2
+  rotate: false
+  xy: 227, 2
+  size: 31, 29
+  orig: 31, 29
+  offset: 0, 0
+  index: -1
+image/mj-hu_glow_00000
+  rotate: false
+  xy: 2, 6
+  size: 93, 144
+  orig: 179, 144
+  offset: 42, 0
+  index: -1
+image/xingxing
+  rotate: true
+  xy: 179, 76
+  size: 74, 72
+  orig: 80, 80
+  offset: 4, 2
+  index: -1
+image/xingxing-glow
+  rotate: false
+  xy: 97, 70
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1

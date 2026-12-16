@@ -1,0 +1,151 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "cani",
+  "_duration": 1.4833333333333334,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "3c2c2d06-9d4c-4eee-b42d-ab3963a2fb83"
+            }
+          },
+          {
+            "frame": 0.06666666666666667,
+            "value": {
+              "__uuid__": "e52cf987-b040-4d0b-8c28-0a5512a87005"
+            }
+          },
+          {
+            "frame": 0.13333333333333333,
+            "value": {
+              "__uuid__": "d6c33bc1-10f0-4912-8fcd-3e08a99d24dd"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "85e7b64e-4a34-4a3d-a95f-d5ce364593b5"
+            }
+          },
+          {
+            "frame": 0.26666666666666666,
+            "value": {
+              "__uuid__": "6c224910-3d3a-4c66-919c-c895def03a97"
+            }
+          },
+          {
+            "frame": 0.3333333333333333,
+            "value": {
+              "__uuid__": "38ca1592-1557-47b2-947a-e1f325e0e3dd"
+            }
+          },
+          {
+            "frame": 0.4,
+            "value": {
+              "__uuid__": "7908e2b7-011e-4740-9ce9-8e5bb5c5272d"
+            }
+          },
+          {
+            "frame": 0.4666666666666667,
+            "value": {
+              "__uuid__": "7b839e69-d9f2-46cb-88f0-6cdf734ac4bf"
+            }
+          },
+          {
+            "frame": 0.5333333333333333,
+            "value": {
+              "__uuid__": "d04dcffb-cb33-4ff9-bca4-a1850655798f"
+            }
+          },
+          {
+            "frame": 0.6,
+            "value": {
+              "__uuid__": "85e7b64e-4a34-4a3d-a95f-d5ce364593b5"
+            }
+          },
+          {
+            "frame": 0.6666666666666666,
+            "value": {
+              "__uuid__": "3c2c2d06-9d4c-4eee-b42d-ab3963a2fb83"
+            }
+          },
+          {
+            "frame": 0.7333333333333333,
+            "value": {
+              "__uuid__": "a64bc412-651d-4b4f-a463-887a2ca61a1d"
+            }
+          },
+          {
+            "frame": 0.8,
+            "value": {
+              "__uuid__": "d6c33bc1-10f0-4912-8fcd-3e08a99d24dd"
+            }
+          },
+          {
+            "frame": 0.8666666666666667,
+            "value": {
+              "__uuid__": "e52cf987-b040-4d0b-8c28-0a5512a87005"
+            }
+          },
+          {
+            "frame": 0.9333333333333333,
+            "value": {
+              "__uuid__": "d04dcffb-cb33-4ff9-bca4-a1850655798f"
+            }
+          },
+          {
+            "frame": 1,
+            "value": {
+              "__uuid__": "85e7b64e-4a34-4a3d-a95f-d5ce364593b5"
+            }
+          },
+          {
+            "frame": 1.0666666666666667,
+            "value": {
+              "__uuid__": "6c224910-3d3a-4c66-919c-c895def03a97"
+            }
+          },
+          {
+            "frame": 1.1333333333333333,
+            "value": {
+              "__uuid__": "38ca1592-1557-47b2-947a-e1f325e0e3dd"
+            }
+          },
+          {
+            "frame": 1.2,
+            "value": {
+              "__uuid__": "7908e2b7-011e-4740-9ce9-8e5bb5c5272d"
+            }
+          },
+          {
+            "frame": 1.2666666666666666,
+            "value": {
+              "__uuid__": "7b839e69-d9f2-46cb-88f0-6cdf734ac4bf"
+            }
+          },
+          {
+            "frame": 1.3333333333333333,
+            "value": {
+              "__uuid__": "d6c33bc1-10f0-4912-8fcd-3e08a99d24dd"
+            }
+          },
+          {
+            "frame": 1.4,
+            "value": {
+              "__uuid__": "a64bc412-651d-4b4f-a463-887a2ca61a1d"
+            }
+          },
+          {
+            "frame": 1.4666666666666666,
+            "value": {
+              "__uuid__": "3c2c2d06-9d4c-4eee-b42d-ab3963a2fb83"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

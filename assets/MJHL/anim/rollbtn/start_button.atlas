@@ -1,0 +1,229 @@
+
+start_button.png
+size: 970,942
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_vfx_g
+  rotate: true
+  xy: 2, 764
+  size: 138, 139
+  orig: 138, 139
+  offset: 0, 0
+  index: -1
+guangquan2
+  rotate: false
+  xy: 838, 812
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+spin_base
+  rotate: true
+  xy: 143, 706
+  size: 180, 192
+  orig: 186, 195
+  offset: 3, 3
+  index: -1
+spin_flare_a
+  rotate: false
+  xy: 337, 698
+  size: 278, 184
+  orig: 278, 184
+  offset: 0, 0
+  index: -1
+spin_glow_d
+  rotate: true
+  xy: 720, 827
+  size: 113, 116
+  orig: 113, 116
+  offset: 0, 0
+  index: -1
+spin_vfx_a_00
+  rotate: false
+  xy: 617, 580
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_01
+  rotate: false
+  xy: 2, 474
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_02
+  rotate: false
+  xy: 244, 466
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_03
+  rotate: false
+  xy: 486, 348
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_04
+  rotate: false
+  xy: 728, 348
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_05
+  rotate: false
+  xy: 2, 242
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_06
+  rotate: false
+  xy: 244, 234
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_07
+  rotate: false
+  xy: 486, 116
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_08
+  rotate: false
+  xy: 728, 116
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_09
+  rotate: false
+  xy: 2, 10
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_10
+  rotate: false
+  xy: 244, 2
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_b_02
+  rotate: true
+  xy: 74, 904
+  size: 36, 88
+  orig: 36, 88
+  offset: 0, 0
+  index: -1
+spin_vfx_b_03
+  rotate: true
+  xy: 262, 888
+  size: 52, 108
+  orig: 52, 108
+  offset: 0, 0
+  index: -1
+spin_vfx_b_04
+  rotate: true
+  xy: 484, 884
+  size: 56, 116
+  orig: 56, 116
+  offset: 0, 0
+  index: -1
+spin_vfx_b_05
+  rotate: true
+  xy: 602, 884
+  size: 56, 116
+  orig: 56, 116
+  offset: 0, 0
+  index: -1
+spin_vfx_b_06
+  rotate: true
+  xy: 372, 888
+  size: 52, 110
+  orig: 52, 110
+  offset: 0, 0
+  index: -1
+spin_vfx_b_07
+  rotate: true
+  xy: 164, 896
+  size: 44, 96
+  orig: 44, 96
+  offset: 0, 0
+  index: -1
+spin_vfx_b_08
+  rotate: true
+  xy: 2, 914
+  size: 26, 70
+  orig: 26, 70
+  offset: 0, 0
+  index: -1
+
+start_button2.png
+size: 970,466
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+spin_vfx_a_11
+  rotate: false
+  xy: 2, 234
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_12
+  rotate: false
+  xy: 2, 2
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_13
+  rotate: false
+  xy: 244, 234
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_14
+  rotate: false
+  xy: 244, 2
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_15
+  rotate: false
+  xy: 486, 234
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_16
+  rotate: false
+  xy: 486, 2
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_17
+  rotate: false
+  xy: 728, 234
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+spin_vfx_a_18
+  rotate: false
+  xy: 728, 2
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1

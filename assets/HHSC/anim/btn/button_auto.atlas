@@ -1,0 +1,13 @@
+
+button_auto.png
+size: 170,177
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+spin_button_2
+  rotate: false
+  xy: 2, 2
+  size: 166, 173
+  orig: 166, 173
+  offset: 0, 0
+  index: -1

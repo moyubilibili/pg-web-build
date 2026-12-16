@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "3250c40d-484e-40c3-a4f0-5a782db464f2",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 387,
+  "height": 517,
+  "platformSettings": {},
+  "subMetas": {
+    "h_orange_atlas_symbols": {
+      "ver": "1.0.4",
+      "uuid": "f36543cd-3b7e-4c1a-8e5f-8bce25bae02b",
+      "rawTextureUuid": "3250c40d-484e-40c3-a4f0-5a782db464f2",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -1.5,
+      "trimX": 2,
+      "trimY": 5,
+      "width": 383,
+      "height": 510,
+      "rawWidth": 387,
+      "rawHeight": 517,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

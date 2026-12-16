@@ -1,0 +1,255 @@
+
+mfxz_jiesuan.png
+size: 992,866
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_btn_vfx_a_add_00
+  rotate: false
+  xy: 2, 200
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_01
+  rotate: false
+  xy: 497, 200
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_02
+  rotate: false
+  xy: 2, 2
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_03
+  rotate: false
+  xy: 497, 2
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_11
+  rotate: false
+  xy: 372, 398
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+btn_collect
+  rotate: false
+  xy: 151, 786
+  size: 179, 78
+  orig: 182, 79
+  offset: 2, 1
+  index: -1
+tw_coin_00
+  rotate: false
+  xy: 717, 770
+  size: 94, 94
+  orig: 96, 96
+  offset: 1, 1
+  index: -1
+tw_coin_01
+  rotate: true
+  xy: 525, 779
+  size: 85, 94
+  orig: 88, 96
+  offset: 2, 1
+  index: -1
+tw_coin_02
+  rotate: true
+  xy: 2, 843
+  size: 21, 94
+  orig: 24, 96
+  offset: 2, 1
+  index: -1
+tw_coin_03
+  rotate: true
+  xy: 332, 786
+  size: 78, 94
+  orig: 82, 96
+  offset: 2, 1
+  index: -1
+tw_coin_04
+  rotate: true
+  xy: 621, 772
+  size: 92, 94
+  orig: 94, 96
+  offset: 1, 1
+  index: -1
+tw_coin_05
+  rotate: false
+  xy: 813, 770
+  size: 94, 94
+  orig: 96, 96
+  offset: 1, 1
+  index: -1
+tw_vfx_a_screen_00
+  rotate: true
+  xy: 98, 814
+  size: 50, 51
+  orig: 50, 51
+  offset: 0, 0
+  index: -1
+tw_vfx_a_screen_01
+  rotate: true
+  xy: 428, 780
+  size: 84, 95
+  orig: 84, 95
+  offset: 0, 0
+  index: -1
+tw_vfx_a_screen_02
+  rotate: true
+  xy: 2, 636
+  size: 148, 157
+  orig: 148, 157
+  offset: 0, 0
+  index: -1
+tw_vfx_a_screen_03
+  rotate: true
+  xy: 161, 616
+  size: 168, 171
+  orig: 168, 171
+  offset: 0, 0
+  index: -1
+tw_vfx_a_screen_04
+  rotate: true
+  xy: 334, 610
+  size: 168, 173
+  orig: 168, 173
+  offset: 0, 0
+  index: -1
+tw_vfx_a_screen_05
+  rotate: true
+  xy: 509, 598
+  size: 172, 181
+  orig: 172, 181
+  offset: 0, 0
+  index: -1
+tw_vfx_a_screen_06
+  rotate: true
+  xy: 692, 596
+  size: 172, 183
+  orig: 172, 183
+  offset: 0, 0
+  index: -1
+tw_vfx_a_screen_07
+  rotate: true
+  xy: 2, 442
+  size: 172, 183
+  orig: 172, 183
+  offset: 0, 0
+  index: -1
+tw_vfx_a_screen_08
+  rotate: true
+  xy: 187, 436
+  size: 172, 183
+  orig: 172, 183
+  offset: 0, 0
+  index: -1
+
+mfxz_jiesuan2.png
+size: 992,898
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_btn_vfx_a_add_04
+  rotate: false
+  xy: 2, 700
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_05
+  rotate: false
+  xy: 497, 700
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_06
+  rotate: false
+  xy: 2, 502
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_07
+  rotate: false
+  xy: 497, 502
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_08
+  rotate: false
+  xy: 2, 304
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_09
+  rotate: false
+  xy: 497, 304
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_10
+  rotate: false
+  xy: 2, 106
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+fsw_num_vfx_b_screen
+  rotate: false
+  xy: 497, 2
+  size: 300, 300
+  orig: 300, 300
+  offset: 0, 0
+  index: -1
+
+mfxz_jiesuan3.png
+size: 999,633
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_btn
+  rotate: false
+  xy: 2, 360
+  size: 649, 271
+  orig: 702, 278
+  offset: 25, 0
+  index: -1
+bl_btn_vfx_b_add
+  rotate: false
+  xy: 2, 2
+  size: 676, 283
+  orig: 676, 283
+  offset: 0, 0
+  index: -1
+bl_vfx_d_screen
+  rotate: false
+  xy: 653, 287
+  size: 344, 344
+  orig: 344, 344
+  offset: 0, 0
+  index: -1
+
+mfxz_jiesuan4.png
+size: 458,987
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tw_bg
+  rotate: false
+  xy: 2, 2
+  size: 454, 983
+  orig: 454, 983
+  offset: 0, 0
+  index: -1

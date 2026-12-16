@@ -1,0 +1,146 @@
+
+zhongjiang-xianlu.png
+size: 1742,372
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xlz/payline_00
+  rotate: false
+  xy: 2, 298
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_01
+  rotate: false
+  xy: 872, 335
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_02
+  rotate: false
+  xy: 2, 261
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_03
+  rotate: false
+  xy: 872, 298
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_04
+  rotate: false
+  xy: 2, 224
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_05
+  rotate: false
+  xy: 872, 261
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_06
+  rotate: false
+  xy: 2, 187
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_07
+  rotate: false
+  xy: 872, 224
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_08
+  rotate: false
+  xy: 2, 150
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_09
+  rotate: false
+  xy: 872, 187
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_10
+  rotate: false
+  xy: 2, 113
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_11
+  rotate: false
+  xy: 872, 150
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_12
+  rotate: false
+  xy: 2, 76
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_13
+  rotate: false
+  xy: 872, 113
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_14
+  rotate: false
+  xy: 2, 39
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_15
+  rotate: false
+  xy: 872, 76
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_16
+  rotate: false
+  xy: 2, 2
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_17
+  rotate: false
+  xy: 872, 39
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_18
+  rotate: false
+  xy: 872, 2
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1
+xlz/payline_19
+  rotate: false
+  xy: 2, 335
+  size: 868, 35
+  orig: 868, 35
+  offset: 0, 0
+  index: -1

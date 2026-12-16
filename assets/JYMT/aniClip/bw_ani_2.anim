@@ -1,0 +1,19 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "bw_ani_2",
+  "_duration": 5.016666666666667,
+  "curveData": {
+    "props": {
+      "angle": [
+        {
+          "frame": 0,
+          "value": 0
+        },
+        {
+          "frame": 5.016666666666667,
+          "value": -90
+        }
+      ]
+    }
+  }
+}

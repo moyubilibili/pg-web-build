@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "8b2c6a7d-1882-4427-99e0-01ac4e6d9011",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 375,
+  "height": 1005,
+  "platformSettings": {},
+  "subMetas": {
+    "h_ruyi_atlas_symbols": {
+      "ver": "1.0.4",
+      "uuid": "12feaf41-d5cd-46f0-a03e-85d8930fc0c9",
+      "rawTextureUuid": "8b2c6a7d-1882-4427-99e0-01ac4e6d9011",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 3,
+      "trimY": 2,
+      "width": 369,
+      "height": 1001,
+      "rawWidth": 375,
+      "rawHeight": 1005,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

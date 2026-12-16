@@ -1,0 +1,45 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "auto_hower",
+  "_duration": 1.5,
+  "curveData": {
+    "props": {
+      "opacity": [
+        {
+          "frame": 0,
+          "value": 255
+        },
+        {
+          "frame": 0.36666666666666664,
+          "value": 255
+        },
+        {
+          "frame": 0.5666666666666667,
+          "value": 0
+        },
+        {
+          "frame": 1.5,
+          "value": 0
+        }
+      ],
+      "scale": [
+        {
+          "frame": 0,
+          "value": {
+            "x": 1,
+            "y": 1,
+            "__type__": "cc.Vec2"
+          }
+        },
+        {
+          "frame": 0.5,
+          "value": {
+            "x": 1.7,
+            "y": 1.7,
+            "__type__": "cc.Vec2"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,117 @@
+
+mfxz_ks_buttom.png
+size: 973,851
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_btn
+  rotate: true
+  xy: 680, 200
+  size: 649, 271
+  orig: 702, 278
+  offset: 25, 0
+  index: -1
+bl_btn_vfx_a_add_00
+  rotate: true
+  xy: 2, 71
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_01
+  rotate: true
+  xy: 200, 71
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_02
+  rotate: false
+  xy: 398, 2
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_b_add
+  rotate: false
+  xy: 2, 566
+  size: 676, 283
+  orig: 676, 283
+  offset: 0, 0
+  index: -1
+btn_start
+  rotate: true
+  xy: 893, 17
+  size: 181, 78
+  orig: 183, 79
+  offset: 1, 1
+  index: -1
+
+mfxz_ks_buttom2.png
+size: 992,893
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_btn_vfx_a_add_03
+  rotate: true
+  xy: 2, 398
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_04
+  rotate: false
+  xy: 2, 200
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_05
+  rotate: false
+  xy: 2, 2
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_06
+  rotate: true
+  xy: 200, 398
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_07
+  rotate: true
+  xy: 398, 398
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_08
+  rotate: false
+  xy: 497, 200
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_09
+  rotate: false
+  xy: 497, 2
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_10
+  rotate: true
+  xy: 596, 398
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1
+bl_btn_vfx_a_add_11
+  rotate: true
+  xy: 794, 398
+  size: 493, 196
+  orig: 493, 196
+  offset: 0, 0
+  index: -1

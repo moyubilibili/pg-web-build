@@ -1,0 +1,90 @@
+
+icon-zhongjiang.png
+size: 458,1029
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+payselect_coin_00
+  rotate: false
+  xy: 64, 23
+  size: 104, 107
+  orig: 305, 370
+  offset: 102, 210
+  index: -1
+payselect_coin_01
+  rotate: false
+  xy: 249, 286
+  size: 164, 156
+  orig: 305, 370
+  offset: 79, 187
+  index: -1
+payselect_coin_02
+  rotate: false
+  xy: 249, 444
+  size: 196, 179
+  orig: 305, 370
+  offset: 67, 168
+  index: -1
+payselect_coin_03
+  rotate: true
+  xy: 253, 812
+  size: 215, 203
+  orig: 305, 370
+  offset: 55, 147
+  index: -1
+payselect_coin_04
+  rotate: true
+  xy: 246, 58
+  size: 226, 210
+  orig: 305, 370
+  offset: 48, 133
+  index: -1
+payselect_coin_05
+  rotate: false
+  xy: 2, 132
+  size: 242, 220
+  orig: 305, 370
+  offset: 42, 109
+  index: -1
+payselect_coin_06
+  rotate: false
+  xy: 2, 790
+  size: 249, 237
+  orig: 305, 370
+  offset: 33, 83
+  index: -1
+payselect_coin_07
+  rotate: false
+  xy: 2, 544
+  size: 245, 244
+  orig: 305, 370
+  offset: 31, 61
+  index: -1
+payselect_coin_08
+  rotate: true
+  xy: 2, 354
+  size: 188, 245
+  orig: 305, 370
+  offset: 32, 36
+  index: -1
+payselect_coin_09
+  rotate: true
+  xy: 253, 625
+  size: 185, 200
+  orig: 305, 370
+  offset: 33, 7
+  index: -1
+payselect_coin_10
+  rotate: true
+  xy: 2, 2
+  size: 54, 60
+  orig: 305, 370
+  offset: 163, 76
+  index: -1
+payselect_coin_11
+  rotate: false
+  xy: 64, 5
+  size: 11, 16
+  orig: 305, 370
+  offset: 207, 52
+  index: -1

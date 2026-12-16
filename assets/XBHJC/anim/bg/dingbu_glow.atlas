@@ -1,0 +1,410 @@
+
+dingbu_glow.png
+size: 1023,946
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+env_glow_add_00
+  rotate: false
+  xy: 673, 648
+  size: 191, 151
+  orig: 213, 167
+  offset: 14, 1
+  index: -1
+env_glow_add_01
+  rotate: false
+  xy: 404, 501
+  size: 191, 151
+  orig: 213, 167
+  offset: 14, 1
+  index: -1
+env_glow_add_02
+  rotate: false
+  xy: 597, 495
+  size: 191, 151
+  orig: 213, 167
+  offset: 14, 1
+  index: -1
+env_glow_add_03
+  rotate: false
+  xy: 790, 465
+  size: 193, 151
+  orig: 213, 167
+  offset: 13, 1
+  index: -1
+env_glow_add_04
+  rotate: false
+  xy: 2, 355
+  size: 193, 151
+  orig: 213, 167
+  offset: 13, 1
+  index: -1
+env_glow_add_05
+  rotate: false
+  xy: 197, 355
+  size: 193, 151
+  orig: 213, 167
+  offset: 13, 1
+  index: -1
+env_glow_add_06
+  rotate: false
+  xy: 392, 348
+  size: 193, 151
+  orig: 213, 167
+  offset: 13, 1
+  index: -1
+env_glow_add_07
+  rotate: false
+  xy: 587, 342
+  size: 195, 151
+  orig: 213, 167
+  offset: 11, 1
+  index: -1
+env_glow_add_08
+  rotate: false
+  xy: 784, 312
+  size: 195, 151
+  orig: 213, 167
+  offset: 11, 1
+  index: -1
+env_glow_add_09
+  rotate: false
+  xy: 2, 202
+  size: 199, 151
+  orig: 213, 167
+  offset: 7, 1
+  index: -1
+env_glow_add_10
+  rotate: false
+  xy: 778, 159
+  size: 201, 151
+  orig: 213, 167
+  offset: 6, 1
+  index: -1
+env_glow_add_11
+  rotate: false
+  xy: 195, 42
+  size: 201, 151
+  orig: 213, 167
+  offset: 6, 1
+  index: -1
+env_glow_add_12
+  rotate: false
+  xy: 398, 36
+  size: 203, 151
+  orig: 213, 167
+  offset: 5, 1
+  index: -1
+env_glow_add_13
+  rotate: false
+  xy: 603, 2
+  size: 203, 155
+  orig: 213, 167
+  offset: 5, 1
+  index: -1
+env_glow_add_14
+  rotate: false
+  xy: 808, 2
+  size: 205, 155
+  orig: 213, 167
+  offset: 4, 1
+  index: -1
+env_glow_add_18
+  rotate: true
+  xy: 866, 618
+  size: 181, 155
+  orig: 213, 167
+  offset: 23, 1
+  index: -1
+env_glow_add_19
+  rotate: false
+  xy: 203, 198
+  size: 187, 155
+  orig: 213, 167
+  offset: 17, 1
+  index: -1
+env_glow_add_26
+  rotate: false
+  xy: 2, 47
+  size: 191, 153
+  orig: 213, 167
+  offset: 14, 1
+  index: -1
+env_glow_add_27
+  rotate: false
+  xy: 392, 195
+  size: 191, 151
+  orig: 213, 167
+  offset: 14, 1
+  index: -1
+env_glow_add_28
+  rotate: false
+  xy: 585, 189
+  size: 191, 151
+  orig: 213, 167
+  offset: 14, 1
+  index: -1
+ib_vfx_j_normal_00
+  rotate: false
+  xy: 2, 508
+  size: 400, 146
+  orig: 404, 150
+  offset: 2, 2
+  index: -1
+ib_vfx_j_normal_20
+  rotate: false
+  xy: 2, 802
+  size: 392, 142
+  orig: 396, 146
+  offset: 2, 1
+  index: -1
+ib_vfx_j_normal_21
+  rotate: false
+  xy: 396, 802
+  size: 391, 142
+  orig: 394, 144
+  offset: 1, 1
+  index: -1
+ib_vfx_j_normal_22
+  rotate: false
+  xy: 789, 801
+  size: 219, 143
+  orig: 392, 146
+  offset: 2, 1
+  index: -1
+ib_vfx_j_normal_23
+  rotate: false
+  xy: 2, 656
+  size: 219, 144
+  orig: 222, 146
+  offset: 1, 1
+  index: -1
+ib_vfx_j_normal_24
+  rotate: false
+  xy: 223, 656
+  size: 219, 144
+  orig: 222, 148
+  offset: 1, 2
+  index: -1
+ib_vfx_j_normal_25
+  rotate: false
+  xy: 444, 654
+  size: 227, 146
+  orig: 230, 150
+  offset: 2, 1
+  index: -1
+
+dingbu_glow2.png
+size: 1016,955
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+env_glow_add_15
+  rotate: false
+  xy: 800, 2
+  size: 203, 155
+  orig: 213, 167
+  offset: 5, 1
+  index: -1
+ib_vfx_j_normal_01
+  rotate: false
+  xy: 2, 778
+  size: 400, 175
+  orig: 404, 178
+  offset: 2, 1
+  index: -1
+ib_vfx_j_normal_02
+  rotate: false
+  xy: 404, 777
+  size: 399, 176
+  orig: 402, 180
+  offset: 1, 1
+  index: -1
+ib_vfx_j_normal_03
+  rotate: false
+  xy: 2, 600
+  size: 399, 176
+  orig: 402, 180
+  offset: 2, 2
+  index: -1
+ib_vfx_j_normal_04
+  rotate: false
+  xy: 403, 598
+  size: 398, 177
+  orig: 400, 180
+  offset: 1, 1
+  index: -1
+ib_vfx_j_normal_05
+  rotate: false
+  xy: 401, 32
+  size: 397, 178
+  orig: 400, 180
+  offset: 2, 1
+  index: -1
+ib_vfx_j_normal_10
+  rotate: true
+  xy: 800, 159
+  size: 394, 209
+  orig: 402, 210
+  offset: 3, 1
+  index: -1
+ib_vfx_j_normal_11
+  rotate: true
+  xy: 805, 555
+  size: 398, 209
+  orig: 402, 212
+  offset: 3, 3
+  index: -1
+ib_vfx_j_normal_12
+  rotate: false
+  xy: 401, 212
+  size: 397, 189
+  orig: 402, 194
+  offset: 3, 1
+  index: -1
+ib_vfx_j_normal_13
+  rotate: false
+  xy: 2, 211
+  size: 397, 191
+  orig: 400, 196
+  offset: 2, 1
+  index: -1
+ib_vfx_j_normal_14
+  rotate: false
+  xy: 401, 403
+  size: 397, 193
+  orig: 400, 198
+  offset: 2, 2
+  index: -1
+ib_vfx_j_normal_16
+  rotate: false
+  xy: 2, 404
+  size: 397, 194
+  orig: 400, 200
+  offset: 2, 2
+  index: -1
+ib_vfx_j_normal_17
+  rotate: false
+  xy: 2, 14
+  size: 396, 195
+  orig: 400, 200
+  offset: 3, 2
+  index: -1
+
+dingbu_glow3.png
+size: 955,930
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bottom_ray_screen
+  rotate: true
+  xy: 400, 320
+  size: 244, 322
+  orig: 244, 322
+  offset: 0, 0
+  index: -1
+env_glow_add_16
+  rotate: true
+  xy: 798, 733
+  size: 195, 155
+  orig: 213, 167
+  offset: 12, 1
+  index: -1
+env_glow_add_17
+  rotate: true
+  xy: 796, 540
+  size: 191, 155
+  orig: 213, 167
+  offset: 16, 1
+  index: -1
+env_glow_add_20
+  rotate: false
+  xy: 590, 69
+  size: 187, 155
+  orig: 213, 167
+  offset: 17, 1
+  index: -1
+env_glow_add_21
+  rotate: true
+  xy: 779, 37
+  size: 187, 155
+  orig: 213, 167
+  offset: 17, 1
+  index: -1
+env_glow_add_22
+  rotate: false
+  xy: 399, 163
+  size: 189, 155
+  orig: 213, 167
+  offset: 16, 1
+  index: -1
+env_glow_add_23
+  rotate: false
+  xy: 399, 6
+  size: 189, 155
+  orig: 213, 167
+  offset: 16, 1
+  index: -1
+env_glow_add_24
+  rotate: false
+  xy: 724, 383
+  size: 191, 155
+  orig: 213, 167
+  offset: 14, 1
+  index: -1
+env_glow_add_25
+  rotate: false
+  xy: 724, 226
+  size: 191, 155
+  orig: 213, 167
+  offset: 14, 1
+  index: -1
+ib_vfx_j_normal_06
+  rotate: false
+  xy: 400, 749
+  size: 396, 179
+  orig: 398, 182
+  offset: 1, 1
+  index: -1
+ib_vfx_j_normal_07
+  rotate: false
+  xy: 2, 2
+  size: 395, 179
+  orig: 398, 182
+  offset: 1, 1
+  index: -1
+ib_vfx_j_normal_08
+  rotate: false
+  xy: 2, 366
+  size: 395, 180
+  orig: 398, 182
+  offset: 1, 1
+  index: -1
+ib_vfx_j_normal_09
+  rotate: false
+  xy: 400, 566
+  size: 394, 181
+  orig: 398, 210
+  offset: 1, 1
+  index: -1
+ib_vfx_j_normal_15
+  rotate: false
+  xy: 2, 734
+  size: 396, 194
+  orig: 400, 198
+  offset: 2, 2
+  index: -1
+ib_vfx_j_normal_18
+  rotate: false
+  xy: 2, 548
+  size: 396, 184
+  orig: 398, 200
+  offset: 1, 11
+  index: -1
+ib_vfx_j_normal_19
+  rotate: false
+  xy: 2, 183
+  size: 394, 181
+  orig: 400, 190
+  offset: 4, 5
+  index: -1

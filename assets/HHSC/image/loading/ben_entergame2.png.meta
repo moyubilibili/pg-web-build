@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "0e7a47b2-aa68-487c-9528-5e7c22fc155e",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 329,
+  "height": 75,
+  "platformSettings": {},
+  "subMetas": {
+    "ben_entergame2": {
+      "ver": "1.0.4",
+      "uuid": "b525d386-db7d-481d-a366-6edf73b33ae2",
+      "rawTextureUuid": "0e7a47b2-aa68-487c-9528-5e7c22fc155e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 329,
+      "height": 75,
+      "rawWidth": 329,
+      "rawHeight": 75,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,125 @@
+
+duobao-di-glow.png
+size: 782,982
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+slowdrop_glow_00
+  rotate: false
+  xy: 2, 702
+  size: 318, 138
+  orig: 318, 138
+  offset: 0, 0
+  index: -1
+slowdrop_glow_01
+  rotate: false
+  xy: 322, 842
+  size: 318, 138
+  orig: 318, 138
+  offset: 0, 0
+  index: -1
+slowdrop_glow_02
+  rotate: false
+  xy: 2, 562
+  size: 318, 138
+  orig: 318, 138
+  offset: 0, 0
+  index: -1
+slowdrop_glow_03
+  rotate: false
+  xy: 322, 702
+  size: 318, 138
+  orig: 318, 138
+  offset: 0, 0
+  index: -1
+slowdrop_glow_04
+  rotate: false
+  xy: 2, 2
+  size: 316, 138
+  orig: 316, 138
+  offset: 0, 0
+  index: -1
+slowdrop_glow_05
+  rotate: false
+  xy: 322, 142
+  size: 316, 138
+  orig: 316, 138
+  offset: 0, 0
+  index: -1
+slowdrop_glow_06
+  rotate: false
+  xy: 2, 422
+  size: 318, 138
+  orig: 318, 138
+  offset: 0, 0
+  index: -1
+slowdrop_glow_07
+  rotate: false
+  xy: 322, 562
+  size: 318, 138
+  orig: 318, 138
+  offset: 0, 0
+  index: -1
+slowdrop_glow_08
+  rotate: true
+  xy: 642, 662
+  size: 318, 138
+  orig: 318, 138
+  offset: 0, 0
+  index: -1
+slowdrop_glow_09
+  rotate: false
+  xy: 2, 282
+  size: 318, 138
+  orig: 318, 138
+  offset: 0, 0
+  index: -1
+slowdrop_glow_10
+  rotate: false
+  xy: 320, 2
+  size: 316, 138
+  orig: 316, 138
+  offset: 0, 0
+  index: -1
+slowdrop_glow_11
+  rotate: false
+  xy: 322, 422
+  size: 318, 138
+  orig: 318, 138
+  offset: 0, 0
+  index: -1
+slowdrop_glow_12
+  rotate: false
+  xy: 2, 142
+  size: 318, 138
+  orig: 318, 138
+  offset: 0, 0
+  index: -1
+slowdrop_glow_13
+  rotate: false
+  xy: 322, 282
+  size: 318, 138
+  orig: 318, 138
+  offset: 0, 0
+  index: -1
+slowdrop_glow_14
+  rotate: true
+  xy: 642, 342
+  size: 318, 138
+  orig: 318, 138
+  offset: 0, 0
+  index: -1
+slowdrop_glow_15
+  rotate: true
+  xy: 642, 24
+  size: 316, 138
+  orig: 316, 138
+  offset: 0, 0
+  index: -1
+slowdrop_glow_16
+  rotate: false
+  xy: 2, 842
+  size: 318, 138
+  orig: 318, 138
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,564 @@
+
+kg-denglu.png
+size: 2019,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+iamge/bo-dian-01_00000
+  rotate: true
+  xy: 2, 1541
+  size: 143, 250
+  orig: 143, 256
+  offset: 0, 6
+  index: -1
+iamge/bo-dian-02_00000
+  rotate: true
+  xy: 1642, 1479
+  size: 143, 249
+  orig: 143, 256
+  offset: 0, 7
+  index: -1
+iamge/button-di
+  rotate: false
+  xy: 381, 1950
+  size: 523, 96
+  orig: 523, 96
+  offset: 0, 0
+  index: -1
+iamge/button-txt
+  rotate: false
+  xy: 2, 2018
+  size: 57, 28
+  orig: 57, 28
+  offset: 0, 0
+  index: -1
+iamge/dic-qiu-st_00000
+  rotate: false
+  xy: 1107, 193
+  size: 370, 362
+  orig: 480, 460
+  offset: 53, 61
+  index: -1
+iamge/dic-qiu-st_00002
+  rotate: true
+  xy: 372, 288
+  size: 368, 362
+  orig: 480, 460
+  offset: 54, 61
+  index: -1
+iamge/dic-qiu-st_00005
+  rotate: false
+  xy: 2, 2
+  size: 368, 362
+  orig: 480, 460
+  offset: 54, 61
+  index: -1
+iamge/dic-qiu-st_00010
+  rotate: false
+  xy: 736, 226
+  size: 369, 362
+  orig: 480, 460
+  offset: 53, 61
+  index: -1
+iamge/dic-qiu_00000
+  rotate: false
+  xy: 2, 1030
+  size: 368, 330
+  orig: 452, 432
+  offset: 39, 42
+  index: -1
+iamge/dic-qiu_00001
+  rotate: false
+  xy: 372, 990
+  size: 368, 330
+  orig: 452, 432
+  offset: 39, 42
+  index: -1
+iamge/dic-qiu_00002
+  rotate: false
+  xy: 742, 922
+  size: 367, 330
+  orig: 452, 432
+  offset: 39, 42
+  index: -1
+iamge/dic-qiu_00003
+  rotate: false
+  xy: 1111, 889
+  size: 369, 330
+  orig: 452, 432
+  offset: 38, 42
+  index: -1
+iamge/dic-qiu_00004
+  rotate: false
+  xy: 1482, 782
+  size: 368, 330
+  orig: 452, 432
+  offset: 39, 42
+  index: -1
+iamge/dic-qiu_00005
+  rotate: false
+  xy: 2, 698
+  size: 368, 330
+  orig: 452, 432
+  offset: 39, 42
+  index: -1
+iamge/dic-qiu_00006
+  rotate: false
+  xy: 372, 658
+  size: 367, 330
+  orig: 452, 432
+  offset: 39, 42
+  index: -1
+iamge/dic-qiu_00007
+  rotate: false
+  xy: 1111, 557
+  size: 369, 330
+  orig: 452, 432
+  offset: 38, 42
+  index: -1
+iamge/dic-qiu_00008
+  rotate: false
+  xy: 741, 590
+  size: 368, 330
+  orig: 452, 432
+  offset: 39, 42
+  index: -1
+iamge/dic-qiu_00009
+  rotate: false
+  xy: 1482, 450
+  size: 368, 330
+  orig: 452, 432
+  offset: 39, 42
+  index: -1
+iamge/dic-qiu_00010
+  rotate: false
+  xy: 2, 366
+  size: 368, 330
+  orig: 452, 432
+  offset: 39, 42
+  index: -1
+iamge/glow-01
+  rotate: false
+  xy: 1448, 1221
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+iamge/li-dian
+  rotate: false
+  xy: 558, 1322
+  size: 205, 197
+  orig: 256, 256
+  offset: 22, 31
+  index: -1
+iamge/logo-bodian-glow_00000
+  rotate: false
+  xy: 277, 1666
+  size: 277, 141
+  orig: 279, 158
+  offset: 2, 17
+  index: -1
+iamge/logo-bodian-glow_00001
+  rotate: false
+  xy: 831, 1768
+  size: 276, 140
+  orig: 279, 158
+  offset: 3, 18
+  index: -1
+iamge/logo-bodian-glow_00002
+  rotate: false
+  xy: 2, 1377
+  size: 273, 143
+  orig: 279, 158
+  offset: 4, 15
+  index: -1
+iamge/logo-bodian-glow_00003
+  rotate: false
+  xy: 556, 1665
+  size: 271, 142
+  orig: 279, 158
+  offset: 4, 16
+  index: -1
+iamge/logo-bodian-glow_00004
+  rotate: false
+  xy: 1109, 1768
+  size: 268, 140
+  orig: 279, 158
+  offset: 5, 18
+  index: -1
+iamge/logo-bodian-glow_00005
+  rotate: false
+  xy: 1731, 1909
+  size: 271, 137
+  orig: 279, 158
+  offset: 4, 21
+  index: -1
+iamge/logo-bodian-glow_00006
+  rotate: false
+  xy: 906, 1910
+  size: 272, 136
+  orig: 279, 158
+  offset: 4, 22
+  index: -1
+iamge/logo-bodian-glow_00007
+  rotate: false
+  xy: 1180, 1910
+  size: 273, 136
+  orig: 279, 158
+  offset: 4, 22
+  index: -1
+iamge/logo-bodian-glow_00008
+  rotate: false
+  xy: 1455, 1910
+  size: 274, 136
+  orig: 279, 158
+  offset: 3, 22
+  index: -1
+iamge/logo-bodian-glow_00009
+  rotate: false
+  xy: 2, 1828
+  size: 276, 137
+  orig: 279, 158
+  offset: 2, 21
+  index: -1
+iamge/logo-bodian-glow_00010
+  rotate: false
+  xy: 280, 1809
+  size: 276, 139
+  orig: 279, 158
+  offset: 2, 19
+  index: -1
+iamge/logo-bodian-glow_00011
+  rotate: false
+  xy: 829, 1625
+  size: 278, 141
+  orig: 279, 158
+  offset: 1, 17
+  index: -1
+iamge/logo-bodian-glow_00012
+  rotate: false
+  xy: 1109, 1625
+  size: 278, 141
+  orig: 279, 158
+  offset: 1, 17
+  index: -1
+iamge/logo-bodian-glow_00013
+  rotate: false
+  xy: 254, 1522
+  size: 277, 142
+  orig: 279, 158
+  offset: 2, 16
+  index: -1
+iamge/logo-bodian-glow_00014
+  rotate: false
+  xy: 533, 1521
+  size: 277, 142
+  orig: 279, 158
+  offset: 2, 16
+  index: -1
+iamge/logo-bodian-glow_00015
+  rotate: false
+  xy: 812, 1481
+  size: 276, 142
+  orig: 279, 158
+  offset: 2, 16
+  index: -1
+iamge/logo-bodian-glow_00016
+  rotate: false
+  xy: 1090, 1481
+  size: 274, 142
+  orig: 279, 158
+  offset: 4, 16
+  index: -1
+iamge/logo-bodian-glow_00017
+  rotate: false
+  xy: 1366, 1480
+  size: 274, 142
+  orig: 279, 158
+  offset: 4, 16
+  index: -1
+iamge/logo-bodian-glow_00018
+  rotate: false
+  xy: 1389, 1624
+  size: 274, 141
+  orig: 279, 158
+  offset: 3, 17
+  index: -1
+iamge/logo-bodian-glow_00019
+  rotate: false
+  xy: 1379, 1768
+  size: 274, 140
+  orig: 279, 158
+  offset: 2, 18
+  index: -1
+iamge/logo-bodian-glow_00020
+  rotate: false
+  xy: 558, 1809
+  size: 271, 139
+  orig: 279, 158
+  offset: 2, 19
+  index: -1
+iamge/logo-bodian-glow_00021
+  rotate: false
+  xy: 1655, 1767
+  size: 269, 140
+  orig: 279, 158
+  offset: 2, 18
+  index: -1
+iamge/logo-bodian-glow_00022
+  rotate: false
+  xy: 2, 1686
+  size: 273, 140
+  orig: 279, 158
+  offset: 2, 18
+  index: -1
+iamge/logo-bodian-glow_00023
+  rotate: false
+  xy: 1665, 1624
+  size: 275, 141
+  orig: 279, 158
+  offset: 2, 17
+  index: -1
+iamge/logo-di
+  rotate: true
+  xy: 1706, 1114
+  size: 363, 311
+  orig: 363, 311
+  offset: 0, 0
+  index: -1
+iamge/logo-kg2
+  rotate: false
+  xy: 277, 1362
+  size: 279, 157
+  orig: 279, 158
+  offset: 0, 1
+  index: -1
+iamge/logo-slots
+  rotate: false
+  xy: 195, 1967
+  size: 184, 79
+  orig: 185, 79
+  offset: 1, 0
+  index: -1
+iamge/ni-hongdeng
+  rotate: false
+  xy: 765, 1258
+  size: 341, 221
+  orig: 345, 225
+  offset: 2, 2
+  index: -1
+iamge/ni-hongdeng2
+  rotate: false
+  xy: 1108, 1254
+  size: 338, 224
+  orig: 342, 229
+  offset: 2, 3
+  index: -1
+iamge/ni-hongdeng4
+  rotate: true
+  xy: 121, 1975
+  size: 71, 72
+  orig: 76, 76
+  offset: 3, 2
+  index: -1
+iamge/xingguang-glow
+  rotate: false
+  xy: 61, 1988
+  size: 58, 58
+  orig: 64, 64
+  offset: 3, 3
+  index: -1
+iamge/yin-bo_00008
+  rotate: false
+  xy: 1479, 90
+  size: 452, 358
+  orig: 561, 455
+  offset: 53, 42
+  index: -1
+
+kg-denglu2.png
+size: 1924,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+iamge/bgbg
+  rotate: false
+  xy: 2, 408
+  size: 756, 1638
+  orig: 756, 1638
+  offset: 0, 0
+  index: -1
+iamge/disco-qiu
+  rotate: false
+  xy: 2, 2
+  size: 681, 404
+  orig: 681, 404
+  offset: 0, 0
+  index: -1
+iamge/icon-kuang
+  rotate: false
+  xy: 1174, 1350
+  size: 737, 696
+  orig: 737, 696
+  offset: 0, 0
+  index: -1
+iamge/icon-ui
+  rotate: true
+  xy: 1131, 723
+  size: 625, 747
+  orig: 627, 747
+  offset: 1, 0
+  index: -1
+iamge/shexian-01_00006
+  rotate: false
+  xy: 1174, 147
+  size: 748, 574
+  orig: 749, 574
+  offset: 1, 0
+  index: -1
+iamge/yin-bo_00000
+  rotate: false
+  xy: 685, 38
+  size: 487, 368
+  orig: 561, 455
+  offset: 31, 38
+  index: -1
+iamge/yin-bo_00003
+  rotate: true
+  xy: 760, 1104
+  size: 467, 369
+  orig: 561, 455
+  offset: 44, 39
+  index: -1
+iamge/yin-bo_00004
+  rotate: true
+  xy: 760, 1573
+  size: 473, 365
+  orig: 561, 455
+  offset: 41, 43
+  index: -1
+iamge/yin-bo_00005
+  rotate: true
+  xy: 760, 630
+  size: 472, 365
+  orig: 561, 455
+  offset: 42, 40
+  index: -1
+
+kg-denglu3.png
+size: 1996,1605
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+iamge/dic-qiu-st_00001
+  rotate: false
+  xy: 1625, 148
+  size: 369, 362
+  orig: 480, 460
+  offset: 54, 61
+  index: -1
+iamge/dic-qiu-st_00003
+  rotate: true
+  xy: 516, 215
+  size: 369, 362
+  orig: 480, 460
+  offset: 53, 61
+  index: -1
+iamge/dic-qiu-st_00004
+  rotate: false
+  xy: 886, 433
+  size: 370, 362
+  orig: 480, 460
+  offset: 53, 61
+  index: -1
+iamge/dic-qiu-st_00006
+  rotate: false
+  xy: 1626, 876
+  size: 368, 362
+  orig: 480, 460
+  offset: 54, 61
+  index: -1
+iamge/dic-qiu-st_00007
+  rotate: false
+  xy: 880, 69
+  size: 370, 362
+  orig: 480, 460
+  offset: 53, 61
+  index: -1
+iamge/dic-qiu-st_00008
+  rotate: false
+  xy: 1252, 2
+  size: 370, 362
+  orig: 480, 460
+  offset: 53, 61
+  index: -1
+iamge/dic-qiu-st_00009
+  rotate: false
+  xy: 1626, 512
+  size: 368, 362
+  orig: 480, 460
+  offset: 54, 61
+  index: -1
+iamge/shexian-02_00000
+  rotate: false
+  xy: 2, 1034
+  size: 746, 569
+  orig: 746, 573
+  offset: 0, 4
+  index: -1
+iamge/shuiping-guang
+  rotate: false
+  xy: 2, 520
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+iamge/yin-bo_00001
+  rotate: false
+  xy: 750, 1235
+  size: 466, 368
+  orig: 561, 455
+  offset: 43, 39
+  index: -1
+iamge/yin-bo_00002
+  rotate: true
+  xy: 516, 586
+  size: 446, 368
+  orig: 561, 455
+  offset: 48, 43
+  index: -1
+iamge/yin-bo_00006
+  rotate: false
+  xy: 1218, 1240
+  size: 459, 363
+  orig: 561, 455
+  offset: 46, 39
+  index: -1
+iamge/yin-bo_00007
+  rotate: false
+  xy: 2, 148
+  size: 457, 370
+  orig: 561, 455
+  offset: 49, 44
+  index: -1
+iamge/yin-bo_00009
+  rotate: true
+  xy: 1258, 803
+  size: 435, 366
+  orig: 561, 455
+  offset: 55, 40
+  index: -1
+iamge/yin-bo_00010
+  rotate: true
+  xy: 886, 797
+  size: 436, 370
+  orig: 561, 455
+  offset: 58, 36
+  index: -1
+iamge/yin-bo_00011
+  rotate: true
+  xy: 1258, 366
+  size: 435, 365
+  orig: 561, 455
+  offset: 59, 38
+  index: -1

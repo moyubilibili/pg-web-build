@@ -1,0 +1,19 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "bwlight",
+  "_duration": 6,
+  "curveData": {
+    "props": {
+      "angle": [
+        {
+          "frame": 0,
+          "value": 0
+        },
+        {
+          "frame": 6,
+          "value": -45
+        }
+      ]
+    }
+  }
+}

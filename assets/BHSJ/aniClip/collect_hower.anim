@@ -1,0 +1,37 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "collect_hower",
+  "_duration": 1,
+  "curveData": {
+    "props": {
+      "opacity": [
+        {
+          "frame": 0.3333333333333333,
+          "value": 255
+        },
+        {
+          "frame": 1,
+          "value": 0
+        }
+      ],
+      "scale": [
+        {
+          "frame": 0.3333333333333333,
+          "value": {
+            "x": 2.3,
+            "y": 2.3,
+            "__type__": "cc.Vec2"
+          }
+        },
+        {
+          "frame": 1,
+          "value": {
+            "x": 2.6,
+            "y": 2.6,
+            "__type__": "cc.Vec2"
+          }
+        }
+      ]
+    }
+  }
+}

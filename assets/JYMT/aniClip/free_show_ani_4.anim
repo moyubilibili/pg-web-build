@@ -1,0 +1,23 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "free_show_ani_4",
+  "_duration": 1,
+  "curveData": {
+    "props": {
+      "x": [
+        {
+          "frame": 0,
+          "value": -10.387
+        },
+        {
+          "frame": 0.5,
+          "value": 6.924
+        },
+        {
+          "frame": 1,
+          "value": -10.387
+        }
+      ]
+    }
+  }
+}

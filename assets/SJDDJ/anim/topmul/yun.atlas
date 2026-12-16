@@ -1,0 +1,13 @@
+
+yun.png
+size: 1004,194
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ui_sky
+  rotate: false
+  xy: 2, 2
+  size: 1000, 190
+  orig: 1000, 190
+  offset: 0, 0
+  index: -1

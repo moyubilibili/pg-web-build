@@ -1,0 +1,27 @@
+
+X10.png
+size: 396,201
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+X10
+  rotate: true
+  xy: 179, 2
+  size: 197, 122
+  orig: 200, 126
+  offset: 2, 2
+  index: -1
+bg
+  rotate: true
+  xy: 303, 99
+  size: 100, 91
+  orig: 100, 91
+  offset: 0, 0
+  index: -1
+xg
+  rotate: false
+  xy: 2, 24
+  size: 175, 175
+  orig: 175, 175
+  offset: 0, 0
+  index: -1

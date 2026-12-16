@@ -1,0 +1,34 @@
+{
+  "ver": "1.2.4",
+  "uuid": "7f266f57-26f5-4b9a-adba-c502d43af2a3",
+  "rawTextureUuid": "ab284519-979f-42ee-9a64-4043d64f5695",
+  "size": {
+    "width": 520,
+    "height": 500
+  },
+  "type": "Texture Packer",
+  "subMetas": {
+    "feat_bikinigirls": {
+      "ver": "1.0.4",
+      "uuid": "e8ef84a2-a53b-4070-8f9c-1f607bc6f6fe",
+      "rawTextureUuid": "ab284519-979f-42ee-9a64-4043d64f5695",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -2,
+      "offsetY": -3,
+      "trimX": 25,
+      "trimY": 6,
+      "width": 466,
+      "height": 494,
+      "rawWidth": 520,
+      "rawHeight": 500,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "spriteType": "normal",
+      "subMetas": {}
+    }
+  }
+}

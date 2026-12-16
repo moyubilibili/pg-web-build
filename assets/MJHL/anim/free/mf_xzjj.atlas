@@ -1,0 +1,40 @@
+
+mf_xzjj.png
+size: 1518,1642
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_transition_a
+  rotate: false
+  xy: 2, 2
+  size: 756, 1638
+  orig: 756, 1638
+  offset: 0, 0
+  index: -1
+bonus_transition_b
+  rotate: false
+  xy: 760, 2
+  size: 756, 1638
+  orig: 756, 1638
+  offset: 0, 0
+  index: -1
+
+mf_xzjj2.png
+size: 1642,1518
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_transition_c
+  rotate: true
+  xy: 2, 2
+  size: 756, 1430
+  orig: 756, 1432
+  offset: 0, 2
+  index: -1
+bonus_transition_d
+  rotate: true
+  xy: 2, 760
+  size: 756, 1638
+  orig: 756, 1638
+  offset: 0, 0
+  index: -1

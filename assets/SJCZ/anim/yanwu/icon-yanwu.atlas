@@ -1,0 +1,48 @@
+
+icon-yanwu.png
+size: 434,493
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+impact_fx_00
+  rotate: true
+  xy: 372, 7
+  size: 174, 47
+  orig: 174, 47
+  offset: 0, 0
+  index: -1
+impact_fx_01
+  rotate: true
+  xy: 341, 183
+  size: 308, 91
+  orig: 308, 91
+  offset: 0, 0
+  index: -1
+impact_fx_02
+  rotate: true
+  xy: 234, 141
+  size: 350, 105
+  orig: 350, 105
+  offset: 0, 0
+  index: -1
+impact_fx_03
+  rotate: true
+  xy: 123, 131
+  size: 360, 109
+  orig: 360, 109
+  offset: 0, 0
+  index: -1
+impact_fx_04
+  rotate: false
+  xy: 2, 2
+  size: 368, 113
+  orig: 368, 113
+  offset: 0, 0
+  index: -1
+impact_fx_05
+  rotate: true
+  xy: 2, 117
+  size: 374, 119
+  orig: 374, 119
+  offset: 0, 0
+  index: -1

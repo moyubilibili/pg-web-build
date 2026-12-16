@@ -1,0 +1,533 @@
+
+dj_jj_cjjj.png
+size: 1024,970
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw
+  rotate: false
+  xy: 2, 288
+  size: 275, 150
+  orig: 277, 151
+  offset: 1, 1
+  index: -1
+bw_cannon_fire_00
+  rotate: false
+  xy: 481, 797
+  size: 120, 105
+  orig: 120, 105
+  offset: 0, 0
+  index: -1
+bw_cannon_fire_01
+  rotate: false
+  xy: 2, 453
+  size: 200, 145
+  orig: 200, 145
+  offset: 0, 0
+  index: -1
+bw_cannon_fire_02
+  rotate: false
+  xy: 617, 349
+  size: 196, 149
+  orig: 196, 149
+  offset: 0, 0
+  index: -1
+bw_cannon_fire_03
+  rotate: false
+  xy: 583, 651
+  size: 192, 111
+  orig: 192, 111
+  offset: 0, 0
+  index: -1
+bw_cannon_fire_04
+  rotate: false
+  xy: 135, 727
+  size: 190, 107
+  orig: 190, 107
+  offset: 0, 0
+  index: -1
+bw_cannon_fire_05
+  rotate: false
+  xy: 603, 764
+  size: 178, 103
+  orig: 178, 103
+  offset: 0, 0
+  index: -1
+bw_cannon_fire_06
+  rotate: false
+  xy: 735, 869
+  size: 170, 99
+  orig: 170, 99
+  offset: 0, 0
+  index: -1
+bw_canon
+  rotate: false
+  xy: 194, 2
+  size: 253, 191
+  orig: 253, 191
+  offset: 0, 0
+  index: -1
+bw_firework_00
+  rotate: true
+  xy: 51, 910
+  size: 58, 63
+  orig: 58, 63
+  offset: 0, 0
+  index: -1
+bw_firework_01
+  rotate: true
+  xy: 907, 858
+  size: 110, 115
+  orig: 110, 115
+  offset: 0, 0
+  index: -1
+bw_firework_02
+  rotate: true
+  xy: 815, 470
+  size: 142, 147
+  orig: 142, 147
+  offset: 0, 0
+  index: -1
+bw_firework_03
+  rotate: true
+  xy: 204, 440
+  size: 154, 159
+  orig: 154, 159
+  offset: 0, 0
+  index: -1
+bw_firework_04
+  rotate: true
+  xy: 815, 294
+  size: 174, 177
+  orig: 174, 177
+  offset: 0, 0
+  index: -1
+bw_firework_05
+  rotate: true
+  xy: 800, 104
+  size: 188, 193
+  orig: 188, 193
+  offset: 0, 0
+  index: -1
+bw_goldcanon
+  rotate: false
+  xy: 449, 2
+  size: 253, 191
+  orig: 253, 191
+  offset: 0, 0
+  index: -1
+bw_particle_09
+  rotate: false
+  xy: 2, 97
+  size: 190, 189
+  orig: 190, 189
+  offset: 0, 0
+  index: -1
+bw_rope
+  rotate: true
+  xy: 2, 943
+  size: 25, 47
+  orig: 25, 47
+  offset: 0, 0
+  index: -1
+bw_scroll_a
+  rotate: false
+  xy: 2, 836
+  size: 477, 66
+  orig: 477, 66
+  offset: 0, 0
+  index: -1
+bw_scroll_c
+  rotate: false
+  xy: 116, 904
+  size: 485, 64
+  orig: 485, 64
+  offset: 0, 0
+  index: -1
+gfs_vfx_d_add
+  rotate: false
+  xy: 2, 605
+  size: 123, 123
+  orig: 123, 123
+  offset: 0, 0
+  index: -1
+gfs_vfx_g_screen_00
+  rotate: false
+  xy: 461, 675
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+gfs_vfx_g_screen_01
+  rotate: false
+  xy: 777, 637
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+gfs_vfx_g_screen_02
+  rotate: false
+  xy: 899, 614
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+gfs_vfx_g_screen_03
+  rotate: true
+  xy: 905, 736
+  size: 120, 114
+  orig: 120, 114
+  offset: 0, 0
+  index: -1
+gfs_vfx_g_screen_04
+  rotate: false
+  xy: 783, 759
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+infobar_coin_00
+  rotate: true
+  xy: 401, 539
+  size: 134, 136
+  orig: 138, 138
+  offset: 2, 1
+  index: -1
+infobar_coin_01
+  rotate: true
+  xy: 677, 500
+  size: 135, 136
+  orig: 138, 140
+  offset: 2, 1
+  index: -1
+infobar_coin_02
+  rotate: false
+  xy: 127, 600
+  size: 135, 125
+  orig: 138, 128
+  offset: 2, 2
+  index: -1
+infobar_coin_03
+  rotate: false
+  xy: 327, 723
+  size: 132, 111
+  orig: 136, 114
+  offset: 2, 2
+  index: -1
+infobar_coin_04
+  rotate: false
+  xy: 603, 872
+  size: 130, 96
+  orig: 134, 100
+  offset: 2, 2
+  index: -1
+infobar_coin_05
+  rotate: false
+  xy: 2, 730
+  size: 131, 104
+  orig: 134, 108
+  offset: 1, 1
+  index: -1
+infobar_coin_06
+  rotate: false
+  xy: 264, 596
+  size: 135, 125
+  orig: 138, 128
+  offset: 2, 1
+  index: -1
+infobar_coin_07
+  rotate: false
+  xy: 539, 515
+  size: 136, 134
+  orig: 138, 136
+  offset: 1, 1
+  index: -1
+mw
+  rotate: false
+  xy: 365, 365
+  size: 250, 148
+  orig: 255, 151
+  offset: 3, 3
+  index: -1
+smw
+  rotate: false
+  xy: 279, 195
+  size: 519, 152
+  orig: 522, 153
+  offset: 2, 1
+  index: -1
+
+dj_jj_cjjj2.png
+size: 882,821
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_firework_06
+  rotate: true
+  xy: 2, 222
+  size: 202, 205
+  orig: 202, 205
+  offset: 0, 0
+  index: -1
+bw_firework_07
+  rotate: true
+  xy: 439, 3
+  size: 212, 217
+  orig: 212, 217
+  offset: 0, 0
+  index: -1
+bw_particle_00
+  rotate: false
+  xy: 623, 421
+  size: 222, 201
+  orig: 222, 201
+  offset: 0, 0
+  index: -1
+bw_particle_01
+  rotate: false
+  xy: 658, 2
+  size: 222, 213
+  orig: 222, 213
+  offset: 0, 0
+  index: -1
+bw_particle_04
+  rotate: true
+  xy: 209, 219
+  size: 202, 217
+  orig: 202, 217
+  offset: 0, 0
+  index: -1
+bw_particle_05
+  rotate: true
+  xy: 418, 625
+  size: 194, 219
+  orig: 194, 219
+  offset: 0, 0
+  index: -1
+bw_particle_06
+  rotate: true
+  xy: 428, 217
+  size: 202, 213
+  orig: 202, 213
+  offset: 0, 0
+  index: -1
+bw_particle_07
+  rotate: true
+  xy: 203, 426
+  size: 198, 207
+  orig: 198, 207
+  offset: 0, 0
+  index: -1
+bw_particle_08
+  rotate: false
+  xy: 2, 628
+  size: 200, 191
+  orig: 200, 191
+  offset: 0, 0
+  index: -1
+bw_particle_10
+  rotate: true
+  xy: 2, 430
+  size: 196, 199
+  orig: 196, 199
+  offset: 0, 0
+  index: -1
+bw_particle_11
+  rotate: true
+  xy: 643, 217
+  size: 202, 207
+  orig: 202, 207
+  offset: 0, 0
+  index: -1
+bw_particle_12
+  rotate: true
+  xy: 226, 11
+  size: 204, 211
+  orig: 204, 211
+  offset: 0, 0
+  index: -1
+bw_particle_13
+  rotate: true
+  xy: 412, 423
+  size: 200, 209
+  orig: 200, 209
+  offset: 0, 0
+  index: -1
+bw_particle_14
+  rotate: false
+  xy: 204, 626
+  size: 212, 193
+  orig: 212, 193
+  offset: 0, 0
+  index: -1
+bw_particle_15
+  rotate: false
+  xy: 639, 624
+  size: 218, 195
+  orig: 218, 195
+  offset: 0, 0
+  index: -1
+bw_particle_16
+  rotate: false
+  xy: 2, 14
+  size: 222, 203
+  orig: 222, 203
+  offset: 0, 0
+  index: -1
+
+dj_jj_cjjj3.png
+size: 978,1007
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_anchor
+  rotate: false
+  xy: 225, 788
+  size: 237, 217
+  orig: 237, 217
+  offset: 0, 0
+  index: -1
+bw_firework_08
+  rotate: true
+  xy: 687, 783
+  size: 222, 225
+  orig: 222, 225
+  offset: 0, 0
+  index: -1
+bw_firework_09
+  rotate: true
+  xy: 2, 554
+  size: 232, 235
+  orig: 232, 235
+  offset: 0, 0
+  index: -1
+bw_firework_10
+  rotate: true
+  xy: 239, 547
+  size: 238, 243
+  orig: 238, 243
+  offset: 0, 0
+  index: -1
+bw_firework_11
+  rotate: true
+  xy: 484, 539
+  size: 242, 245
+  orig: 242, 245
+  offset: 0, 0
+  index: -1
+bw_firework_12
+  rotate: true
+  xy: 2, 297
+  size: 248, 251
+  orig: 248, 251
+  offset: 0, 0
+  index: -1
+bw_firework_13
+  rotate: true
+  xy: 255, 283
+  size: 254, 259
+  orig: 254, 259
+  offset: 0, 0
+  index: -1
+bw_firework_14
+  rotate: true
+  xy: 516, 274
+  size: 260, 263
+  orig: 260, 263
+  offset: 0, 0
+  index: -1
+bw_firework_15
+  rotate: true
+  xy: 2, 15
+  size: 266, 269
+  orig: 266, 269
+  offset: 0, 0
+  index: -1
+bw_firework_16
+  rotate: true
+  xy: 273, 2
+  size: 270, 273
+  orig: 270, 273
+  offset: 0, 0
+  index: -1
+bw_firework_17
+  rotate: true
+  xy: 548, 2
+  size: 270, 275
+  orig: 270, 275
+  offset: 0, 0
+  index: -1
+bw_particle_02
+  rotate: true
+  xy: 2, 789
+  size: 216, 221
+  orig: 216, 221
+  offset: 0, 0
+  index: -1
+bw_particle_03
+  rotate: true
+  xy: 464, 787
+  size: 218, 221
+  orig: 218, 221
+  offset: 0, 0
+  index: -1
+tw_vfx_a
+  rotate: false
+  xy: 731, 536
+  size: 245, 245
+  orig: 245, 245
+  offset: 0, 0
+  index: -1
+
+dj_jj_cjjj4.png
+size: 812,776
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_scroll_b
+  rotate: false
+  xy: 356, 404
+  size: 454, 370
+  orig: 455, 371
+  offset: 1, 1
+  index: -1
+bw_wheel
+  rotate: true
+  xy: 2, 423
+  size: 351, 352
+  orig: 351, 352
+  offset: 0, 0
+  index: -1
+fss_vfx_b_add
+  rotate: false
+  xy: 2, 2
+  size: 500, 400
+  orig: 500, 400
+  offset: 0, 0
+  index: -1
+
+dj_jj_cjjj5.png
+size: 528,616
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_trans
+  rotate: false
+  xy: 2, 2
+  size: 524, 612
+  orig: 524, 612
+  offset: 0, 0
+  index: -1
+
+dj_jj_cjjj6.png
+size: 544,560
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_shine
+  rotate: false
+  xy: 2, 2
+  size: 540, 556
+  orig: 540, 556
+  offset: 0, 0
+  index: -1

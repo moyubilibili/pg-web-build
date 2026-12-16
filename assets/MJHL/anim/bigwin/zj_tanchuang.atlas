@@ -1,0 +1,104 @@
+
+zj_tanchuang.png
+size: 1306,1038
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw
+  rotate: false
+  xy: 544, 10
+  size: 313, 183
+  orig: 315, 185
+  offset: 1, 1
+  index: -1
+bw_cash_pile
+  rotate: false
+  xy: 1086, 507
+  size: 214, 216
+  orig: 217, 216
+  offset: 1, 0
+  index: -1
+bw_coin_pile
+  rotate: false
+  xy: 544, 725
+  size: 568, 311
+  orig: 570, 311
+  offset: 2, 0
+  index: -1
+bw_particle_c_01
+  rotate: false
+  xy: 1072, 10
+  size: 39, 39
+  orig: 39, 39
+  offset: 0, 0
+  index: -1
+bw_particle_c_02
+  rotate: false
+  xy: 1086, 466
+  size: 39, 39
+  orig: 39, 39
+  offset: 0, 0
+  index: -1
+bw_particle_c_03
+  rotate: false
+  xy: 1129, 325
+  size: 39, 39
+  orig: 39, 39
+  offset: 0, 0
+  index: -1
+bw_vfx_a
+  rotate: false
+  xy: 2, 506
+  size: 540, 530
+  orig: 540, 530
+  offset: 0, 0
+  index: -1
+bw_vfx_b
+  rotate: false
+  xy: 2, 8
+  size: 540, 496
+  orig: 540, 496
+  offset: 0, 0
+  index: -1
+bw_vfx_c
+  rotate: false
+  xy: 544, 406
+  size: 540, 317
+  orig: 540, 317
+  offset: 0, 0
+  index: -1
+bw_vfx_f
+  rotate: false
+  xy: 859, 2
+  size: 211, 191
+  orig: 211, 191
+  offset: 0, 0
+  index: -1
+bw_vfx_g
+  rotate: false
+  xy: 1129, 366
+  size: 138, 139
+  orig: 138, 139
+  offset: 0, 0
+  index: -1
+bw_yuanbao_pile
+  rotate: false
+  xy: 1072, 51
+  size: 128, 142
+  orig: 130, 145
+  offset: 1, 3
+  index: -1
+mw
+  rotate: true
+  xy: 1114, 727
+  size: 309, 190
+  orig: 312, 193
+  offset: 1, 1
+  index: -1
+smw
+  rotate: false
+  xy: 544, 195
+  size: 583, 209
+  orig: 586, 211
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "77cb1366-3ef8-45e2-a054-22799e00055d",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1924,
+  "height": 585,
+  "platformSettings": {},
+  "subMetas": {
+    "mianfei-cishu": {
+      "ver": "1.0.4",
+      "uuid": "a144a34d-8ada-4987-8c95-8f1e0904a5f2",
+      "rawTextureUuid": "77cb1366-3ef8-45e2-a054-22799e00055d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 1920,
+      "height": 581,
+      "rawWidth": 1924,
+      "rawHeight": 585,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,605 @@
+
+mianfei-jiesuan.png
+size: 1018,990
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_c_screen
+  rotate: false
+  xy: 316, 145
+  size: 500, 171
+  orig: 500, 171
+  offset: 0, 0
+  index: -1
+bw_vfx_g_normal_00
+  rotate: false
+  xy: 842, 675
+  size: 164, 164
+  orig: 170, 170
+  offset: 3, 3
+  index: -1
+bw_vfx_g_normal_01
+  rotate: true
+  xy: 677, 748
+  size: 160, 163
+  orig: 170, 170
+  offset: 4, 4
+  index: -1
+bw_vfx_g_normal_02
+  rotate: true
+  xy: 2, 803
+  size: 138, 155
+  orig: 158, 170
+  offset: 10, 8
+  index: -1
+bw_vfx_g_normal_03
+  rotate: false
+  xy: 894, 841
+  size: 122, 147
+  orig: 150, 170
+  offset: 14, 10
+  index: -1
+bw_vfx_g_normal_04
+  rotate: true
+  xy: 367, 787
+  size: 143, 153
+  orig: 162, 170
+  offset: 10, 7
+  index: -1
+bw_vfx_g_normal_05
+  rotate: false
+  xy: 522, 767
+  size: 153, 152
+  orig: 170, 170
+  offset: 8, 9
+  index: -1
+bw_vfx_j_add_00
+  rotate: true
+  xy: 628, 318
+  size: 204, 258
+  orig: 204, 258
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_23
+  rotate: true
+  xy: 354, 378
+  size: 202, 272
+  orig: 202, 272
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_25
+  rotate: false
+  xy: 632, 524
+  size: 206, 222
+  orig: 206, 222
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_26
+  rotate: true
+  xy: 2, 237
+  size: 224, 312
+  orig: 224, 312
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_27
+  rotate: false
+  xy: 746, 910
+  size: 146, 78
+  orig: 146, 78
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_28
+  rotate: false
+  xy: 159, 799
+  size: 206, 138
+  orig: 206, 138
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_29
+  rotate: false
+  xy: 2, 974
+  size: 16, 14
+  orig: 16, 14
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_30
+  rotate: true
+  xy: 468, 932
+  size: 56, 66
+  orig: 56, 66
+  offset: 0, 0
+  index: -1
+collect_btn
+  rotate: false
+  xy: 536, 931
+  size: 137, 57
+  orig: 137, 57
+  offset: 0, 0
+  index: -1
+mh_vfx_03_add
+  rotate: false
+  xy: 2, 463
+  size: 350, 175
+  orig: 350, 175
+  offset: 0, 0
+  index: -1
+start_button
+  rotate: false
+  xy: 2, 640
+  size: 399, 145
+  orig: 408, 153
+  offset: 5, 4
+  index: -1
+tw_vfx_d_add_00
+  rotate: true
+  xy: 675, 921
+  size: 67, 69
+  orig: 67, 69
+  offset: 0, 0
+  index: -1
+tw_vfx_d_add_07
+  rotate: false
+  xy: 2, 2
+  size: 245, 233
+  orig: 245, 233
+  offset: 0, 0
+  index: -1
+tw_vfx_d_add_08
+  rotate: false
+  xy: 403, 582
+  size: 227, 183
+  orig: 227, 183
+  offset: 0, 0
+  index: -1
+tw_vfx_d_add_09
+  rotate: false
+  xy: 243, 939
+  size: 223, 49
+  orig: 223, 49
+  offset: 0, 0
+  index: -1
+tw_vfx_d_add_10
+  rotate: false
+  xy: 20, 943
+  size: 221, 45
+  orig: 221, 45
+  offset: 0, 0
+  index: -1
+
+mianfei-jiesuan2.png
+size: 906,914
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_vfx_j_add_05
+  rotate: true
+  xy: 384, 520
+  size: 392, 498
+  orig: 392, 498
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_06
+  rotate: true
+  xy: 2, 2
+  size: 396, 508
+  orig: 396, 508
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_09
+  rotate: false
+  xy: 512, 22
+  size: 392, 496
+  orig: 392, 496
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_10
+  rotate: false
+  xy: 2, 400
+  size: 380, 512
+  orig: 380, 512
+  offset: 0, 0
+  index: -1
+
+mianfei-jiesuan3.png
+size: 878,890
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_vfx_j_add_04
+  rotate: true
+  xy: 384, 504
+  size: 384, 492
+  orig: 384, 492
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_07
+  rotate: true
+  xy: 2, 2
+  size: 384, 498
+  orig: 384, 498
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_08
+  rotate: false
+  xy: 2, 388
+  size: 380, 500
+  orig: 380, 500
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_11
+  rotate: false
+  xy: 502, 18
+  size: 368, 484
+  orig: 368, 484
+  offset: 0, 0
+  index: -1
+
+mianfei-jiesuan4.png
+size: 834,856
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_vfx_j_add_03
+  rotate: true
+  xy: 362, 488
+  size: 366, 464
+  orig: 366, 464
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_12
+  rotate: true
+  xy: 2, 2
+  size: 368, 478
+  orig: 368, 478
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_13
+  rotate: false
+  xy: 2, 372
+  size: 358, 482
+  orig: 358, 482
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_15
+  rotate: false
+  xy: 482, 4
+  size: 350, 482
+  orig: 350, 482
+  offset: 0, 0
+  index: -1
+
+mianfei-jiesuan5.png
+size: 1024,834
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_vfx_i_add_18
+  rotate: true
+  xy: 360, 12
+  size: 466, 256
+  orig: 466, 308
+  offset: 0, 36
+  index: -1
+bw_vfx_j_add_14
+  rotate: true
+  xy: 324, 480
+  size: 352, 470
+  orig: 352, 470
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_17
+  rotate: false
+  xy: 2, 360
+  size: 320, 472
+  orig: 320, 472
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_18
+  rotate: false
+  xy: 618, 32
+  size: 346, 446
+  orig: 346, 446
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_24
+  rotate: false
+  xy: 796, 516
+  size: 226, 316
+  orig: 226, 316
+  offset: 0, 0
+  index: -1
+fs_vfx_c_add
+  rotate: false
+  xy: 2, 2
+  size: 356, 356
+  orig: 356, 356
+  offset: 0, 0
+  index: -1
+
+mianfei-jiesuan6.png
+size: 975,784
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_b_screen
+  rotate: false
+  xy: 251, 526
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+bw_vfx_i_add_06
+  rotate: false
+  xy: 2, 266
+  size: 380, 258
+  orig: 466, 308
+  offset: 42, 3
+  index: -1
+bw_vfx_i_add_07
+  rotate: false
+  xy: 2, 4
+  size: 380, 260
+  orig: 466, 308
+  offset: 41, 5
+  index: -1
+bw_vfx_i_add_15
+  rotate: false
+  xy: 384, 2
+  size: 384, 262
+  orig: 466, 308
+  offset: 70, 28
+  index: -1
+bw_vfx_i_add_16
+  rotate: false
+  xy: 384, 266
+  size: 462, 258
+  orig: 466, 308
+  offset: 0, 32
+  index: -1
+bw_vfx_i_add_17
+  rotate: false
+  xy: 509, 526
+  size: 464, 256
+  orig: 466, 308
+  offset: 1, 34
+  index: -1
+tw_vfx_d_add_06
+  rotate: false
+  xy: 2, 543
+  size: 247, 239
+  orig: 247, 239
+  offset: 0, 0
+  index: -1
+
+mianfei-jiesuan7.png
+size: 814,804
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_vfx_i_add_08
+  rotate: false
+  xy: 2, 538
+  size: 382, 264
+  orig: 466, 308
+  offset: 38, 8
+  index: -1
+bw_vfx_i_add_09
+  rotate: false
+  xy: 2, 270
+  size: 416, 266
+  orig: 466, 308
+  offset: 42, 10
+  index: -1
+bw_vfx_i_add_10
+  rotate: false
+  xy: 420, 270
+  size: 392, 266
+  orig: 466, 308
+  offset: 67, 13
+  index: -1
+bw_vfx_i_add_11
+  rotate: false
+  xy: 2, 2
+  size: 394, 266
+  orig: 466, 308
+  offset: 67, 15
+  index: -1
+bw_vfx_i_add_12
+  rotate: false
+  xy: 398, 2
+  size: 394, 266
+  orig: 466, 308
+  offset: 66, 17
+  index: -1
+bw_vfx_i_add_14
+  rotate: false
+  xy: 386, 538
+  size: 388, 264
+  orig: 466, 308
+  offset: 68, 24
+  index: -1
+
+mianfei-jiesuan8.png
+size: 816,832
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_vfx_i_add_00
+  rotate: false
+  xy: 394, 284
+  size: 388, 274
+  orig: 466, 308
+  offset: 75, 23
+  index: -1
+bw_vfx_i_add_01
+  rotate: false
+  xy: 2, 290
+  size: 390, 272
+  orig: 466, 308
+  offset: 73, 25
+  index: -1
+bw_vfx_i_add_03
+  rotate: false
+  xy: 394, 560
+  size: 420, 270
+  orig: 466, 308
+  offset: 38, 29
+  index: -1
+bw_vfx_i_add_04
+  rotate: false
+  xy: 394, 2
+  size: 384, 280
+  orig: 466, 308
+  offset: 39, 21
+  index: -1
+bw_vfx_i_add_13
+  rotate: false
+  xy: 2, 564
+  size: 390, 266
+  orig: 466, 308
+  offset: 68, 20
+  index: -1
+bw_vfx_i_add_20
+  rotate: false
+  xy: 2, 12
+  size: 390, 276
+  orig: 466, 308
+  offset: 75, 16
+  index: -1
+
+mianfei-jiesuan9.png
+size: 804,977
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_vfx_i_add_19
+  rotate: false
+  xy: 2, 693
+  size: 460, 282
+  orig: 466, 308
+  offset: 5, 15
+  index: -1
+bw_vfx_j_add_02
+  rotate: false
+  xy: 464, 561
+  size: 338, 414
+  orig: 338, 414
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_16
+  rotate: true
+  xy: 332, 237
+  size: 322, 448
+  orig: 322, 448
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_20
+  rotate: false
+  xy: 2, 331
+  size: 328, 360
+  orig: 328, 360
+  offset: 0, 0
+  index: -1
+tw_vfx_d_add_03
+  rotate: false
+  xy: 2, 2
+  size: 327, 327
+  orig: 327, 327
+  offset: 0, 0
+  index: -1
+
+mianfei-jiesuan10.png
+size: 988,912
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_vfx_i_add_02
+  rotate: true
+  xy: 318, 52
+  size: 422, 282
+  orig: 466, 308
+  offset: 39, 26
+  index: -1
+bw_vfx_i_add_05
+  rotate: false
+  xy: 602, 606
+  size: 384, 304
+  orig: 466, 308
+  offset: 38, 0
+  index: -1
+bw_vfx_j_add_01
+  rotate: true
+  xy: 602, 316
+  size: 288, 362
+  orig: 288, 362
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_19
+  rotate: true
+  xy: 602, 2
+  size: 312, 360
+  orig: 312, 360
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_22
+  rotate: false
+  xy: 2, 52
+  size: 314, 422
+  orig: 314, 422
+  offset: 0, 0
+  index: -1
+tw_vfx_a_normal
+  rotate: false
+  xy: 2, 476
+  size: 324, 434
+  orig: 324, 702
+  offset: 0, 151
+  index: -1
+
+mianfei-jiesuan11.png
+size: 994,639
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_vfx_c_add_03
+  rotate: true
+  xy: 2, 313
+  size: 324, 348
+  orig: 324, 348
+  offset: 0, 0
+  index: -1
+bw_vfx_j_add_21
+  rotate: true
+  xy: 352, 327
+  size: 310, 352
+  orig: 310, 352
+  offset: 0, 0
+  index: -1
+tw_vfx_d_add_01
+  rotate: false
+  xy: 2, 4
+  size: 309, 307
+  orig: 309, 307
+  offset: 0, 0
+  index: -1
+tw_vfx_d_add_02
+  rotate: false
+  xy: 352, 2
+  size: 323, 323
+  orig: 323, 323
+  offset: 0, 0
+  index: -1
+tw_vfx_d_add_04
+  rotate: true
+  xy: 677, 2
+  size: 323, 315
+  orig: 323, 315
+  offset: 0, 0
+  index: -1
+tw_vfx_d_add_05
+  rotate: false
+  xy: 706, 346
+  size: 283, 291
+  orig: 283, 291
+  offset: 0, 0
+  index: -1

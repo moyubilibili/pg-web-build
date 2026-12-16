@@ -1,0 +1,237 @@
+
+mianfei-jiesuan.png
+size: 1971,1668
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bload_glow
+  rotate: false
+  xy: 1302, 1284
+  size: 529, 382
+  orig: 529, 382
+  offset: 0, 0
+  index: -1
+bonus_total_win
+  rotate: false
+  xy: 1302, 1134
+  size: 360, 148
+  orig: 362, 150
+  offset: 1, 1
+  index: -1
+btn
+  rotate: false
+  xy: 760, 425
+  size: 381, 167
+  orig: 384, 170
+  offset: 1, 1
+  index: -1
+bw_shine
+  rotate: false
+  xy: 760, 1110
+  size: 540, 556
+  orig: 540, 556
+  offset: 0, 0
+  index: -1
+collect
+  rotate: false
+  xy: 1599, 3
+  size: 127, 68
+  orig: 130, 71
+  offset: 2, 2
+  index: -1
+infobar_coin_00
+  rotate: false
+  xy: 1801, 1146
+  size: 134, 136
+  orig: 138, 138
+  offset: 2, 1
+  index: -1
+infobar_coin_01
+  rotate: false
+  xy: 1664, 1146
+  size: 135, 136
+  orig: 138, 140
+  offset: 2, 1
+  index: -1
+infobar_coin_02
+  rotate: false
+  xy: 1833, 1405
+  size: 135, 125
+  orig: 138, 128
+  offset: 2, 2
+  index: -1
+infobar_coin_03
+  rotate: false
+  xy: 1833, 1292
+  size: 132, 111
+  orig: 136, 114
+  offset: 2, 2
+  index: -1
+infobar_coin_04
+  rotate: false
+  xy: 1030, 34
+  size: 130, 96
+  orig: 134, 100
+  offset: 2, 2
+  index: -1
+infobar_coin_05
+  rotate: false
+  xy: 897, 26
+  size: 131, 104
+  orig: 134, 108
+  offset: 1, 1
+  index: -1
+infobar_coin_06
+  rotate: false
+  xy: 760, 5
+  size: 135, 125
+  orig: 138, 128
+  offset: 2, 1
+  index: -1
+infobar_coin_07
+  rotate: false
+  xy: 1833, 1532
+  size: 136, 134
+  orig: 138, 136
+  offset: 1, 1
+  index: -1
+torch_fire_00
+  rotate: false
+  xy: 760, 132
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+torch_fire_01
+  rotate: false
+  xy: 942, 132
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+torch_fire_02
+  rotate: false
+  xy: 1191, 817
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+torch_fire_03
+  rotate: false
+  xy: 1373, 841
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+torch_fire_04
+  rotate: false
+  xy: 1191, 524
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+torch_fire_05
+  rotate: false
+  xy: 1373, 548
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+torch_fire_06
+  rotate: false
+  xy: 1555, 841
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+torch_fire_07
+  rotate: false
+  xy: 1555, 548
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+torch_fire_08
+  rotate: true
+  xy: 1373, 366
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+torch_fire_09
+  rotate: false
+  xy: 1124, 132
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+torch_fire_10
+  rotate: true
+  xy: 1306, 184
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+torch_fire_11
+  rotate: true
+  xy: 1306, 2
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+torch_fire_12
+  rotate: false
+  xy: 1599, 73
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+torch_fire_13
+  rotate: true
+  xy: 1666, 366
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+torch_fire_14
+  rotate: false
+  xy: 1781, 73
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+torch_fire_15
+  rotate: false
+  xy: 1737, 853
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+torch_fire_16
+  rotate: false
+  xy: 1737, 560
+  size: 180, 291
+  orig: 180, 291
+  offset: 0, 0
+  index: -1
+tw_bg
+  rotate: false
+  xy: 2, 28
+  size: 756, 1638
+  orig: 756, 1638
+  offset: 0, 0
+  index: -1
+tw_particle
+  rotate: false
+  xy: 1162, 57
+  size: 73, 73
+  orig: 73, 73
+  offset: 0, 0
+  index: -1
+ui_mtp_shine
+  rotate: false
+  xy: 760, 594
+  size: 429, 514
+  orig: 429, 514
+  offset: 0, 0
+  index: -1

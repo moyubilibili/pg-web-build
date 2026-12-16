@@ -1,0 +1,256 @@
+
+mianfei-jiemian.png
+size: 1990,1988
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_a_01
+  rotate: false
+  xy: 2, 1567
+  size: 885, 419
+  orig: 885, 420
+  offset: 0, 0
+  index: -1
+bl_a_02
+  rotate: true
+  xy: 625, 1003
+  size: 562, 163
+  orig: 564, 163
+  offset: 1, 0
+  index: -1
+bl_b
+  rotate: false
+  xy: 2, 851
+  size: 621, 714
+  orig: 622, 716
+  offset: 0, 1
+  index: -1
+bl_bg
+  rotate: true
+  xy: 582, 89
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_button
+  rotate: false
+  xy: 1268, 1119
+  size: 370, 165
+  orig: 372, 167
+  offset: 1, 1
+  index: -1
+bl_c
+  rotate: false
+  xy: 1411, 328
+  size: 452, 789
+  orig: 454, 789
+  offset: 1, 0
+  index: -1
+bl_d_01_screen
+  rotate: true
+  xy: 1286, 2
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_d_02_screen
+  rotate: false
+  xy: 2, 232
+  size: 578, 617
+  orig: 578, 617
+  offset: 0, 0
+  index: -1
+bl_e
+  rotate: false
+  xy: 625, 415
+  size: 784, 586
+  orig: 784, 586
+  offset: 0, 0
+  index: -1
+bl_vfx_a_screen
+  rotate: false
+  xy: 889, 1286
+  size: 700, 700
+  orig: 700, 700
+  offset: 0, 0
+  index: -1
+button_hover
+  rotate: false
+  xy: 790, 1081
+  size: 476, 203
+  orig: 476, 203
+  offset: 0, 0
+  index: -1
+des_bonus_loading
+  rotate: false
+  xy: 2, 91
+  size: 468, 139
+  orig: 468, 139
+  offset: 0, 0
+  index: -1
+fs
+  rotate: true
+  xy: 1591, 1405
+  size: 581, 134
+  orig: 581, 134
+  offset: 0, 0
+  index: -1
+start_btn
+  rotate: true
+  xy: 790, 1391
+  size: 174, 73
+  orig: 176, 74
+  offset: 1, 1
+  index: -1
+
+mianfei-jiemian2.png
+size: 1958,1736
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_b_normal_02_00
+  rotate: false
+  xy: 2, 1032
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_normal_02_01
+  rotate: false
+  xy: 2, 328
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_normal_02_02
+  rotate: false
+  xy: 328, 1032
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_normal_02_03
+  rotate: false
+  xy: 328, 328
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_normal_02_04
+  rotate: false
+  xy: 654, 1032
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_normal_02_05
+  rotate: false
+  xy: 654, 328
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_normal_02_06
+  rotate: true
+  xy: 2, 2
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_normal_02_07
+  rotate: false
+  xy: 980, 1032
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_normal_02_08
+  rotate: false
+  xy: 980, 328
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_normal_02_09
+  rotate: false
+  xy: 1306, 1032
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_00
+  rotate: false
+  xy: 1306, 328
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_01
+  rotate: true
+  xy: 706, 2
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_02
+  rotate: false
+  xy: 1632, 1032
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_03
+  rotate: false
+  xy: 1632, 328
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+
+mianfei-jiemian3.png
+size: 1958,706
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_b_screen_01_04
+  rotate: false
+  xy: 2, 2
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_05
+  rotate: false
+  xy: 328, 2
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_06
+  rotate: false
+  xy: 654, 2
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_07
+  rotate: false
+  xy: 980, 2
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_08
+  rotate: false
+  xy: 1306, 2
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen_01_09
+  rotate: false
+  xy: 1632, 2
+  size: 324, 702
+  orig: 324, 702
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,132 @@
+
+win_mianfeixuanzhuan.png
+size: 1981,994
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_glow_c
+  rotate: true
+  xy: 1671, 174
+  size: 198, 220
+  orig: 198, 220
+  offset: 0, 0
+  index: -1
+bonus_glow_d
+  rotate: false
+  xy: 1098, 20
+  size: 324, 284
+  orig: 324, 284
+  offset: 0, 0
+  index: -1
+lizi_00000
+  rotate: true
+  xy: 2, 4
+  size: 66, 78
+  orig: 375, 482
+  offset: 153, 215
+  index: -1
+lizi_00001
+  rotate: true
+  xy: 379, 2
+  size: 104, 113
+  orig: 375, 482
+  offset: 131, 195
+  index: -1
+lizi_00002
+  rotate: false
+  xy: 1671, 26
+  size: 145, 146
+  orig: 375, 482
+  offset: 107, 176
+  index: -1
+lizi_00003
+  rotate: true
+  xy: 1734, 424
+  size: 192, 178
+  orig: 375, 482
+  offset: 82, 158
+  index: -1
+lizi_00004
+  rotate: true
+  xy: 1522, 374
+  size: 242, 210
+  orig: 375, 482
+  offset: 56, 140
+  index: -1
+lizi_00005
+  rotate: true
+  xy: 1424, 10
+  size: 294, 245
+  orig: 375, 482
+  offset: 29, 118
+  index: -1
+lizi_00006
+  rotate: false
+  xy: 751, 23
+  size: 345, 285
+  orig: 375, 482
+  offset: 3, 98
+  index: -1
+lizi_00007
+  rotate: true
+  xy: 1656, 618
+  size: 374, 323
+  orig: 375, 482
+  offset: 0, 79
+  index: -1
+lizi_00008
+  rotate: true
+  xy: 1156, 306
+  size: 336, 364
+  orig: 375, 482
+  offset: 39, 59
+  index: -1
+lizi_00009
+  rotate: true
+  xy: 751, 310
+  size: 349, 403
+  orig: 375, 482
+  offset: 22, 41
+  index: -1
+lizi_00010
+  rotate: false
+  xy: 379, 549
+  size: 368, 443
+  orig: 375, 482
+  offset: 7, 22
+  index: -1
+lizi_00011
+  rotate: false
+  xy: 2, 514
+  size: 375, 478
+  orig: 375, 482
+  offset: 0, 4
+  index: -1
+lizi_00012
+  rotate: false
+  xy: 2, 72
+  size: 375, 440
+  orig: 375, 482
+  offset: 0, 8
+  index: -1
+lizi_00013
+  rotate: false
+  xy: 379, 108
+  size: 370, 439
+  orig: 375, 482
+  offset: 0, 9
+  index: -1
+lizi_00014
+  rotate: true
+  xy: 1215, 644
+  size: 348, 439
+  orig: 375, 482
+  offset: 10, 20
+  index: -1
+lizi_00015
+  rotate: true
+  xy: 749, 661
+  size: 331, 464
+  orig: 375, 482
+  offset: 0, 6
+  index: -1

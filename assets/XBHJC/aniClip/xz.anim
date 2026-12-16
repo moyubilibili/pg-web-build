@@ -1,0 +1,61 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "xz",
+  "_duration": 0.36666666666666664,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "72335583-0878-488c-a861-6b2a621fb7f6"
+            }
+          },
+          {
+            "frame": 0.05,
+            "value": {
+              "__uuid__": "7e8db0e7-8a8d-4cfc-b339-0c29c4292249"
+            }
+          },
+          {
+            "frame": 0.1,
+            "value": {
+              "__uuid__": "fa8fdefd-5ef0-4719-bd57-50a748b21de3"
+            }
+          },
+          {
+            "frame": 0.15,
+            "value": {
+              "__uuid__": "2381fdf3-ea5d-4bb4-9fd0-35cc17028a3d"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "b6e479ef-bdb5-4c89-bda3-80423fdd55c6"
+            }
+          },
+          {
+            "frame": 0.25,
+            "value": {
+              "__uuid__": "709b16a7-8e52-4f72-8dd4-f75a576c2ee2"
+            }
+          },
+          {
+            "frame": 0.3,
+            "value": {
+              "__uuid__": "e7fee110-e527-49ea-b746-a53651ad081e"
+            }
+          },
+          {
+            "frame": 0.35,
+            "value": {
+              "__uuid__": "12bd2319-6f2e-49a0-a68d-9bdd1cf4723a"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

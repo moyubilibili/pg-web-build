@@ -1,0 +1,65 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "boom_ani",
+  "_duration": 0.38333333333333336,
+  "curveData": {
+    "props": {
+      "opacity": [
+        {
+          "frame": 0,
+          "value": 255
+        },
+        {
+          "frame": 0.3333333333333333,
+          "value": 255
+        },
+        {
+          "frame": 0.38333333333333336,
+          "value": 0
+        }
+      ]
+    },
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "06fc1493-4f2e-4f11-ae07-4aec2f4af9f5"
+            }
+          },
+          {
+            "frame": 0.06666666666666667,
+            "value": {
+              "__uuid__": "30bc374c-6e61-4552-bc1c-054755ce92c5"
+            }
+          },
+          {
+            "frame": 0.13333333333333333,
+            "value": {
+              "__uuid__": "6324f092-f9a6-4b3a-8ddd-36e291066adc"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "2cda5f06-2dc0-4cd8-9fe8-45fcfafc64a6"
+            }
+          },
+          {
+            "frame": 0.26666666666666666,
+            "value": {
+              "__uuid__": "8c76319d-31ae-4644-962e-55c5181f669e"
+            }
+          },
+          {
+            "frame": 0.3333333333333333,
+            "value": {
+              "__uuid__": "66cb101c-5e35-4dae-837d-c324d5101d89"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

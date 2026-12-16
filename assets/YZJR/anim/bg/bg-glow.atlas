@@ -1,0 +1,27 @@
+
+bg-glow.png
+size: 823,504
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+main_ambient_vfx_a_screen
+  rotate: true
+  xy: 2, 124
+  size: 378, 819
+  orig: 378, 819
+  offset: 0, 0
+  index: -1
+main_ambient_vfx_b_screen_01
+  rotate: true
+  xy: 2, 2
+  size: 120, 360
+  orig: 120, 360
+  offset: 0, 0
+  index: -1
+main_ambient_vfx_b_screen_02
+  rotate: true
+  xy: 364, 2
+  size: 120, 360
+  orig: 120, 360
+  offset: 0, 0
+  index: -1

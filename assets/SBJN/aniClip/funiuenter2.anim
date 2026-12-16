@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "funiuenter2",
+  "_duration": 1.5,
+  "curveData": {
+    "props": {
+      "opacity": [],
+      "position": [
+        {
+          "frame": 0,
+          "value": [
+            291.198,
+            -291.134,
+            0
+          ]
+        },
+        {
+          "frame": 1.5,
+          "value": [
+            175.921,
+            -253.69,
+            0
+          ]
+        }
+      ]
+    }
+  }
+}

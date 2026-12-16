@@ -1,0 +1,19 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "light_rotate",
+  "_duration": 5,
+  "curveData": {
+    "props": {
+      "angle": [
+        {
+          "frame": 0,
+          "value": 0
+        },
+        {
+          "frame": 5,
+          "value": -30
+        }
+      ]
+    }
+  }
+}

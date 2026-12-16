@@ -1,0 +1,67 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "mouseon",
+  "_duration": 0.85,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "15f10205-e524-42dd-9b6d-d92d43d25113"
+            }
+          },
+          {
+            "frame": 0.1,
+            "value": {
+              "__uuid__": "32eb6d73-0b2e-4947-a9e5-05c0b2e471ff"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "8a5d1bfc-e90d-415e-affc-9b04fcf92e3e"
+            }
+          },
+          {
+            "frame": 0.3,
+            "value": {
+              "__uuid__": "06bc54bd-6bf3-4011-9e0b-f8b8b3ad53ba"
+            }
+          },
+          {
+            "frame": 0.4,
+            "value": {
+              "__uuid__": "aa1dcd5d-d97c-4a8a-b744-47f1246e0b83"
+            }
+          },
+          {
+            "frame": 0.5,
+            "value": {
+              "__uuid__": "8d69a718-056b-4464-a35e-00241e7fb628"
+            }
+          },
+          {
+            "frame": 0.6,
+            "value": {
+              "__uuid__": "38cec009-c371-47f7-b192-3fb501aff793"
+            }
+          },
+          {
+            "frame": 0.7,
+            "value": {
+              "__uuid__": "8ea924be-e6e4-4ecf-bdf8-7f67aaebd4a9"
+            }
+          },
+          {
+            "frame": 0.8333333333333334,
+            "value": {
+              "__uuid__": "8ea924be-e6e4-4ecf-bdf8-7f67aaebd4a9"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1155 @@
+
+bei-shu.png
+size: 1016,950
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+grey_2
+  rotate: true
+  xy: 42, 907
+  size: 41, 51
+  orig: 42, 53
+  offset: 0, 1
+  index: -1
+grey_x
+  rotate: false
+  xy: 2, 910
+  size: 38, 38
+  orig: 38, 39
+  offset: 0, 0
+  index: -1
+multi_bottle
+  rotate: false
+  xy: 95, 854
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+multi_bottle_full
+  rotate: false
+  xy: 191, 854
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+multi_bottle_gold
+  rotate: false
+  xy: 287, 854
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+multi_bottle_gold_full
+  rotate: false
+  xy: 383, 854
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_00
+  rotate: false
+  xy: 872, 653
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_01
+  rotate: false
+  xy: 872, 491
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_02
+  rotate: true
+  xy: 176, 446
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_03
+  rotate: false
+  xy: 866, 329
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_04
+  rotate: true
+  xy: 2, 311
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_05
+  rotate: true
+  xy: 164, 308
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_06
+  rotate: true
+  xy: 854, 191
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_07
+  rotate: true
+  xy: 2, 173
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_08
+  rotate: true
+  xy: 164, 170
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_09
+  rotate: true
+  xy: 854, 53
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_10
+  rotate: true
+  xy: 2, 35
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_11
+  rotate: true
+  xy: 164, 32
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_12
+  rotate: true
+  xy: 678, 2
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_00
+  rotate: true
+  xy: 479, 822
+  size: 126, 194
+  orig: 126, 194
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_22
+  rotate: false
+  xy: 675, 816
+  size: 132, 132
+  orig: 132, 132
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_01_00
+  rotate: false
+  xy: 809, 815
+  size: 172, 133
+  orig: 172, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_01_01
+  rotate: false
+  xy: 2, 719
+  size: 172, 133
+  orig: 172, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_01_02
+  rotate: false
+  xy: 176, 719
+  size: 172, 133
+  orig: 172, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_01_03
+  rotate: false
+  xy: 350, 687
+  size: 172, 133
+  orig: 172, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_01_04
+  rotate: false
+  xy: 524, 681
+  size: 172, 133
+  orig: 172, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_01_05
+  rotate: false
+  xy: 698, 680
+  size: 172, 133
+  orig: 172, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_01_06
+  rotate: false
+  xy: 2, 584
+  size: 172, 133
+  orig: 172, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_01_07
+  rotate: false
+  xy: 176, 584
+  size: 172, 133
+  orig: 172, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_01_08
+  rotate: false
+  xy: 350, 552
+  size: 172, 133
+  orig: 172, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_01_09
+  rotate: false
+  xy: 524, 546
+  size: 172, 133
+  orig: 172, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_01_10
+  rotate: false
+  xy: 698, 545
+  size: 172, 133
+  orig: 172, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_01_11
+  rotate: false
+  xy: 2, 449
+  size: 172, 133
+  orig: 172, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_02
+  rotate: false
+  xy: 338, 417
+  size: 174, 133
+  orig: 174, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_03
+  rotate: false
+  xy: 514, 411
+  size: 174, 133
+  orig: 174, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_04
+  rotate: false
+  xy: 690, 410
+  size: 174, 133
+  orig: 174, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_05
+  rotate: false
+  xy: 326, 282
+  size: 174, 133
+  orig: 174, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_06
+  rotate: false
+  xy: 502, 276
+  size: 174, 133
+  orig: 174, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_07
+  rotate: false
+  xy: 678, 275
+  size: 174, 133
+  orig: 174, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_08
+  rotate: false
+  xy: 326, 147
+  size: 174, 133
+  orig: 174, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_09
+  rotate: false
+  xy: 502, 141
+  size: 174, 133
+  orig: 174, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_10
+  rotate: false
+  xy: 678, 140
+  size: 174, 133
+  orig: 174, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_11
+  rotate: false
+  xy: 326, 12
+  size: 174, 133
+  orig: 174, 133
+  offset: 0, 0
+  index: -1
+wild_vfx_g_screen_12
+  rotate: false
+  xy: 502, 6
+  size: 174, 133
+  orig: 174, 133
+  offset: 0, 0
+  index: -1
+
+bei-shu2.png
+size: 1022,958
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+multi_vfx_g_screen_13
+  rotate: true
+  xy: 2, 820
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_14
+  rotate: true
+  xy: 164, 820
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_15
+  rotate: true
+  xy: 326, 820
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_16
+  rotate: true
+  xy: 488, 820
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+multi_vfx_g_screen_17
+  rotate: true
+  xy: 650, 820
+  size: 136, 160
+  orig: 136, 160
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_01
+  rotate: true
+  xy: 2, 676
+  size: 142, 256
+  orig: 142, 256
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_02
+  rotate: true
+  xy: 374, 500
+  size: 158, 330
+  orig: 158, 330
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_03
+  rotate: true
+  xy: 2, 338
+  size: 160, 382
+  orig: 160, 382
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_04
+  rotate: true
+  xy: 2, 4
+  size: 166, 422
+  orig: 166, 422
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_12
+  rotate: true
+  xy: 426, 2
+  size: 166, 454
+  orig: 166, 454
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_13
+  rotate: true
+  xy: 452, 170
+  size: 164, 446
+  orig: 164, 446
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_15
+  rotate: true
+  xy: 386, 336
+  size: 162, 454
+  orig: 162, 454
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_16
+  rotate: true
+  xy: 2, 172
+  size: 162, 448
+  orig: 162, 448
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_17
+  rotate: false
+  xy: 862, 436
+  size: 158, 378
+  orig: 158, 378
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_18
+  rotate: true
+  xy: 2, 514
+  size: 156, 370
+  orig: 156, 370
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_19
+  rotate: true
+  xy: 556, 660
+  size: 154, 304
+  orig: 154, 304
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_20
+  rotate: true
+  xy: 260, 672
+  size: 146, 294
+  orig: 146, 294
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_21
+  rotate: true
+  xy: 812, 816
+  size: 140, 186
+  orig: 140, 186
+  offset: 0, 0
+  index: -1
+
+bei-shu3.png
+size: 924,939
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+multi_vfx_d_screen_00
+  rotate: false
+  xy: 2, 8
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_31
+  rotate: false
+  xy: 2, 8
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_01
+  rotate: false
+  xy: 308, 2
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_02
+  rotate: false
+  xy: 614, 2
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_05
+  rotate: true
+  xy: 2, 243
+  size: 176, 452
+  orig: 176, 452
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_06
+  rotate: true
+  xy: 456, 237
+  size: 180, 456
+  orig: 180, 456
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_07
+  rotate: true
+  xy: 2, 595
+  size: 172, 454
+  orig: 172, 454
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_08
+  rotate: true
+  xy: 458, 593
+  size: 172, 452
+  orig: 172, 452
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_09
+  rotate: true
+  xy: 2, 421
+  size: 172, 454
+  orig: 172, 454
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_10
+  rotate: true
+  xy: 458, 419
+  size: 172, 454
+  orig: 172, 454
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_11
+  rotate: true
+  xy: 464, 767
+  size: 170, 458
+  orig: 170, 458
+  offset: 0, 0
+  index: -1
+wild_vfx_e_add_01_14
+  rotate: true
+  xy: 2, 769
+  size: 168, 460
+  orig: 168, 460
+  offset: 0, 0
+  index: -1
+
+bei-shu4.png
+size: 920,942
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+multi_vfx_d_screen_03
+  rotate: false
+  xy: 2, 707
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_04
+  rotate: false
+  xy: 308, 707
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_05
+  rotate: false
+  xy: 614, 707
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_06
+  rotate: false
+  xy: 2, 472
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_07
+  rotate: false
+  xy: 308, 472
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_08
+  rotate: false
+  xy: 614, 472
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_09
+  rotate: false
+  xy: 2, 237
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_10
+  rotate: false
+  xy: 308, 237
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_11
+  rotate: false
+  xy: 614, 237
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_12
+  rotate: false
+  xy: 2, 2
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_13
+  rotate: false
+  xy: 308, 2
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_14
+  rotate: false
+  xy: 614, 2
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+
+bei-shu5.png
+size: 920,942
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+multi_vfx_d_screen_15
+  rotate: false
+  xy: 2, 707
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_16
+  rotate: false
+  xy: 308, 707
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_17
+  rotate: false
+  xy: 614, 707
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_18
+  rotate: false
+  xy: 2, 472
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_19
+  rotate: false
+  xy: 308, 472
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_20
+  rotate: false
+  xy: 614, 472
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_21
+  rotate: false
+  xy: 2, 237
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_22
+  rotate: false
+  xy: 308, 237
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_23
+  rotate: false
+  xy: 614, 237
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_24
+  rotate: false
+  xy: 2, 2
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_25
+  rotate: false
+  xy: 308, 2
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_26
+  rotate: false
+  xy: 614, 2
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+
+bei-shu6.png
+size: 952,843
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+multi_vfx_a_screen_00
+  rotate: false
+  xy: 308, 305
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_01
+  rotate: false
+  xy: 308, 305
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_02
+  rotate: false
+  xy: 308, 305
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_03
+  rotate: false
+  xy: 630, 305
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_04
+  rotate: true
+  xy: 2, 51
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_05
+  rotate: false
+  xy: 305, 2
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_06
+  rotate: false
+  xy: 627, 2
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_27
+  rotate: false
+  xy: 2, 608
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_28
+  rotate: false
+  xy: 308, 608
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_29
+  rotate: false
+  xy: 614, 608
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+multi_vfx_d_screen_30
+  rotate: false
+  xy: 2, 373
+  size: 304, 233
+  orig: 304, 233
+  offset: 0, 0
+  index: -1
+
+bei-shu7.png
+size: 789,789
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+multi_vfx_c_screen
+  rotate: false
+  xy: 2, 367
+  size: 420, 420
+  orig: 420, 420
+  offset: 0, 0
+  index: -1
+multi_vfx_f_screen_00
+  rotate: false
+  xy: 2, 2
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+multi_vfx_f_screen_01
+  rotate: false
+  xy: 424, 424
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+multi_vfx_f_screen_02
+  rotate: false
+  xy: 367, 2
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+
+bei-shu8.png
+size: 732,732
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+multi_vfx_f_screen_03
+  rotate: false
+  xy: 2, 367
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+multi_vfx_f_screen_04
+  rotate: false
+  xy: 2, 2
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+multi_vfx_f_screen_05
+  rotate: false
+  xy: 367, 367
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+multi_vfx_f_screen_06
+  rotate: false
+  xy: 367, 2
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+
+bei-shu9.png
+size: 732,732
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+multi_vfx_f_screen_07
+  rotate: false
+  xy: 2, 367
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+multi_vfx_f_screen_08
+  rotate: false
+  xy: 2, 2
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+multi_vfx_f_screen_09
+  rotate: false
+  xy: 367, 367
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+multi_vfx_f_screen_10
+  rotate: false
+  xy: 367, 2
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+
+bei-shu10.png
+size: 732,732
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+multi_vfx_f_screen_11
+  rotate: false
+  xy: 2, 367
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+multi_vfx_f_screen_12
+  rotate: false
+  xy: 2, 2
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+multi_vfx_f_screen_13
+  rotate: false
+  xy: 367, 367
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+multi_vfx_f_screen_14
+  rotate: false
+  xy: 367, 2
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+
+bei-shu11.png
+size: 732,732
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+multi_vfx_f_screen_15
+  rotate: false
+  xy: 2, 367
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+multi_vfx_f_screen_16
+  rotate: false
+  xy: 2, 2
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+multi_vfx_f_screen_17
+  rotate: false
+  xy: 367, 367
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+multi_vfx_f_screen_18
+  rotate: false
+  xy: 367, 2
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1
+
+bei-shu12.png
+size: 968,911
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+multi_vfx_a_screen_07
+  rotate: false
+  xy: 2, 608
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_08
+  rotate: false
+  xy: 324, 608
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_09
+  rotate: false
+  xy: 646, 608
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_10
+  rotate: false
+  xy: 2, 305
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_11
+  rotate: false
+  xy: 324, 305
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_12
+  rotate: false
+  xy: 646, 305
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_13
+  rotate: false
+  xy: 2, 2
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_14
+  rotate: false
+  xy: 324, 2
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_15
+  rotate: false
+  xy: 646, 2
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+
+bei-shu13.png
+size: 968,911
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+multi_vfx_a_screen_16
+  rotate: false
+  xy: 2, 608
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_17
+  rotate: false
+  xy: 324, 608
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_18
+  rotate: false
+  xy: 646, 608
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_19
+  rotate: false
+  xy: 2, 305
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_20
+  rotate: false
+  xy: 324, 305
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_21
+  rotate: false
+  xy: 646, 305
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_22
+  rotate: false
+  xy: 2, 2
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_23
+  rotate: false
+  xy: 324, 2
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_24
+  rotate: false
+  xy: 646, 2
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+
+bei-shu14.png
+size: 973,670
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+multi_vfx_a_screen_25
+  rotate: false
+  xy: 2, 2
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_26
+  rotate: false
+  xy: 324, 2
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_27
+  rotate: true
+  xy: 367, 348
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_28
+  rotate: false
+  xy: 646, 45
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_a_screen_29
+  rotate: true
+  xy: 670, 348
+  size: 320, 301
+  orig: 320, 301
+  offset: 0, 0
+  index: -1
+multi_vfx_f_screen_19
+  rotate: false
+  xy: 2, 305
+  size: 363, 363
+  orig: 363, 363
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,69 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "scatterani2",
+  "_duration": 0.6666666666666666,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": null
+          },
+          {
+            "frame": 0.05,
+            "value": null
+          },
+          {
+            "frame": 0.1,
+            "value": null
+          },
+          {
+            "frame": 0.15,
+            "value": null
+          },
+          {
+            "frame": 0.2,
+            "value": null
+          },
+          {
+            "frame": 0.25,
+            "value": null
+          },
+          {
+            "frame": 0.3,
+            "value": null
+          },
+          {
+            "frame": 0.35,
+            "value": null
+          },
+          {
+            "frame": 0.4,
+            "value": null
+          },
+          {
+            "frame": 0.45,
+            "value": null
+          },
+          {
+            "frame": 0.5,
+            "value": null
+          },
+          {
+            "frame": 0.55,
+            "value": null
+          },
+          {
+            "frame": 0.6,
+            "value": null
+          },
+          {
+            "frame": 0.65,
+            "value": null
+          }
+        ]
+      }
+    }
+  }
+}

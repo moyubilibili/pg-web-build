@@ -1,0 +1,41 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "item_ani_5",
+  "_duration": 0.5833333333333334,
+  "curveData": {
+    "props": {
+      "opacity": [
+        {
+          "frame": 0,
+          "value": 255
+        },
+        {
+          "frame": 0.3333333333333333,
+          "value": 255
+        },
+        {
+          "frame": 0.5833333333333334,
+          "value": 0
+        }
+      ],
+      "scale": [
+        {
+          "frame": 0,
+          "value": {
+            "x": 0,
+            "y": 0,
+            "__type__": "cc.Vec2"
+          }
+        },
+        {
+          "frame": 0.3333333333333333,
+          "value": {
+            "x": 0.9,
+            "y": 0.9,
+            "__type__": "cc.Vec2"
+          }
+        }
+      ]
+    }
+  }
+}

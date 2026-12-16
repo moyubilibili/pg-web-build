@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "0d81d79e-e6aa-4811-a5a4-a892eceb3f53",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 640,
+  "height": 509,
+  "platformSettings": {},
+  "subMetas": {
+    "h_angbao_atlas_symbols": {
+      "ver": "1.0.4",
+      "uuid": "0455112d-396b-4992-a3f9-82170144b937",
+      "rawTextureUuid": "0d81d79e-e6aa-4811-a5a4-a892eceb3f53",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 636,
+      "height": 505,
+      "rawWidth": 640,
+      "rawHeight": 509,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

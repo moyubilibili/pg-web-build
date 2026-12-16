@@ -1,0 +1,294 @@
+
+jiasu.png
+size: 899,975
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fspin_vfx_a_screen
+  rotate: true
+  xy: 547, 183
+  size: 245, 350
+  orig: 245, 350
+  offset: 0, 0
+  index: -1
+fspin_vfx_b_add_00
+  rotate: true
+  xy: 2, 2
+  size: 131, 589
+  orig: 131, 589
+  offset: 0, 0
+  index: -1
+fspin_vfx_d_screen_00
+  rotate: false
+  xy: 2, 430
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+fspin_vfx_d_screen_01
+  rotate: true
+  xy: 2, 135
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+fspin_vfx_d_screen_02
+  rotate: false
+  xy: 297, 430
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+fspin_vfx_d_screen_03
+  rotate: false
+  xy: 592, 430
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+
+jiasu2.png
+size: 1021,933
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fspin_vfx_b_add_01
+  rotate: true
+  xy: 2, 800
+  size: 131, 589
+  orig: 131, 589
+  offset: 0, 0
+  index: -1
+fspin_vfx_b_add_02
+  rotate: true
+  xy: 2, 667
+  size: 131, 589
+  orig: 131, 589
+  offset: 0, 0
+  index: -1
+fspin_vfx_b_add_03
+  rotate: true
+  xy: 2, 534
+  size: 131, 589
+  orig: 131, 589
+  offset: 0, 0
+  index: -1
+fspin_vfx_b_add_04
+  rotate: true
+  xy: 2, 401
+  size: 131, 589
+  orig: 131, 589
+  offset: 0, 0
+  index: -1
+fspin_vfx_b_add_05
+  rotate: false
+  xy: 888, 342
+  size: 131, 589
+  orig: 131, 589
+  offset: 0, 0
+  index: -1
+fspin_vfx_b_add_06
+  rotate: true
+  xy: 2, 268
+  size: 131, 589
+  orig: 131, 589
+  offset: 0, 0
+  index: -1
+fspin_vfx_b_add_07
+  rotate: true
+  xy: 2, 135
+  size: 131, 589
+  orig: 131, 589
+  offset: 0, 0
+  index: -1
+fspin_vfx_b_add_08
+  rotate: true
+  xy: 2, 2
+  size: 131, 589
+  orig: 131, 589
+  offset: 0, 0
+  index: -1
+fspin_vfx_d_screen_04
+  rotate: false
+  xy: 593, 388
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+
+jiasu3.png
+size: 1021,800
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fspin_vfx_b_add_09
+  rotate: true
+  xy: 2, 667
+  size: 131, 589
+  orig: 131, 589
+  offset: 0, 0
+  index: -1
+fspin_vfx_b_add_10
+  rotate: true
+  xy: 2, 534
+  size: 131, 589
+  orig: 131, 589
+  offset: 0, 0
+  index: -1
+fspin_vfx_b_add_11
+  rotate: true
+  xy: 2, 401
+  size: 131, 589
+  orig: 131, 589
+  offset: 0, 0
+  index: -1
+fspin_vfx_b_add_12
+  rotate: true
+  xy: 2, 268
+  size: 131, 589
+  orig: 131, 589
+  offset: 0, 0
+  index: -1
+fspin_vfx_b_add_13
+  rotate: false
+  xy: 888, 209
+  size: 131, 589
+  orig: 131, 589
+  offset: 0, 0
+  index: -1
+fspin_vfx_b_add_14
+  rotate: true
+  xy: 2, 135
+  size: 131, 589
+  orig: 131, 589
+  offset: 0, 0
+  index: -1
+fspin_vfx_b_add_15
+  rotate: true
+  xy: 2, 2
+  size: 131, 589
+  orig: 131, 589
+  offset: 0, 0
+  index: -1
+fspin_vfx_d_screen_05
+  rotate: false
+  xy: 593, 255
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+
+jiasu4.png
+size: 842,842
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fspin_vfx_d_screen_06
+  rotate: false
+  xy: 2, 297
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+fspin_vfx_d_screen_07
+  rotate: true
+  xy: 2, 2
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+fspin_vfx_d_screen_08
+  rotate: true
+  xy: 297, 547
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+fspin_vfx_d_screen_09
+  rotate: false
+  xy: 547, 2
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+
+jiasu5.png
+size: 842,842
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fspin_vfx_d_screen_10
+  rotate: false
+  xy: 2, 297
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+fspin_vfx_d_screen_11
+  rotate: true
+  xy: 2, 2
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+fspin_vfx_d_screen_12
+  rotate: true
+  xy: 297, 547
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+fspin_vfx_d_screen_13
+  rotate: false
+  xy: 547, 2
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+
+jiasu6.png
+size: 842,842
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fspin_vfx_d_screen_14
+  rotate: false
+  xy: 2, 297
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+fspin_vfx_d_screen_15
+  rotate: true
+  xy: 2, 2
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+fspin_vfx_d_screen_16
+  rotate: true
+  xy: 297, 547
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+fspin_vfx_d_screen_17
+  rotate: false
+  xy: 547, 2
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1
+
+jiasu7.png
+size: 297,547
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fspin_vfx_d_screen_18
+  rotate: false
+  xy: 2, 2
+  size: 293, 543
+  orig: 293, 543
+  offset: 0, 0
+  index: -1

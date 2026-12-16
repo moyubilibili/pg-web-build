@@ -1,0 +1,85 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "speedparticle",
+  "_duration": 0.5666666666666667,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "6a6d29c0-7e6a-47a2-94d3-619e8105ef67"
+            }
+          },
+          {
+            "frame": 0.05,
+            "value": {
+              "__uuid__": "48b22ee6-45e8-4b31-a1ee-d240ce416147"
+            }
+          },
+          {
+            "frame": 0.1,
+            "value": {
+              "__uuid__": "51c6ba8c-c186-447b-b5b8-2dd1c14ca5c8"
+            }
+          },
+          {
+            "frame": 0.15,
+            "value": {
+              "__uuid__": "1252c466-856c-4ebc-8a74-06b1d6ff9622"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "ab9d9c42-87b9-4c45-92d1-225a2cdf4b12"
+            }
+          },
+          {
+            "frame": 0.25,
+            "value": {
+              "__uuid__": "45a57196-f622-425e-b74b-5c6ff007b139"
+            }
+          },
+          {
+            "frame": 0.3,
+            "value": {
+              "__uuid__": "e835ebed-307c-4b9e-8b50-edf06176e1b0"
+            }
+          },
+          {
+            "frame": 0.35,
+            "value": {
+              "__uuid__": "19684932-ff1a-4161-8cad-7db8c85e8fbf"
+            }
+          },
+          {
+            "frame": 0.4,
+            "value": {
+              "__uuid__": "a4c5c2e2-91fd-42a7-8d7b-957c6680c2cd"
+            }
+          },
+          {
+            "frame": 0.45,
+            "value": {
+              "__uuid__": "2276eeea-5ddf-4ebc-82a7-8f18810b6d33"
+            }
+          },
+          {
+            "frame": 0.5,
+            "value": {
+              "__uuid__": "6d11360d-f837-4e70-a03f-7304d16eea84"
+            }
+          },
+          {
+            "frame": 0.55,
+            "value": {
+              "__uuid__": "22821ad8-be30-4616-a563-c3e37b013a89"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

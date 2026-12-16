@@ -1,0 +1,88 @@
+
+mfjs_bg.png
+size: 859,597
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ib_vfx_g_add
+  rotate: false
+  xy: 2, 517
+  size: 79, 78
+  orig: 79, 78
+  offset: 0, 0
+  index: -1
+tw_vfx_b_screen
+  rotate: false
+  xy: 83, 422
+  size: 173, 173
+  orig: 173, 173
+  offset: 0, 0
+  index: -1
+tw_vfx_d_add_00
+  rotate: false
+  xy: 258, 339
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+tw_vfx_d_add_01
+  rotate: false
+  xy: 516, 339
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+tw_vfx_d_add_02
+  rotate: false
+  xy: 2, 81
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+tw_vfx_d_add_03
+  rotate: false
+  xy: 260, 81
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+tw_vfx_f_add
+  rotate: true
+  xy: 518, 2
+  size: 335, 339
+  orig: 335, 339
+  offset: 0, 0
+  index: -1
+
+mfjs_bg2.png
+size: 907,1020
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tw_vfx_a_normal
+  rotate: false
+  xy: 2, 2
+  size: 469, 1016
+  orig: 469, 1016
+  offset: 0, 0
+  index: -1
+tw_vfx_e_normal
+  rotate: false
+  xy: 473, 454
+  size: 432, 564
+  orig: 432, 564
+  offset: 0, 0
+  index: -1
+
+mfjs_bg3.png
+size: 633,678
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tw_vfx_c_normal
+  rotate: false
+  xy: 2, 2
+  size: 629, 674
+  orig: 631, 675
+  offset: 1, 1
+  index: -1

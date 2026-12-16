@@ -1,0 +1,27 @@
+
+mianfei-mianfei.png
+size: 790,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atom
+  rotate: false
+  xy: 560, 147
+  size: 28, 28
+  orig: 31, 31
+  offset: 1, 2
+  index: -1
+bw_shine
+  rotate: true
+  xy: 2, 2
+  size: 540, 556
+  orig: 540, 556
+  offset: 0, 0
+  index: -1
+free_spins_won
+  rotate: true
+  xy: 560, 177
+  size: 365, 228
+  orig: 367, 230
+  offset: 1, 1
+  index: -1

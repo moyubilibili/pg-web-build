@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "70b6145e-0238-44f9-b0ce-91812d442b75",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 757,
+  "height": 1638,
+  "platformSettings": {},
+  "subMetas": {
+    "免费旋转转场界面1": {
+      "ver": "1.0.4",
+      "uuid": "dfa4da67-c432-4837-810d-eba1e1807a7d",
+      "rawTextureUuid": "70b6145e-0238-44f9-b0ce-91812d442b75",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 757,
+      "height": 1638,
+      "rawWidth": 757,
+      "rawHeight": 1638,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

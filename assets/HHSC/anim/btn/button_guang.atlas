@@ -1,0 +1,20 @@
+
+button_guang.png
+size: 505,252
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+anniuguang1
+  rotate: false
+  xy: 2, 2
+  size: 262, 248
+  orig: 262, 248
+  offset: 0, 0
+  index: -1
+anniuguang2
+  rotate: false
+  xy: 266, 12
+  size: 237, 238
+  orig: 237, 238
+  offset: 0, 0
+  index: -1

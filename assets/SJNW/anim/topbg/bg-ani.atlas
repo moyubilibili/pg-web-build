@@ -1,0 +1,646 @@
+
+bg-ani.png
+size: 1003,969
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_ui_bg
+  rotate: false
+  xy: 2, 245
+  size: 756, 722
+  orig: 756, 722
+  offset: 0, 0
+  index: -1
+main_ui_bg_cape_23
+  rotate: false
+  xy: 2, 2
+  size: 432, 241
+  orig: 432, 244
+  offset: 0, 3
+  index: -1
+main_ui_bg_cape_24
+  rotate: true
+  xy: 760, 535
+  size: 432, 241
+  orig: 432, 244
+  offset: 0, 3
+  index: -1
+main_ui_bg_cape_25
+  rotate: false
+  xy: 436, 2
+  size: 432, 241
+  orig: 432, 244
+  offset: 0, 3
+  index: -1
+
+bg-ani2.png
+size: 1002,968
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+main_ui_bg
+  rotate: false
+  xy: 2, 244
+  size: 756, 722
+  orig: 756, 722
+  offset: 0, 0
+  index: -1
+main_ui_bg_cape_21
+  rotate: false
+  xy: 2, 2
+  size: 432, 240
+  orig: 432, 242
+  offset: 0, 2
+  index: -1
+main_ui_bg_cape_22
+  rotate: true
+  xy: 760, 534
+  size: 432, 240
+  orig: 432, 242
+  offset: 0, 2
+  index: -1
+main_ui_bg_cape_26
+  rotate: false
+  xy: 436, 2
+  size: 432, 240
+  orig: 432, 242
+  offset: 0, 2
+  index: -1
+
+bg-ani3.png
+size: 978,919
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_bg_vfx_a_add_11
+  rotate: false
+  xy: 2, 453
+  size: 416, 162
+  orig: 416, 162
+  offset: 0, 0
+  index: -1
+bonus_bg_vfx_b_add
+  rotate: false
+  xy: 2, 617
+  size: 540, 300
+  orig: 540, 300
+  offset: 0, 0
+  index: -1
+bonus_ui_bg_cape_22
+  rotate: false
+  xy: 544, 436
+  size: 432, 239
+  orig: 432, 240
+  offset: 0, 1
+  index: -1
+bonus_ui_bg_cape_23
+  rotate: true
+  xy: 2, 2
+  size: 432, 239
+  orig: 432, 242
+  offset: 0, 3
+  index: -1
+bonus_ui_bg_cape_24
+  rotate: true
+  xy: 243, 19
+  size: 432, 239
+  orig: 432, 242
+  offset: 0, 3
+  index: -1
+bonus_ui_bg_cape_25
+  rotate: true
+  xy: 484, 2
+  size: 432, 239
+  orig: 432, 242
+  offset: 0, 3
+  index: -1
+bonus_ui_bg_cape_26
+  rotate: true
+  xy: 725, 2
+  size: 432, 239
+  orig: 432, 240
+  offset: 0, 1
+  index: -1
+main_ui_bg_cape_27
+  rotate: false
+  xy: 544, 677
+  size: 432, 240
+  orig: 432, 242
+  offset: 0, 2
+  index: -1
+
+bg-ani4.png
+size: 917,901
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_bg_vfx_a_add_12
+  rotate: true
+  xy: 242, 242
+  size: 416, 162
+  orig: 416, 162
+  offset: 0, 0
+  index: -1
+bonus_ui_bg_cape_20
+  rotate: true
+  xy: 2, 226
+  size: 432, 238
+  orig: 432, 240
+  offset: 0, 2
+  index: -1
+bonus_ui_bg_cape_21
+  rotate: false
+  xy: 242, 2
+  size: 432, 238
+  orig: 432, 240
+  offset: 0, 2
+  index: -1
+bonus_ui_bg_cape_27
+  rotate: true
+  xy: 676, 33
+  size: 432, 238
+  orig: 432, 240
+  offset: 0, 2
+  index: -1
+bonus_ui_bg_cape_28
+  rotate: true
+  xy: 677, 467
+  size: 432, 238
+  orig: 432, 240
+  offset: 0, 2
+  index: -1
+main_ui_bg_cape_20
+  rotate: false
+  xy: 2, 660
+  size: 432, 239
+  orig: 432, 242
+  offset: 0, 3
+  index: -1
+main_ui_bg_cape_28
+  rotate: true
+  xy: 436, 467
+  size: 432, 239
+  orig: 432, 242
+  offset: 0, 3
+  index: -1
+
+bg-ani5.png
+size: 870,960
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_ui_bg_cape_18
+  rotate: false
+  xy: 436, 243
+  size: 432, 236
+  orig: 432, 238
+  offset: 0, 2
+  index: -1
+bonus_ui_bg_cape_19
+  rotate: false
+  xy: 2, 241
+  size: 432, 237
+  orig: 432, 240
+  offset: 0, 3
+  index: -1
+bonus_ui_bg_cape_29
+  rotate: false
+  xy: 436, 481
+  size: 432, 237
+  orig: 432, 240
+  offset: 0, 3
+  index: -1
+bonus_ui_bg_cape_30
+  rotate: false
+  xy: 436, 5
+  size: 432, 236
+  orig: 432, 238
+  offset: 0, 2
+  index: -1
+main_ui_bg_cape_18
+  rotate: false
+  xy: 2, 2
+  size: 432, 237
+  orig: 432, 240
+  offset: 0, 3
+  index: -1
+main_ui_bg_cape_19
+  rotate: false
+  xy: 2, 720
+  size: 432, 238
+  orig: 432, 240
+  offset: 0, 2
+  index: -1
+main_ui_bg_cape_29
+  rotate: false
+  xy: 2, 480
+  size: 432, 238
+  orig: 432, 240
+  offset: 0, 2
+  index: -1
+main_ui_bg_cape_30
+  rotate: false
+  xy: 436, 720
+  size: 432, 238
+  orig: 432, 240
+  offset: 0, 2
+  index: -1
+
+bg-ani6.png
+size: 910,895
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_bg_vfx_a_add_13
+  rotate: true
+  xy: 239, 239
+  size: 416, 162
+  orig: 416, 162
+  offset: 0, 0
+  index: -1
+bonus_ui_bg_cape_17
+  rotate: true
+  xy: 674, 461
+  size: 432, 234
+  orig: 432, 238
+  offset: 0, 4
+  index: -1
+bonus_ui_bg_cape_31
+  rotate: true
+  xy: 2, 223
+  size: 432, 235
+  orig: 432, 238
+  offset: 0, 3
+  index: -1
+main_ui_bg_cape_00
+  rotate: false
+  xy: 239, 2
+  size: 432, 235
+  orig: 432, 238
+  offset: 0, 3
+  index: -1
+main_ui_bg_cape_16
+  rotate: true
+  xy: 673, 27
+  size: 432, 235
+  orig: 432, 238
+  offset: 0, 3
+  index: -1
+main_ui_bg_cape_17
+  rotate: false
+  xy: 2, 657
+  size: 432, 236
+  orig: 432, 238
+  offset: 0, 2
+  index: -1
+main_ui_bg_cape_31
+  rotate: true
+  xy: 436, 461
+  size: 432, 236
+  orig: 432, 238
+  offset: 0, 2
+  index: -1
+
+bg-ani7.png
+size: 906,891
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_bg_vfx_a_add_14
+  rotate: true
+  xy: 237, 237
+  size: 416, 162
+  orig: 416, 162
+  offset: 0, 0
+  index: -1
+bonus_ui_bg_cape_01
+  rotate: true
+  xy: 671, 23
+  size: 432, 232
+  orig: 432, 236
+  offset: 0, 4
+  index: -1
+bonus_ui_bg_cape_15
+  rotate: true
+  xy: 672, 457
+  size: 432, 232
+  orig: 432, 234
+  offset: 0, 2
+  index: -1
+bonus_ui_bg_cape_16
+  rotate: true
+  xy: 2, 221
+  size: 432, 233
+  orig: 432, 236
+  offset: 0, 3
+  index: -1
+main_ui_bg_cape_01
+  rotate: false
+  xy: 2, 655
+  size: 432, 234
+  orig: 432, 236
+  offset: 0, 2
+  index: -1
+main_ui_bg_cape_02
+  rotate: false
+  xy: 237, 2
+  size: 432, 233
+  orig: 432, 236
+  offset: 0, 3
+  index: -1
+main_ui_bg_cape_15
+  rotate: true
+  xy: 436, 457
+  size: 432, 234
+  orig: 432, 236
+  offset: 0, 2
+  index: -1
+
+bg-ani8.png
+size: 870,936
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_ui_bg_cape_02
+  rotate: false
+  xy: 2, 235
+  size: 432, 231
+  orig: 432, 234
+  offset: 0, 3
+  index: -1
+bonus_ui_bg_cape_03
+  rotate: false
+  xy: 436, 4
+  size: 432, 230
+  orig: 432, 232
+  offset: 0, 2
+  index: -1
+bonus_ui_bg_cape_14
+  rotate: false
+  xy: 436, 469
+  size: 432, 231
+  orig: 432, 234
+  offset: 0, 3
+  index: -1
+main_ui_bg_cape_03
+  rotate: false
+  xy: 2, 702
+  size: 432, 232
+  orig: 432, 234
+  offset: 0, 2
+  index: -1
+main_ui_bg_cape_04
+  rotate: false
+  xy: 2, 2
+  size: 432, 231
+  orig: 432, 234
+  offset: 0, 3
+  index: -1
+main_ui_bg_cape_12
+  rotate: false
+  xy: 436, 236
+  size: 432, 231
+  orig: 432, 234
+  offset: 0, 3
+  index: -1
+main_ui_bg_cape_13
+  rotate: false
+  xy: 2, 468
+  size: 432, 232
+  orig: 432, 234
+  offset: 0, 2
+  index: -1
+main_ui_bg_cape_14
+  rotate: false
+  xy: 436, 702
+  size: 432, 232
+  orig: 432, 234
+  offset: 0, 2
+  index: -1
+
+bg-ani9.png
+size: 870,929
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_ui_bg_cape_04
+  rotate: false
+  xy: 2, 2
+  size: 432, 229
+  orig: 432, 232
+  offset: 0, 3
+  index: -1
+bonus_ui_bg_cape_12
+  rotate: false
+  xy: 436, 234
+  size: 432, 229
+  orig: 432, 232
+  offset: 0, 3
+  index: -1
+bonus_ui_bg_cape_13
+  rotate: false
+  xy: 2, 697
+  size: 432, 230
+  orig: 432, 232
+  offset: 0, 2
+  index: -1
+main_ui_bg_cape_05
+  rotate: false
+  xy: 2, 465
+  size: 432, 230
+  orig: 432, 232
+  offset: 0, 2
+  index: -1
+main_ui_bg_cape_06
+  rotate: false
+  xy: 436, 697
+  size: 432, 230
+  orig: 432, 232
+  offset: 0, 2
+  index: -1
+main_ui_bg_cape_07
+  rotate: false
+  xy: 436, 3
+  size: 432, 229
+  orig: 432, 232
+  offset: 0, 3
+  index: -1
+main_ui_bg_cape_10
+  rotate: false
+  xy: 2, 233
+  size: 432, 230
+  orig: 432, 232
+  offset: 0, 2
+  index: -1
+main_ui_bg_cape_11
+  rotate: false
+  xy: 436, 465
+  size: 432, 230
+  orig: 432, 232
+  offset: 0, 2
+  index: -1
+
+bg-ani10.png
+size: 897,881
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_bg_vfx_a_add_15
+  rotate: true
+  xy: 232, 232
+  size: 416, 162
+  orig: 416, 162
+  offset: 0, 0
+  index: -1
+bonus_ui_bg_cape_05
+  rotate: true
+  xy: 2, 216
+  size: 432, 228
+  orig: 432, 232
+  offset: 0, 4
+  index: -1
+bonus_ui_bg_cape_06
+  rotate: false
+  xy: 232, 2
+  size: 432, 228
+  orig: 432, 230
+  offset: 0, 2
+  index: -1
+bonus_ui_bg_cape_07
+  rotate: true
+  xy: 666, 13
+  size: 432, 228
+  orig: 432, 230
+  offset: 0, 2
+  index: -1
+bonus_ui_bg_cape_08
+  rotate: true
+  xy: 667, 447
+  size: 432, 228
+  orig: 432, 230
+  offset: 0, 2
+  index: -1
+main_ui_bg_cape_08
+  rotate: false
+  xy: 2, 650
+  size: 432, 229
+  orig: 432, 232
+  offset: 0, 3
+  index: -1
+main_ui_bg_cape_09
+  rotate: true
+  xy: 436, 447
+  size: 432, 229
+  orig: 432, 232
+  offset: 0, 3
+  index: -1
+
+bg-ani11.png
+size: 998,816
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_bg_vfx_a_add_00
+  rotate: true
+  xy: 834, 400
+  size: 414, 162
+  orig: 414, 162
+  offset: 0, 0
+  index: -1
+bonus_bg_vfx_a_add_01
+  rotate: false
+  xy: 2, 654
+  size: 414, 160
+  orig: 414, 160
+  offset: 0, 0
+  index: -1
+bonus_bg_vfx_a_add_02
+  rotate: false
+  xy: 418, 654
+  size: 414, 160
+  orig: 414, 160
+  offset: 0, 0
+  index: -1
+bonus_bg_vfx_a_add_03
+  rotate: false
+  xy: 2, 166
+  size: 414, 162
+  orig: 414, 162
+  offset: 0, 0
+  index: -1
+bonus_bg_vfx_a_add_04
+  rotate: false
+  xy: 418, 166
+  size: 414, 162
+  orig: 414, 162
+  offset: 0, 0
+  index: -1
+bonus_bg_vfx_a_add_05
+  rotate: false
+  xy: 2, 2
+  size: 414, 162
+  orig: 414, 162
+  offset: 0, 0
+  index: -1
+bonus_bg_vfx_a_add_06
+  rotate: false
+  xy: 2, 492
+  size: 414, 160
+  orig: 414, 160
+  offset: 0, 0
+  index: -1
+bonus_bg_vfx_a_add_07
+  rotate: false
+  xy: 418, 492
+  size: 414, 160
+  orig: 414, 160
+  offset: 0, 0
+  index: -1
+bonus_bg_vfx_a_add_08
+  rotate: false
+  xy: 2, 330
+  size: 414, 160
+  orig: 414, 160
+  offset: 0, 0
+  index: -1
+bonus_bg_vfx_a_add_09
+  rotate: false
+  xy: 418, 330
+  size: 414, 160
+  orig: 414, 160
+  offset: 0, 0
+  index: -1
+bonus_bg_vfx_a_add_10
+  rotate: false
+  xy: 418, 2
+  size: 414, 162
+  orig: 414, 162
+  offset: 0, 0
+  index: -1
+
+bg-ani12.png
+size: 692,436
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_ui_bg_cape_09
+  rotate: true
+  xy: 2, 2
+  size: 432, 228
+  orig: 432, 230
+  offset: 0, 2
+  index: -1
+bonus_ui_bg_cape_10
+  rotate: true
+  xy: 232, 2
+  size: 432, 228
+  orig: 432, 230
+  offset: 0, 2
+  index: -1
+bonus_ui_bg_cape_11
+  rotate: true
+  xy: 462, 2
+  size: 432, 228
+  orig: 432, 232
+  offset: 0, 4
+  index: -1

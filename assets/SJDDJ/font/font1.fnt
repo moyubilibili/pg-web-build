@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+                <font>
+                <info face="cuyuan" size="163" bold="0" italic="0" charset="" unicode="1" stretchH="100" smooth="1" aa="4" padding="0,0,0,0" spacing="10,10" outline="0"/>
+                <common lineHeight="163" base="80" scaleW="300" scaleH="300" pages="1" packed="0" alphaChnl="1" redChnl="0" greenChnl="0" blueChnl="0"/>
+                <pages>
+                <page id="0" file="font1.png" /> 
+                </pages>
+                <chars count="13">
+                <char id="44" x="401" y="167" width="55" height="163" xoffset="0" yoffset="0" xadvance="55" page="0" chnl="15" />
+    <char id="46" x="458" y="167" width="55" height="163" xoffset="0" yoffset="0" xadvance="55" page="0" chnl="15" />
+    <char id="48" x="2" y="2" width="131" height="163" xoffset="0" yoffset="0" xadvance="131" page="0" chnl="15" />
+    <char id="49" x="135" y="2" width="131" height="163" xoffset="0" yoffset="0" xadvance="131" page="0" chnl="15" />
+    <char id="50" x="268" y="2" width="131" height="163" xoffset="0" yoffset="0" xadvance="131" page="0" chnl="15" />
+    <char id="51" x="401" y="2" width="131" height="163" xoffset="0" yoffset="0" xadvance="131" page="0" chnl="15" />
+    <char id="52" x="534" y="2" width="131" height="163" xoffset="0" yoffset="0" xadvance="131" page="0" chnl="15" />
+    <char id="53" x="667" y="2" width="131" height="163" xoffset="0" yoffset="0" xadvance="131" page="0" chnl="15" />
+    <char id="54" x="800" y="2" width="131" height="163" xoffset="0" yoffset="0" xadvance="131" page="0" chnl="15" />
+    <char id="55" x="2" y="167" width="131" height="163" xoffset="0" yoffset="0" xadvance="131" page="0" chnl="15" />
+    <char id="56" x="135" y="167" width="131" height="163" xoffset="0" yoffset="0" xadvance="131" page="0" chnl="15" />
+    <char id="57" x="268" y="167" width="131" height="163" xoffset="0" yoffset="0" xadvance="131" page="0" chnl="15" />
+    <char id="88" x="515" y="167" width="105" height="163" xoffset="0" yoffset="0" xadvance="105" page="0" chnl="15" />
+    
+                </chars>
+                </font>

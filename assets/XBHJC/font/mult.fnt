@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+                <font>
+                <info face="cuyuan" size="112" bold="0" italic="0" charset="" unicode="1" stretchH="100" smooth="1" aa="4" padding="0,0,0,0" spacing="10,10" outline="0"/>
+                <common lineHeight="112" base="80" scaleW="300" scaleH="300" pages="1" packed="0" alphaChnl="1" redChnl="0" greenChnl="0" blueChnl="0"/>
+                <pages>
+                <page id="0" file="mult.png" /> 
+                </pages>
+                <chars count="11">
+                <char id="48" x="323" y="2" width="88" height="111" xoffset="0" yoffset="0" xadvance="88" page="0" chnl="15" />
+    <char id="49" x="413" y="2" width="74" height="112" xoffset="0" yoffset="0" xadvance="74" page="0" chnl="15" />
+    <char id="50" x="489" y="2" width="73" height="111" xoffset="0" yoffset="0" xadvance="73" page="0" chnl="15" />
+    <char id="51" x="2" y="116" width="79" height="110" xoffset="0" yoffset="0" xadvance="79" page="0" chnl="15" />
+    <char id="52" x="83" y="116" width="84" height="111" xoffset="0" yoffset="0" xadvance="84" page="0" chnl="15" />
+    <char id="53" x="169" y="116" width="77" height="110" xoffset="0" yoffset="0" xadvance="77" page="0" chnl="15" />
+    <char id="54" x="248" y="116" width="81" height="111" xoffset="0" yoffset="0" xadvance="81" page="0" chnl="15" />
+    <char id="55" x="2" y="2" width="79" height="111" xoffset="0" yoffset="0" xadvance="79" page="0" chnl="15" />
+    <char id="56" x="83" y="2" width="80" height="110" xoffset="0" yoffset="0" xadvance="80" page="0" chnl="15" />
+    <char id="57" x="165" y="2" width="80" height="110" xoffset="0" yoffset="0" xadvance="80" page="0" chnl="15" />
+    <char id="120" x="247" y="2" width="74" height="110" xoffset="0" yoffset="0" xadvance="74" page="0" chnl="15" />
+    
+                </chars>
+                </font>

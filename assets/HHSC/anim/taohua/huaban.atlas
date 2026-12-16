@@ -1,0 +1,104 @@
+
+huaban.png
+size: 84,188
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+taohua/taohua1
+  rotate: false
+  xy: 43, 142
+  size: 38, 24
+  orig: 47, 33
+  offset: 5, 4
+  index: -1
+taohua/taohua10
+  rotate: false
+  xy: 0, 145
+  size: 41, 21
+  orig: 47, 33
+  offset: 4, 8
+  index: -1
+taohua/taohua11
+  rotate: false
+  xy: 43, 116
+  size: 41, 24
+  orig: 47, 33
+  offset: 4, 6
+  index: -1
+taohua/taohua12
+  rotate: false
+  xy: 39, 0
+  size: 42, 28
+  orig: 47, 33
+  offset: 3, 4
+  index: -1
+taohua/taohua13
+  rotate: false
+  xy: 0, 30
+  size: 40, 27
+  orig: 47, 33
+  offset: 3, 4
+  index: -1
+taohua/taohua14
+  rotate: false
+  xy: 42, 30
+  size: 40, 27
+  orig: 47, 33
+  offset: 3, 3
+  index: -1
+taohua/taohua2
+  rotate: false
+  xy: 0, 91
+  size: 38, 26
+  orig: 47, 33
+  offset: 6, 3
+  index: -1
+taohua/taohua3
+  rotate: false
+  xy: 0, 62
+  size: 36, 27
+  orig: 47, 33
+  offset: 6, 3
+  index: -1
+taohua/taohua4
+  rotate: false
+  xy: 0, 0
+  size: 37, 28
+  orig: 47, 33
+  offset: 5, 4
+  index: -1
+taohua/taohua5
+  rotate: false
+  xy: 38, 59
+  size: 38, 27
+  orig: 47, 33
+  offset: 5, 5
+  index: -1
+taohua/taohua6
+  rotate: false
+  xy: 40, 88
+  size: 39, 26
+  orig: 47, 33
+  offset: 5, 5
+  index: -1
+taohua/taohua7
+  rotate: false
+  xy: 0, 119
+  size: 41, 24
+  orig: 47, 33
+  offset: 5, 6
+  index: -1
+taohua/taohua8
+  rotate: false
+  xy: 42, 168
+  size: 40, 20
+  orig: 47, 33
+  offset: 5, 8
+  index: -1
+taohua/taohua9
+  rotate: false
+  xy: 0, 169
+  size: 40, 19
+  orig: 47, 33
+  offset: 5, 9
+  index: -1

@@ -1,0 +1,45 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "num_ani4",
+  "_duration": 0.8333333333333334,
+  "curveData": {
+    "props": {
+      "opacity": [
+        {
+          "frame": 0,
+          "value": 255
+        },
+        {
+          "frame": 0.8333333333333334,
+          "value": 255
+        }
+      ],
+      "position": [
+        {
+          "frame": 0,
+          "value": [
+            0,
+            -275
+          ],
+          "motionPath": [
+            [
+              -205,
+              -142.9,
+              -205,
+              -208.3,
+              -205,
+              -66.6
+            ]
+          ]
+        },
+        {
+          "frame": 0.8333333333333334,
+          "value": [
+            0,
+            10
+          ]
+        }
+      ]
+    }
+  }
+}

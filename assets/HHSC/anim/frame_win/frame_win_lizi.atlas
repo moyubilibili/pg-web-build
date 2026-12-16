@@ -1,0 +1,111 @@
+
+frame_win_lizi.png
+size: 989,406
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ib_vfx_e_add_00
+  rotate: true
+  xy: 821, 2
+  size: 402, 59
+  orig: 540, 89
+  offset: 74, 13
+  index: -1
+ib_vfx_e_add_01
+  rotate: true
+  xy: 2, 2
+  size: 402, 61
+  orig: 540, 89
+  offset: 74, 13
+  index: -1
+ib_vfx_e_add_02
+  rotate: true
+  xy: 65, 2
+  size: 402, 61
+  orig: 540, 89
+  offset: 74, 13
+  index: -1
+ib_vfx_e_add_03
+  rotate: true
+  xy: 128, 2
+  size: 402, 61
+  orig: 540, 89
+  offset: 73, 13
+  index: -1
+ib_vfx_e_add_04
+  rotate: true
+  xy: 191, 2
+  size: 402, 61
+  orig: 540, 89
+  offset: 73, 13
+  index: -1
+ib_vfx_e_add_05
+  rotate: true
+  xy: 695, 4
+  size: 400, 61
+  orig: 540, 89
+  offset: 75, 13
+  index: -1
+ib_vfx_e_add_06
+  rotate: true
+  xy: 254, 2
+  size: 402, 61
+  orig: 540, 89
+  offset: 74, 13
+  index: -1
+ib_vfx_e_add_07
+  rotate: true
+  xy: 317, 2
+  size: 402, 61
+  orig: 540, 89
+  offset: 74, 13
+  index: -1
+ib_vfx_e_add_08
+  rotate: true
+  xy: 380, 2
+  size: 402, 61
+  orig: 540, 89
+  offset: 73, 13
+  index: -1
+ib_vfx_e_add_09
+  rotate: true
+  xy: 443, 2
+  size: 402, 61
+  orig: 540, 89
+  offset: 73, 13
+  index: -1
+ib_vfx_e_add_10
+  rotate: true
+  xy: 758, 4
+  size: 400, 61
+  orig: 540, 89
+  offset: 75, 13
+  index: -1
+ib_vfx_e_add_11
+  rotate: true
+  xy: 506, 2
+  size: 402, 61
+  orig: 540, 89
+  offset: 74, 13
+  index: -1
+ib_vfx_e_add_12
+  rotate: true
+  xy: 569, 2
+  size: 402, 61
+  orig: 540, 89
+  offset: 74, 13
+  index: -1
+ib_vfx_e_add_13
+  rotate: true
+  xy: 632, 2
+  size: 402, 61
+  orig: 540, 89
+  offset: 74, 13
+  index: -1
+light
+  rotate: true
+  xy: 882, 194
+  size: 210, 105
+  orig: 250, 127
+  offset: 20, 11
+  index: -1

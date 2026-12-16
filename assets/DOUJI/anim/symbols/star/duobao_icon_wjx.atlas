@@ -1,0 +1,13 @@
+
+duobao_icon_wjx.png
+size: 249,249
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+scatter_vfx_a_screen
+  rotate: false
+  xy: 2, 2
+  size: 245, 245
+  orig: 245, 245
+  offset: 0, 0
+  index: -1

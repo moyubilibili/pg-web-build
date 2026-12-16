@@ -1,0 +1,48 @@
+
+lingjiang.png
+size: 317,84
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/glow
+  rotate: false
+  xy: 84, 8
+  size: 72, 74
+  orig: 77, 77
+  offset: 2, 2
+  index: -1
+image/hu-die-jie
+  rotate: true
+  xy: 227, 15
+  size: 67, 52
+  orig: 67, 53
+  offset: 0, 1
+  index: -1
+image/li-bao-01
+  rotate: true
+  xy: 158, 5
+  size: 77, 67
+  orig: 77, 67
+  offset: 0, 0
+  index: -1
+image/si-dai-01
+  rotate: true
+  xy: 281, 47
+  size: 35, 34
+  orig: 35, 34
+  offset: 0, 0
+  index: -1
+image/si-dai-02
+  rotate: true
+  xy: 281, 6
+  size: 39, 26
+  orig: 39, 26
+  offset: 0, 0
+  index: -1
+image/xingxing-glow
+  rotate: false
+  xy: 2, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1

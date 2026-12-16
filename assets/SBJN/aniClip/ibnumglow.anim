@@ -1,0 +1,27 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "ibnumglow",
+  "_duration": 1.0166666666666666,
+  "curveData": {
+    "props": {
+      "opacity": [
+        {
+          "frame": 0,
+          "value": 255
+        },
+        {
+          "frame": 0.3333333333333333,
+          "value": 255
+        },
+        {
+          "frame": 1,
+          "value": 220
+        },
+        {
+          "frame": 1.0166666666666666,
+          "value": 0
+        }
+      ]
+    }
+  }
+}

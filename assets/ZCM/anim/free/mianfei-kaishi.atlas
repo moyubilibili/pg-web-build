@@ -1,0 +1,264 @@
+
+mianfei-kaishi.png
+size: 988,867
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_a_screen_00
+  rotate: true
+  xy: 141, 805
+  size: 60, 102
+  orig: 60, 102
+  offset: 0, 0
+  index: -1
+bl_vfx_a_screen_01
+  rotate: false
+  xy: 354, 320
+  size: 231, 210
+  orig: 236, 214
+  offset: 3, 1
+  index: -1
+bl_vfx_a_screen_02
+  rotate: false
+  xy: 2, 115
+  size: 271, 268
+  orig: 276, 272
+  offset: 3, 2
+  index: -1
+bl_vfx_a_screen_03
+  rotate: false
+  xy: 275, 41
+  size: 277, 277
+  orig: 282, 282
+  offset: 3, 2
+  index: -1
+bl_vfx_b_screen
+  rotate: false
+  xy: 587, 274
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+bl_vfx_c_screen
+  rotate: false
+  xy: 403, 532
+  size: 500, 171
+  orig: 500, 171
+  offset: 0, 0
+  index: -1
+bl_vfx_d_screen
+  rotate: true
+  xy: 554, 2
+  size: 270, 318
+  orig: 270, 318
+  offset: 0, 0
+  index: -1
+mh_vfx_03_add
+  rotate: false
+  xy: 2, 385
+  size: 350, 175
+  orig: 350, 175
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_00
+  rotate: false
+  xy: 81, 724
+  size: 79, 79
+  orig: 79, 79
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_01
+  rotate: true
+  xy: 731, 788
+  size: 77, 81
+  orig: 77, 81
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_02
+  rotate: true
+  xy: 162, 724
+  size: 79, 81
+  orig: 79, 81
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_03
+  rotate: true
+  xy: 245, 709
+  size: 79, 81
+  orig: 79, 81
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_04
+  rotate: true
+  xy: 328, 709
+  size: 79, 81
+  orig: 79, 81
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_05
+  rotate: false
+  xy: 411, 709
+  size: 79, 79
+  orig: 79, 79
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_06
+  rotate: true
+  xy: 814, 788
+  size: 77, 79
+  orig: 77, 79
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_07
+  rotate: true
+  xy: 492, 709
+  size: 79, 81
+  orig: 79, 81
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_08
+  rotate: false
+  xy: 739, 705
+  size: 81, 81
+  orig: 81, 81
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_09
+  rotate: false
+  xy: 822, 705
+  size: 81, 81
+  orig: 81, 81
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_10
+  rotate: false
+  xy: 905, 705
+  size: 81, 81
+  orig: 81, 81
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_11
+  rotate: false
+  xy: 575, 709
+  size: 81, 79
+  orig: 81, 79
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_12
+  rotate: false
+  xy: 895, 788
+  size: 81, 77
+  orig: 81, 77
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_13
+  rotate: false
+  xy: 245, 790
+  size: 81, 75
+  orig: 81, 75
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_14
+  rotate: false
+  xy: 328, 790
+  size: 81, 75
+  orig: 81, 75
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_15
+  rotate: false
+  xy: 411, 790
+  size: 77, 75
+  orig: 77, 75
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_16
+  rotate: false
+  xy: 490, 790
+  size: 79, 75
+  orig: 79, 75
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_17
+  rotate: false
+  xy: 571, 790
+  size: 79, 75
+  orig: 79, 75
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_18
+  rotate: false
+  xy: 652, 790
+  size: 77, 75
+  orig: 77, 75
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_19
+  rotate: false
+  xy: 2, 728
+  size: 77, 77
+  orig: 77, 77
+  offset: 0, 0
+  index: -1
+scatter_vfx_b_add_loop_20
+  rotate: false
+  xy: 658, 707
+  size: 79, 79
+  orig: 79, 79
+  offset: 0, 0
+  index: -1
+start_btn
+  rotate: false
+  xy: 2, 807
+  size: 137, 58
+  orig: 137, 58
+  offset: 0, 0
+  index: -1
+start_button
+  rotate: false
+  xy: 2, 562
+  size: 399, 145
+  orig: 408, 153
+  offset: 5, 4
+  index: -1
+
+mianfei-kaishi2.png
+size: 892,618
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_a_screen_04
+  rotate: true
+  xy: 290, 335
+  size: 281, 285
+  orig: 286, 290
+  offset: 3, 2
+  index: -1
+bl_vfx_a_screen_05
+  rotate: false
+  xy: 577, 328
+  size: 288, 288
+  orig: 292, 292
+  offset: 3, 1
+  index: -1
+bl_vfx_a_screen_06
+  rotate: true
+  xy: 2, 336
+  size: 280, 286
+  orig: 284, 290
+  offset: 2, 2
+  index: -1
+bw_vfx_a_normal_03
+  rotate: true
+  xy: 2, 9
+  size: 324, 452
+  orig: 324, 452
+  offset: 0, 0
+  index: -1
+tw_vfx_a_normal
+  rotate: true
+  xy: 456, 2
+  size: 324, 434
+  orig: 324, 702
+  offset: 0, 151
+  index: -1

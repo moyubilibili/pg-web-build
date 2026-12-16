@@ -1,0 +1,55 @@
+
+mianfei-start.png
+size: 1758,1302
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bload_bg
+  rotate: true
+  xy: 2, 544
+  size: 756, 1638
+  orig: 756, 1638
+  offset: 0, 0
+  index: -1
+bload_glow
+  rotate: true
+  xy: 991, 13
+  size: 529, 382
+  orig: 529, 382
+  offset: 0, 0
+  index: -1
+btn
+  rotate: false
+  xy: 1375, 145
+  size: 381, 167
+  orig: 384, 170
+  offset: 1, 1
+  index: -1
+bw_shine
+  rotate: true
+  xy: 2, 2
+  size: 540, 556
+  orig: 540, 556
+  offset: 0, 0
+  index: -1
+free_spins_won
+  rotate: false
+  xy: 1375, 314
+  size: 365, 228
+  orig: 367, 230
+  offset: 1, 1
+  index: -1
+start
+  rotate: true
+  xy: 1642, 1172
+  size: 128, 69
+  orig: 130, 71
+  offset: 1, 1
+  index: -1
+ui_mtp_shine
+  rotate: false
+  xy: 560, 28
+  size: 429, 514
+  orig: 429, 514
+  offset: 0, 0
+  index: -1

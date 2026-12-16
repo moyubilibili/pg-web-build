@@ -1,0 +1,76 @@
+
+js.png
+size: 870,620
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fs_vfx_a_add_00
+  rotate: true
+  xy: 2, 498
+  size: 120, 430
+  orig: 120, 430
+  offset: 0, 0
+  index: -1
+fs_vfx_a_add_01
+  rotate: true
+  xy: 434, 498
+  size: 120, 428
+  orig: 120, 428
+  offset: 0, 0
+  index: -1
+fs_vfx_a_add_02
+  rotate: true
+  xy: 2, 376
+  size: 120, 428
+  orig: 120, 428
+  offset: 0, 0
+  index: -1
+fs_vfx_a_add_03
+  rotate: true
+  xy: 432, 374
+  size: 122, 426
+  orig: 122, 426
+  offset: 0, 0
+  index: -1
+fs_vfx_a_add_04
+  rotate: true
+  xy: 2, 252
+  size: 122, 426
+  orig: 122, 426
+  offset: 0, 0
+  index: -1
+fs_vfx_a_add_05
+  rotate: true
+  xy: 430, 250
+  size: 122, 428
+  orig: 122, 428
+  offset: 0, 0
+  index: -1
+fs_vfx_a_add_06
+  rotate: true
+  xy: 2, 126
+  size: 122, 430
+  orig: 122, 430
+  offset: 0, 0
+  index: -1
+fs_vfx_a_add_07
+  rotate: true
+  xy: 434, 126
+  size: 122, 430
+  orig: 122, 430
+  offset: 0, 0
+  index: -1
+fs_vfx_a_add_08
+  rotate: true
+  xy: 2, 2
+  size: 122, 432
+  orig: 122, 432
+  offset: 0, 0
+  index: -1
+fs_vfx_a_add_09
+  rotate: true
+  xy: 436, 2
+  size: 122, 432
+  orig: 122, 432
+  offset: 0, 0
+  index: -1

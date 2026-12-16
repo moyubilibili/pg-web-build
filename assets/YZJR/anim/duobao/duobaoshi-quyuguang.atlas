@@ -1,0 +1,20 @@
+
+duobaoshi-quyuguang.png
+size: 306,504
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sd_vfx_a_screen_01
+  rotate: false
+  xy: 2, 2
+  size: 150, 500
+  orig: 150, 500
+  offset: 0, 0
+  index: -1
+sd_vfx_a_screen_02
+  rotate: false
+  xy: 154, 2
+  size: 150, 500
+  orig: 150, 500
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,884 @@
+
+jiasu_zhongjiang.png
+size: 986,961
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+di
+  rotate: false
+  xy: 2, 950
+  size: 53, 9
+  orig: 54, 9
+  offset: 0, 0
+  index: -1
+fast_glow_a
+  rotate: true
+  xy: 629, 892
+  size: 67, 355
+  orig: 67, 355
+  offset: 0, 0
+  index: -1
+fast_vfx_a_01
+  rotate: true
+  xy: 57, 896
+  size: 63, 570
+  orig: 113, 574
+  offset: 0, 2
+  index: -1
+fast_vfx_a_02
+  rotate: true
+  xy: 2, 726
+  size: 85, 570
+  orig: 113, 574
+  offset: 0, 2
+  index: -1
+fast_vfx_c_06
+  rotate: true
+  xy: 2, 188
+  size: 91, 570
+  orig: 161, 592
+  offset: 54, 13
+  index: -1
+fast_vfx_c_07
+  rotate: true
+  xy: 2, 95
+  size: 91, 568
+  orig: 161, 592
+  offset: 52, 16
+  index: -1
+fast_vfx_c_13
+  rotate: true
+  xy: 2, 813
+  size: 81, 572
+  orig: 161, 592
+  offset: 62, 13
+  index: -1
+fast_vfx_c_14
+  rotate: true
+  xy: 2, 639
+  size: 85, 572
+  orig: 161, 592
+  offset: 59, 13
+  index: -1
+fast_vfx_c_15
+  rotate: true
+  xy: 2, 372
+  size: 89, 572
+  orig: 161, 592
+  offset: 55, 13
+  index: -1
+fast_vfx_c_17
+  rotate: true
+  xy: 2, 2
+  size: 91, 572
+  orig: 161, 592
+  offset: 49, 13
+  index: -1
+fast_vfx_c_25
+  rotate: false
+  xy: 839, 332
+  size: 103, 558
+  orig: 161, 592
+  offset: 38, 14
+  index: -1
+fast_vfx_c_26
+  rotate: true
+  xy: 2, 552
+  size: 85, 566
+  orig: 161, 592
+  offset: 55, 13
+  index: -1
+fast_vfx_c_27
+  rotate: true
+  xy: 2, 463
+  size: 87, 572
+  orig: 161, 592
+  offset: 55, 13
+  index: -1
+fast_vfx_c_29
+  rotate: true
+  xy: 2, 281
+  size: 89, 572
+  orig: 161, 592
+  offset: 53, 13
+  index: -1
+fast_vfx_d_00
+  rotate: false
+  xy: 576, 333
+  size: 261, 557
+  orig: 321, 631
+  offset: 34, 32
+  index: -1
+
+jiasu_zhongjiang2.png
+size: 946,955
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fast_vfx_a_03
+  rotate: true
+  xy: 2, 2
+  size: 96, 572
+  orig: 113, 574
+  offset: 0, 1
+  index: -1
+fast_vfx_c_05
+  rotate: true
+  xy: 2, 674
+  size: 93, 570
+  orig: 161, 592
+  offset: 53, 13
+  index: -1
+fast_vfx_c_09
+  rotate: true
+  xy: 2, 197
+  size: 95, 572
+  orig: 161, 592
+  offset: 46, 13
+  index: -1
+fast_vfx_c_12
+  rotate: true
+  xy: 2, 579
+  size: 93, 572
+  orig: 161, 592
+  offset: 48, 13
+  index: -1
+fast_vfx_c_16
+  rotate: true
+  xy: 2, 484
+  size: 93, 572
+  orig: 161, 592
+  offset: 51, 13
+  index: -1
+fast_vfx_c_18
+  rotate: true
+  xy: 2, 862
+  size: 91, 572
+  orig: 161, 592
+  offset: 50, 13
+  index: -1
+fast_vfx_c_19
+  rotate: true
+  xy: 2, 100
+  size: 95, 572
+  orig: 161, 592
+  offset: 46, 13
+  index: -1
+fast_vfx_c_21
+  rotate: false
+  xy: 841, 385
+  size: 103, 568
+  orig: 161, 592
+  offset: 39, 13
+  index: -1
+fast_vfx_c_30
+  rotate: true
+  xy: 2, 389
+  size: 93, 572
+  orig: 161, 592
+  offset: 50, 13
+  index: -1
+fast_vfx_c_37
+  rotate: true
+  xy: 2, 769
+  size: 91, 572
+  orig: 161, 592
+  offset: 51, 13
+  index: -1
+fast_vfx_c_38
+  rotate: true
+  xy: 2, 294
+  size: 93, 572
+  orig: 161, 592
+  offset: 48, 13
+  index: -1
+fast_vfx_d_01
+  rotate: false
+  xy: 576, 396
+  size: 263, 557
+  orig: 321, 631
+  offset: 33, 32
+  index: -1
+
+jiasu_zhongjiang3.png
+size: 936,967
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fast_vfx_b_00
+  rotate: true
+  xy: 2, 2
+  size: 133, 612
+  orig: 141, 620
+  offset: 4, 7
+  index: -1
+fast_vfx_b_07
+  rotate: false
+  xy: 799, 353
+  size: 135, 612
+  orig: 141, 620
+  offset: 3, 7
+  index: -1
+fast_vfx_d_04
+  rotate: false
+  xy: 2, 404
+  size: 263, 561
+  orig: 321, 631
+  offset: 33, 29
+  index: -1
+fast_vfx_d_05
+  rotate: false
+  xy: 532, 408
+  size: 265, 557
+  orig: 321, 631
+  offset: 31, 32
+  index: -1
+fast_vfx_d_06
+  rotate: true
+  xy: 2, 137
+  size: 265, 557
+  orig: 321, 631
+  offset: 31, 32
+  index: -1
+fast_vfx_d_08
+  rotate: false
+  xy: 267, 404
+  size: 263, 561
+  orig: 321, 631
+  offset: 33, 29
+  index: -1
+
+jiasu_zhongjiang4.png
+size: 932,957
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fast_vfx_b_01
+  rotate: true
+  xy: 2, 2
+  size: 133, 598
+  orig: 141, 620
+  offset: 4, 4
+  index: -1
+fast_vfx_b_02
+  rotate: false
+  xy: 797, 347
+  size: 133, 608
+  orig: 141, 620
+  offset: 4, 6
+  index: -1
+fast_vfx_d_02
+  rotate: false
+  xy: 2, 398
+  size: 263, 557
+  orig: 321, 631
+  offset: 33, 32
+  index: -1
+fast_vfx_d_03
+  rotate: false
+  xy: 267, 398
+  size: 263, 557
+  orig: 321, 631
+  offset: 33, 32
+  index: -1
+fast_vfx_d_07
+  rotate: false
+  xy: 532, 398
+  size: 263, 557
+  orig: 321, 631
+  offset: 33, 32
+  index: -1
+fast_vfx_d_10
+  rotate: true
+  xy: 2, 137
+  size: 259, 561
+  orig: 321, 631
+  offset: 37, 29
+  index: -1
+
+jiasu_zhongjiang5.png
+size: 959,957
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fast_vfx_b_05
+  rotate: false
+  xy: 824, 341
+  size: 133, 614
+  orig: 141, 620
+  offset: 4, 4
+  index: -1
+fast_vfx_b_34
+  rotate: true
+  xy: 2, 2
+  size: 133, 616
+  orig: 141, 620
+  offset: 4, 2
+  index: -1
+fast_vfx_d_09
+  rotate: false
+  xy: 265, 398
+  size: 259, 557
+  orig: 321, 631
+  offset: 37, 32
+  index: -1
+fast_vfx_d_14
+  rotate: true
+  xy: 2, 137
+  size: 259, 559
+  orig: 321, 631
+  offset: 36, 30
+  index: -1
+fast_vfx_d_15
+  rotate: false
+  xy: 2, 398
+  size: 261, 557
+  orig: 321, 631
+  offset: 34, 33
+  index: -1
+fast_vfx_d_22
+  rotate: false
+  xy: 2, 398
+  size: 261, 557
+  orig: 321, 631
+  offset: 34, 33
+  index: -1
+fast_vfx_d_16
+  rotate: false
+  xy: 563, 396
+  size: 259, 559
+  orig: 321, 631
+  offset: 37, 30
+  index: -1
+
+jiasu_zhongjiang6.png
+size: 955,959
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fast_vfx_b_11
+  rotate: true
+  xy: 2, 2
+  size: 133, 614
+  orig: 141, 620
+  offset: 4, 3
+  index: -1
+fast_vfx_b_17
+  rotate: false
+  xy: 820, 343
+  size: 133, 614
+  orig: 141, 620
+  offset: 4, 6
+  index: -1
+fast_vfx_d_11
+  rotate: true
+  xy: 2, 137
+  size: 259, 557
+  orig: 321, 631
+  offset: 36, 32
+  index: -1
+fast_vfx_d_17
+  rotate: true
+  xy: 2, 137
+  size: 259, 557
+  orig: 321, 631
+  offset: 36, 32
+  index: -1
+fast_vfx_d_13
+  rotate: false
+  xy: 561, 398
+  size: 257, 559
+  orig: 321, 631
+  offset: 38, 31
+  index: -1
+fast_vfx_d_19
+  rotate: false
+  xy: 561, 398
+  size: 257, 559
+  orig: 321, 631
+  offset: 38, 31
+  index: -1
+fast_vfx_d_20
+  rotate: false
+  xy: 263, 398
+  size: 257, 559
+  orig: 321, 631
+  offset: 37, 30
+  index: -1
+fast_vfx_d_21
+  rotate: false
+  xy: 2, 398
+  size: 259, 559
+  orig: 321, 631
+  offset: 36, 30
+  index: -1
+
+jiasu_zhongjiang7.png
+size: 966,953
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fast_vfx_b_03
+  rotate: false
+  xy: 696, 339
+  size: 133, 612
+  orig: 141, 620
+  offset: 4, 4
+  index: -1
+fast_vfx_b_08
+  rotate: false
+  xy: 831, 339
+  size: 133, 612
+  orig: 141, 620
+  offset: 4, 5
+  index: -1
+fast_vfx_b_26
+  rotate: true
+  xy: 2, 2
+  size: 133, 614
+  orig: 141, 620
+  offset: 4, 4
+  index: -1
+fast_vfx_b_33
+  rotate: false
+  xy: 561, 337
+  size: 133, 614
+  orig: 141, 620
+  offset: 4, 4
+  index: -1
+fast_vfx_d_12
+  rotate: false
+  xy: 2, 394
+  size: 257, 557
+  orig: 321, 631
+  offset: 38, 32
+  index: -1
+fast_vfx_d_18
+  rotate: true
+  xy: 2, 137
+  size: 255, 557
+  orig: 321, 631
+  offset: 39, 32
+  index: -1
+
+jiasu_zhongjiang8.png
+size: 943,1021
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fast_vfx_b_06
+  rotate: true
+  xy: 2, 137
+  size: 133, 610
+  orig: 141, 620
+  offset: 4, 5
+  index: -1
+fast_vfx_b_09
+  rotate: true
+  xy: 2, 2
+  size: 133, 610
+  orig: 141, 620
+  offset: 4, 9
+  index: -1
+fast_vfx_b_10
+  rotate: false
+  xy: 2, 407
+  size: 133, 612
+  orig: 141, 620
+  offset: 4, 8
+  index: -1
+fast_vfx_b_12
+  rotate: true
+  xy: 2, 272
+  size: 133, 612
+  orig: 141, 620
+  offset: 4, 4
+  index: -1
+fast_vfx_b_16
+  rotate: false
+  xy: 673, 409
+  size: 133, 610
+  orig: 141, 620
+  offset: 4, 5
+  index: -1
+fast_vfx_b_19
+  rotate: false
+  xy: 137, 407
+  size: 133, 612
+  orig: 141, 620
+  offset: 4, 5
+  index: -1
+fast_vfx_b_21
+  rotate: false
+  xy: 407, 407
+  size: 131, 612
+  orig: 141, 620
+  offset: 5, 4
+  index: -1
+fast_vfx_b_22
+  rotate: false
+  xy: 808, 409
+  size: 133, 610
+  orig: 141, 620
+  offset: 4, 7
+  index: -1
+fast_vfx_b_30
+  rotate: false
+  xy: 272, 407
+  size: 133, 612
+  orig: 141, 620
+  offset: 4, 4
+  index: -1
+fast_vfx_b_36
+  rotate: false
+  xy: 540, 407
+  size: 131, 612
+  orig: 141, 620
+  offset: 5, 4
+  index: -1
+
+jiasu_zhongjiang9.png
+size: 937,1019
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fast_vfx_b_04
+  rotate: true
+  xy: 2, 137
+  size: 133, 606
+  orig: 141, 620
+  offset: 4, 7
+  index: -1
+fast_vfx_b_13
+  rotate: false
+  xy: 137, 407
+  size: 131, 610
+  orig: 141, 620
+  offset: 6, 7
+  index: -1
+fast_vfx_b_15
+  rotate: false
+  xy: 802, 413
+  size: 133, 604
+  orig: 141, 620
+  offset: 4, 5
+  index: -1
+fast_vfx_b_20
+  rotate: false
+  xy: 538, 409
+  size: 127, 608
+  orig: 141, 620
+  offset: 6, 6
+  index: -1
+fast_vfx_b_23
+  rotate: false
+  xy: 2, 407
+  size: 133, 610
+  orig: 141, 620
+  offset: 4, 6
+  index: -1
+fast_vfx_b_27
+  rotate: true
+  xy: 2, 2
+  size: 133, 606
+  orig: 141, 620
+  offset: 4, 7
+  index: -1
+fast_vfx_b_28
+  rotate: true
+  xy: 2, 272
+  size: 133, 610
+  orig: 141, 620
+  offset: 4, 8
+  index: -1
+fast_vfx_b_29
+  rotate: false
+  xy: 270, 409
+  size: 133, 608
+  orig: 141, 620
+  offset: 4, 8
+  index: -1
+fast_vfx_b_31
+  rotate: false
+  xy: 667, 411
+  size: 133, 606
+  orig: 141, 620
+  offset: 4, 6
+  index: -1
+fast_vfx_b_35
+  rotate: false
+  xy: 405, 409
+  size: 131, 608
+  orig: 141, 620
+  offset: 4, 3
+  index: -1
+
+jiasu_zhongjiang10.png
+size: 976,963
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fast_vfx_b_14
+  rotate: false
+  xy: 137, 359
+  size: 131, 602
+  orig: 141, 620
+  offset: 5, 10
+  index: -1
+fast_vfx_b_18
+  rotate: false
+  xy: 405, 367
+  size: 131, 594
+  orig: 141, 620
+  offset: 5, 13
+  index: -1
+fast_vfx_b_24
+  rotate: true
+  xy: 2, 222
+  size: 133, 602
+  orig: 141, 620
+  offset: 4, 9
+  index: -1
+fast_vfx_b_25
+  rotate: false
+  xy: 2, 357
+  size: 133, 604
+  orig: 141, 620
+  offset: 4, 6
+  index: -1
+fast_vfx_b_32
+  rotate: false
+  xy: 270, 361
+  size: 133, 600
+  orig: 141, 620
+  offset: 4, 9
+  index: -1
+fast_vfx_c_00
+  rotate: true
+  xy: 2, 2
+  size: 107, 572
+  orig: 161, 592
+  offset: 38, 13
+  index: -1
+fast_vfx_c_02
+  rotate: false
+  xy: 762, 389
+  size: 105, 572
+  orig: 161, 592
+  offset: 41, 13
+  index: -1
+fast_vfx_c_22
+  rotate: false
+  xy: 869, 389
+  size: 105, 572
+  orig: 161, 592
+  offset: 35, 13
+  index: -1
+fast_vfx_c_23
+  rotate: false
+  xy: 653, 389
+  size: 107, 572
+  orig: 161, 592
+  offset: 33, 13
+  index: -1
+fast_vfx_c_34
+  rotate: true
+  xy: 2, 111
+  size: 109, 572
+  orig: 161, 592
+  offset: 35, 13
+  index: -1
+fast_vfx_c_35
+  rotate: false
+  xy: 538, 389
+  size: 113, 572
+  orig: 161, 592
+  offset: 31, 13
+  index: -1
+
+jiasu_zhongjiang11.png
+size: 929,988
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fast_vfx_a_04
+  rotate: false
+  xy: 731, 414
+  size: 97, 572
+  orig: 113, 574
+  offset: 0, 1
+  index: -1
+fast_vfx_a_05
+  rotate: false
+  xy: 830, 414
+  size: 97, 572
+  orig: 113, 574
+  offset: 0, 1
+  index: -1
+fast_vfx_c_01
+  rotate: false
+  xy: 424, 414
+  size: 101, 572
+  orig: 161, 592
+  offset: 44, 13
+  index: -1
+fast_vfx_c_03
+  rotate: false
+  xy: 527, 414
+  size: 101, 572
+  orig: 161, 592
+  offset: 46, 13
+  index: -1
+fast_vfx_c_04
+  rotate: false
+  xy: 109, 414
+  size: 103, 572
+  orig: 161, 592
+  offset: 44, 13
+  index: -1
+fast_vfx_c_10
+  rotate: true
+  xy: 2, 103
+  size: 99, 572
+  orig: 161, 592
+  offset: 42, 13
+  index: -1
+fast_vfx_c_11
+  rotate: false
+  xy: 214, 414
+  size: 103, 572
+  orig: 161, 592
+  offset: 38, 13
+  index: -1
+fast_vfx_c_24
+  rotate: false
+  xy: 2, 414
+  size: 105, 572
+  orig: 161, 592
+  offset: 36, 13
+  index: -1
+fast_vfx_c_28
+  rotate: true
+  xy: 2, 2
+  size: 99, 572
+  orig: 161, 592
+  offset: 42, 13
+  index: -1
+fast_vfx_c_32
+  rotate: true
+  xy: 2, 204
+  size: 101, 572
+  orig: 161, 592
+  offset: 43, 13
+  index: -1
+fast_vfx_c_33
+  rotate: true
+  xy: 2, 307
+  size: 105, 572
+  orig: 161, 592
+  offset: 40, 13
+  index: -1
+fast_vfx_c_36
+  rotate: false
+  xy: 319, 414
+  size: 103, 572
+  orig: 161, 592
+  offset: 40, 13
+  index: -1
+fast_vfx_c_40
+  rotate: false
+  xy: 630, 414
+  size: 99, 572
+  orig: 161, 592
+  offset: 44, 13
+  index: -1
+
+jiasu_zhongjiang12.png
+size: 992,774
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fast_vfx_a_06
+  rotate: false
+  xy: 2, 200
+  size: 97, 572
+  orig: 113, 574
+  offset: 0, 1
+  index: -1
+fast_vfx_a_07
+  rotate: false
+  xy: 101, 200
+  size: 97, 572
+  orig: 113, 574
+  offset: 0, 1
+  index: -1
+fast_vfx_a_08
+  rotate: false
+  xy: 200, 200
+  size: 97, 572
+  orig: 113, 574
+  offset: 0, 1
+  index: -1
+fast_vfx_a_09
+  rotate: false
+  xy: 299, 200
+  size: 97, 572
+  orig: 113, 574
+  offset: 0, 1
+  index: -1
+fast_vfx_a_10
+  rotate: false
+  xy: 398, 200
+  size: 97, 572
+  orig: 113, 574
+  offset: 0, 1
+  index: -1
+fast_vfx_a_11
+  rotate: false
+  xy: 497, 200
+  size: 97, 572
+  orig: 113, 574
+  offset: 0, 1
+  index: -1
+fast_vfx_a_12
+  rotate: true
+  xy: 2, 101
+  size: 97, 572
+  orig: 113, 574
+  offset: 0, 1
+  index: -1
+fast_vfx_a_13
+  rotate: false
+  xy: 596, 200
+  size: 97, 572
+  orig: 113, 574
+  offset: 0, 1
+  index: -1
+fast_vfx_c_08
+  rotate: true
+  xy: 2, 2
+  size: 97, 572
+  orig: 161, 592
+  offset: 45, 13
+  index: -1
+fast_vfx_c_20
+  rotate: false
+  xy: 695, 200
+  size: 97, 572
+  orig: 161, 592
+  offset: 43, 13
+  index: -1
+fast_vfx_c_31
+  rotate: false
+  xy: 794, 200
+  size: 97, 572
+  orig: 161, 592
+  offset: 47, 13
+  index: -1
+fast_vfx_c_39
+  rotate: false
+  xy: 893, 200
+  size: 97, 572
+  orig: 161, 592
+  offset: 44, 13
+  index: -1

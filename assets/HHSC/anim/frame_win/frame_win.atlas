@@ -1,0 +1,76 @@
+
+frame_win.png
+size: 1006,553
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+H
+  rotate: false
+  xy: 2, 111
+  size: 756, 98
+  orig: 756, 102
+  offset: 0, 2
+  index: -1
+H_g
+  rotate: false
+  xy: 657, 29
+  size: 326, 80
+  orig: 326, 80
+  offset: 0, 0
+  index: -1
+H_g2
+  rotate: false
+  xy: 760, 115
+  size: 200, 76
+  orig: 200, 76
+  offset: 0, 0
+  index: -1
+L
+  rotate: false
+  xy: 2, 211
+  size: 756, 156
+  orig: 756, 193
+  offset: 0, 1
+  index: -1
+L_g
+  rotate: false
+  xy: 329, 8
+  size: 326, 101
+  orig: 326, 101
+  offset: 0, 0
+  index: -1
+Z
+  rotate: false
+  xy: 2, 369
+  size: 756, 182
+  orig: 756, 228
+  offset: 0, 0
+  index: -1
+Z_g
+  rotate: false
+  xy: 2, 2
+  size: 325, 107
+  orig: 325, 107
+  offset: 0, 0
+  index: -1
+dianguang
+  rotate: false
+  xy: 760, 193
+  size: 239, 106
+  orig: 239, 106
+  offset: 0, 0
+  index: -1
+ib_mid_glow
+  rotate: true
+  xy: 760, 301
+  size: 250, 197
+  orig: 250, 197
+  offset: 0, 0
+  index: -1
+xingguang
+  rotate: false
+  xy: 959, 511
+  size: 45, 40
+  orig: 45, 40
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,165 @@
+
+db_light.png
+size: 1001,822
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sd_vfx_a_add_00
+  rotate: true
+  xy: 2, 617
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_01
+  rotate: true
+  xy: 399, 617
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_02
+  rotate: false
+  xy: 796, 425
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_03
+  rotate: true
+  xy: 2, 412
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_04
+  rotate: true
+  xy: 399, 412
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_05
+  rotate: true
+  xy: 2, 207
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_06
+  rotate: true
+  xy: 399, 207
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_07
+  rotate: false
+  xy: 796, 28
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_08
+  rotate: true
+  xy: 2, 2
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_09
+  rotate: true
+  xy: 399, 2
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+
+db_light2.png
+size: 1001,822
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sd_vfx_a_add_10
+  rotate: true
+  xy: 2, 617
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_11
+  rotate: true
+  xy: 399, 617
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_12
+  rotate: false
+  xy: 796, 425
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_13
+  rotate: true
+  xy: 2, 412
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_14
+  rotate: true
+  xy: 399, 412
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_15
+  rotate: true
+  xy: 2, 207
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_16
+  rotate: true
+  xy: 399, 207
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_17
+  rotate: false
+  xy: 796, 28
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+sd_vfx_a_add_18
+  rotate: true
+  xy: 2, 2
+  size: 203, 395
+  orig: 203, 395
+  offset: 0, 0
+  index: -1
+
+db_light3.png
+size: 968,871
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sd_vfx_b_add
+  rotate: true
+  xy: 2, 2
+  size: 867, 481
+  orig: 867, 481
+  offset: 0, 0
+  index: -1
+sd_vfx_c_add
+  rotate: true
+  xy: 485, 2
+  size: 867, 481
+  orig: 867, 481
+  offset: 0, 0
+  index: -1

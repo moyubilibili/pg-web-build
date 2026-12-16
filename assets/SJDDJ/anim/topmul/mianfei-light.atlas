@@ -1,0 +1,20 @@
+
+mianfei-light.png
+size: 912,491
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg_btm_glow_add
+  rotate: false
+  xy: 2, 2
+  size: 538, 487
+  orig: 538, 487
+  offset: 0, 0
+  index: -1
+bg_top_glow_add
+  rotate: false
+  xy: 542, 117
+  size: 368, 372
+  orig: 368, 372
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,45 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "num_ani5",
+  "_duration": 0.8333333333333334,
+  "curveData": {
+    "props": {
+      "opacity": [
+        {
+          "frame": 0,
+          "value": 255
+        },
+        {
+          "frame": 0.8333333333333334,
+          "value": 255
+        }
+      ],
+      "position": [
+        {
+          "frame": 0,
+          "value": [
+            0,
+            -275
+          ],
+          "motionPath": [
+            [
+              196.2,
+              -461.1,
+              196.2,
+              -378.1,
+              196.2,
+              -543.1
+            ]
+          ]
+        },
+        {
+          "frame": 0.8333333333333334,
+          "value": [
+            0,
+            -605
+          ]
+        }
+      ]
+    }
+  }
+}

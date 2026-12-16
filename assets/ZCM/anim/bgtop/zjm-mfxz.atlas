@@ -1,0 +1,48 @@
+
+zjm-mfxz.png
+size: 992,904
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bns_ui_btm_bg
+  rotate: true
+  xy: 364, 146
+  size: 756, 319
+  orig: 756, 319
+  offset: 0, 0
+  index: -1
+ui_btm_bg
+  rotate: true
+  xy: 685, 146
+  size: 756, 305
+  orig: 756, 305
+  offset: 0, 0
+  index: -1
+ui_btm_bg_02
+  rotate: true
+  xy: 200, 2
+  size: 54, 149
+  orig: 54, 149
+  offset: 0, 0
+  index: -1
+ui_btm_bg_light
+  rotate: true
+  xy: 2, 146
+  size: 756, 360
+  orig: 756, 360
+  offset: 0, 0
+  index: -1
+ui_lantern
+  rotate: true
+  xy: 2, 26
+  size: 118, 196
+  orig: 118, 196
+  offset: 0, 0
+  index: -1
+ui_mid_ui_03
+  rotate: false
+  xy: 200, 58
+  size: 756, 86
+  orig: 756, 86
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+                <font>
+                <info face="cuyuan" size="245" bold="0" italic="0" charset="" unicode="1" stretchH="100" smooth="1" aa="4" padding="0,0,0,0" spacing="10,10" outline="0"/>
+                <common lineHeight="245" base="80" scaleW="300" scaleH="300" pages="1" packed="0" alphaChnl="1" redChnl="0" greenChnl="0" blueChnl="0"/>
+                <pages>
+                <page id="0" file="djf_wild_count.png" /> 
+                </pages>
+                <chars count="5">
+                <char id="49" x="249" y="249" width="245" height="245" xoffset="0" yoffset="0" xadvance="245" page="0" chnl="15" />
+    <char id="50" x="2" y="2" width="245" height="245" xoffset="0" yoffset="0" xadvance="245" page="0" chnl="15" />
+    <char id="51" x="249" y="2" width="245" height="245" xoffset="0" yoffset="0" xadvance="245" page="0" chnl="15" />
+    <char id="52" x="496" y="2" width="245" height="245" xoffset="0" yoffset="0" xadvance="245" page="0" chnl="15" />
+    <char id="53" x="2" y="249" width="245" height="245" xoffset="0" yoffset="0" xadvance="245" page="0" chnl="15" />
+    
+                </chars>
+                </font>

@@ -1,0 +1,55 @@
+
+zjm-eff.png
+size: 754,774
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+freespin_ambient_vfx_a_screen
+  rotate: true
+  xy: 2, 2
+  size: 400, 266
+  orig: 400, 266
+  offset: 0, 0
+  index: -1
+freespin_ambient_vfx_b_add
+  rotate: false
+  xy: 382, 485
+  size: 317, 287
+  orig: 317, 287
+  offset: 0, 0
+  index: -1
+freespin_ambient_vfx_c_add
+  rotate: false
+  xy: 2, 404
+  size: 378, 368
+  orig: 378, 368
+  offset: 0, 0
+  index: -1
+freespin_ambient_vfx_d_screen
+  rotate: false
+  xy: 392, 279
+  size: 307, 204
+  orig: 307, 204
+  offset: 0, 0
+  index: -1
+main_ambient_vfx_b_screen_01
+  rotate: false
+  xy: 270, 42
+  size: 120, 360
+  orig: 120, 360
+  offset: 0, 0
+  index: -1
+main_ambient_vfx_b_screen_02
+  rotate: true
+  xy: 392, 157
+  size: 120, 360
+  orig: 120, 360
+  offset: 0, 0
+  index: -1
+main_ambient_vfx_b_screen_03
+  rotate: true
+  xy: 392, 35
+  size: 120, 360
+  orig: 120, 360
+  offset: 0, 0
+  index: -1

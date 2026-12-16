@@ -1,0 +1,517 @@
+
+paomadeng.png
+size: 2033,1942
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ib_coin_particle_00
+  rotate: true
+  xy: 711, 1019
+  size: 352, 77
+  orig: 470, 155
+  offset: 71, 40
+  index: -1
+ib_coin_particle_01
+  rotate: false
+  xy: 124, 369
+  size: 376, 92
+  orig: 470, 155
+  offset: 58, 34
+  index: -1
+ib_coin_particle_02
+  rotate: true
+  xy: 612, 982
+  size: 389, 97
+  orig: 470, 155
+  offset: 51, 32
+  index: -1
+ib_coin_particle_03
+  rotate: true
+  xy: 502, 977
+  size: 394, 108
+  orig: 470, 155
+  offset: 50, 24
+  index: -1
+ib_coin_particle_04
+  rotate: false
+  xy: 1629, 1824
+  size: 402, 116
+  orig: 470, 155
+  offset: 45, 22
+  index: -1
+ib_coin_particle_05
+  rotate: false
+  xy: 1504, 1436
+  size: 408, 120
+  orig: 470, 155
+  offset: 42, 24
+  index: -1
+ib_coin_particle_06
+  rotate: false
+  xy: 118, 2
+  size: 413, 117
+  orig: 470, 155
+  offset: 39, 24
+  index: -1
+ib_coin_particle_07
+  rotate: true
+  xy: 260, 463
+  size: 421, 120
+  orig: 470, 155
+  offset: 36, 18
+  index: -1
+ib_coin_particle_08
+  rotate: false
+  xy: 118, 121
+  size: 424, 117
+  orig: 470, 155
+  offset: 33, 24
+  index: -1
+ib_coin_particle_09
+  rotate: false
+  xy: 1108, 1611
+  size: 425, 129
+  orig: 470, 155
+  offset: 32, 20
+  index: -1
+ib_coin_particle_10
+  rotate: false
+  xy: 118, 240
+  size: 425, 127
+  orig: 470, 155
+  offset: 32, 23
+  index: -1
+ib_coin_particle_11
+  rotate: false
+  xy: 1069, 1499
+  size: 428, 110
+  orig: 470, 155
+  offset: 32, 29
+  index: -1
+ib_coin_particle_12
+  rotate: false
+  xy: 635, 1498
+  size: 432, 112
+  orig: 470, 155
+  offset: 31, 31
+  index: -1
+ib_coin_particle_13
+  rotate: false
+  xy: 1069, 1404
+  size: 433, 93
+  orig: 470, 155
+  offset: 28, 45
+  index: -1
+ib_coin_particle_14
+  rotate: true
+  xy: 430, 906
+  size: 439, 70
+  orig: 470, 155
+  offset: 26, 47
+  index: -1
+ib_coin_particle_15
+  rotate: false
+  xy: 1126, 1742
+  size: 439, 74
+  orig: 470, 155
+  offset: 26, 47
+  index: -1
+ib_coin_particle_16
+  rotate: true
+  xy: 382, 463
+  size: 437, 74
+  orig: 470, 155
+  offset: 27, 48
+  index: -1
+ib_coin_particle_17
+  rotate: true
+  xy: 458, 465
+  size: 439, 67
+  orig: 470, 155
+  offset: 25, 56
+  index: -1
+ib_coin_particle_18
+  rotate: false
+  xy: 1567, 1702
+  size: 439, 63
+  orig: 470, 155
+  offset: 25, 58
+  index: -1
+ib_coin_particle_19
+  rotate: false
+  xy: 1504, 1373
+  size: 413, 61
+  orig: 470, 155
+  offset: 27, 59
+  index: -1
+ib_coin_particle_20
+  rotate: false
+  xy: 1535, 1558
+  size: 415, 58
+  orig: 470, 155
+  offset: 25, 60
+  index: -1
+ib_coin_particle_21
+  rotate: false
+  xy: 1629, 1767
+  size: 395, 55
+  orig: 470, 155
+  offset: 45, 63
+  index: -1
+ib_coin_particle_22
+  rotate: true
+  xy: 1933, 474
+  size: 295, 39
+  orig: 470, 155
+  offset: 46, 77
+  index: -1
+ib_particle_00
+  rotate: true
+  xy: 2, 6
+  size: 375, 114
+  orig: 533, 210
+  offset: 73, 38
+  index: -1
+ib_particle_01
+  rotate: true
+  xy: 124, 463
+  size: 421, 134
+  orig: 533, 210
+  offset: 47, 29
+  index: -1
+ib_particle_02
+  rotate: true
+  xy: 280, 902
+  size: 443, 148
+  orig: 533, 210
+  offset: 36, 21
+  index: -1
+ib_particle_03
+  rotate: true
+  xy: 124, 886
+  size: 459, 154
+  orig: 533, 210
+  offset: 28, 19
+  index: -1
+ib_particle_04
+  rotate: false
+  xy: 635, 1612
+  size: 471, 162
+  orig: 533, 210
+  offset: 22, 15
+  index: -1
+ib_particle_05
+  rotate: false
+  xy: 2, 1347
+  size: 481, 166
+  orig: 533, 210
+  offset: 17, 12
+  index: -1
+ib_particle_06
+  rotate: false
+  xy: 635, 1776
+  size: 489, 164
+  orig: 533, 210
+  offset: 13, 12
+  index: -1
+ib_particle_07
+  rotate: true
+  xy: 2, 848
+  size: 497, 120
+  orig: 533, 210
+  offset: 10, 46
+  index: -1
+ib_particle_08
+  rotate: false
+  xy: 1126, 1818
+  size: 501, 122
+  orig: 533, 210
+  offset: 9, 45
+  index: -1
+ib_particle_09
+  rotate: true
+  xy: 2, 383
+  size: 463, 120
+  orig: 533, 210
+  offset: 49, 46
+  index: -1
+ib_particle_10
+  rotate: false
+  xy: 1535, 1618
+  size: 437, 82
+  orig: 533, 210
+  offset: 72, 46
+  index: -1
+ib_particle_11
+  rotate: true
+  xy: 790, 998
+  size: 373, 50
+  orig: 533, 210
+  offset: 72, 76
+  index: -1
+ib_sweep
+  rotate: false
+  xy: 485, 1373
+  size: 338, 123
+  orig: 338, 123
+  offset: 0, 0
+  index: -1
+infobar_a_mask
+  rotate: false
+  xy: 545, 262
+  size: 114, 111
+  orig: 114, 111
+  offset: 0, 0
+  index: -1
+infobar_b
+  rotate: false
+  xy: 2, 1515
+  size: 631, 206
+  orig: 631, 207
+  offset: 0, 1
+  index: -1
+infobar_c
+  rotate: false
+  xy: 2, 1723
+  size: 631, 217
+  orig: 631, 217
+  offset: 0, 0
+  index: -1
+infobar_glow_b_00
+  rotate: false
+  xy: 1015, 893
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_b_01
+  rotate: false
+  xy: 1489, 1035
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_b_02
+  rotate: true
+  xy: 1790, 1072
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_b_03
+  rotate: true
+  xy: 1790, 771
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_b_04
+  rotate: false
+  xy: 1489, 697
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_b_05
+  rotate: true
+  xy: 527, 676
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_b_06
+  rotate: true
+  xy: 527, 375
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_b_07
+  rotate: false
+  xy: 1467, 359
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_b_08
+  rotate: false
+  xy: 1467, 194
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_b_09
+  rotate: true
+  xy: 1768, 396
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_b_10
+  rotate: true
+  xy: 1768, 95
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_b_11
+  rotate: false
+  xy: 692, 212
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_b_12
+  rotate: false
+  xy: 993, 209
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_b_13
+  rotate: false
+  xy: 544, 47
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_b_14
+  rotate: false
+  xy: 845, 44
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_b_15
+  rotate: false
+  xy: 1146, 35
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_b_16
+  rotate: false
+  xy: 1447, 29
+  size: 299, 163
+  orig: 299, 163
+  offset: 0, 0
+  index: -1
+infobar_glow_c_00
+  rotate: true
+  xy: 842, 1197
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1
+infobar_glow_c_01
+  rotate: false
+  xy: 1015, 1231
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1
+infobar_glow_c_02
+  rotate: true
+  xy: 842, 896
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1
+infobar_glow_c_03
+  rotate: false
+  xy: 1015, 1058
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1
+infobar_glow_c_04
+  rotate: true
+  xy: 1316, 1103
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1
+infobar_glow_c_05
+  rotate: false
+  xy: 1489, 1200
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1
+infobar_glow_c_06
+  rotate: true
+  xy: 1316, 802
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1
+infobar_glow_c_07
+  rotate: false
+  xy: 1489, 862
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1
+infobar_glow_c_08
+  rotate: false
+  xy: 692, 723
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1
+infobar_glow_c_09
+  rotate: false
+  xy: 692, 550
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1
+infobar_glow_c_10
+  rotate: false
+  xy: 692, 377
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1
+infobar_glow_c_11
+  rotate: false
+  xy: 993, 720
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1
+infobar_glow_c_12
+  rotate: false
+  xy: 993, 547
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1
+infobar_glow_c_13
+  rotate: false
+  xy: 993, 374
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1
+infobar_glow_c_14
+  rotate: true
+  xy: 1294, 501
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1
+infobar_glow_c_15
+  rotate: false
+  xy: 1467, 524
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1
+infobar_glow_c_16
+  rotate: true
+  xy: 1294, 200
+  size: 299, 171
+  orig: 299, 171
+  offset: 0, 0
+  index: -1

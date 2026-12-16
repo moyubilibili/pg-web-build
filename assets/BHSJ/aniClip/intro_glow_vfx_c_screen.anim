@@ -1,0 +1,61 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "intro_glow_vfx_c_screen",
+  "_duration": 0.36666666666666664,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "9bde55de-89c4-404c-a63b-09fe20545d6a"
+            }
+          },
+          {
+            "frame": 0.05,
+            "value": {
+              "__uuid__": "5b1f0dd3-3260-4cc2-b7eb-e223ddccdcd2"
+            }
+          },
+          {
+            "frame": 0.1,
+            "value": {
+              "__uuid__": "a5cc5066-2ea6-496a-a550-bec7f2f16eae"
+            }
+          },
+          {
+            "frame": 0.15,
+            "value": {
+              "__uuid__": "93b7de66-c539-4f40-9cc8-34b45b630b1d"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "a38114ee-9c7b-40ae-b635-4bdf29e6df05"
+            }
+          },
+          {
+            "frame": 0.25,
+            "value": {
+              "__uuid__": "f531b849-c13d-41b6-8908-b721f6a0c9e0"
+            }
+          },
+          {
+            "frame": 0.3,
+            "value": {
+              "__uuid__": "d4636f57-a202-474f-b2db-dc8c44452196"
+            }
+          },
+          {
+            "frame": 0.35,
+            "value": {
+              "__uuid__": "0d3a97c4-4cee-49b4-bc79-d3daf2a932e4"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

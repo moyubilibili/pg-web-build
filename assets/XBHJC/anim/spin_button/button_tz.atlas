@@ -1,0 +1,48 @@
+
+button_tz.png
+size: 473,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+auto_spin
+  rotate: false
+  xy: 2, 28
+  size: 203, 205
+  orig: 212, 210
+  offset: 5, 0
+  index: -1
+ib_vfx_g_add
+  rotate: false
+  xy: 207, 155
+  size: 79, 78
+  orig: 79, 78
+  offset: 0, 0
+  index: -1
+mh_vfx_add_01
+  rotate: false
+  xy: 288, 2
+  size: 166, 166
+  orig: 166, 166
+  offset: 0, 0
+  index: -1
+mh_vfx_add_03
+  rotate: false
+  xy: 288, 170
+  size: 166, 166
+  orig: 166, 166
+  offset: 0, 0
+  index: -1
+sb_button
+  rotate: true
+  xy: 288, 338
+  size: 180, 183
+  orig: 186, 188
+  offset: 4, 2
+  index: -1
+sb_vfx_b_screen
+  rotate: false
+  xy: 2, 235
+  size: 284, 283
+  orig: 284, 283
+  offset: 0, 0
+  index: -1

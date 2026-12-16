@@ -1,0 +1,139 @@
+
+la-zhu.png
+size: 1319,1088
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_bg
+  rotate: true
+  xy: 2, 330
+  size: 756, 792
+  orig: 756, 792
+  offset: 0, 0
+  index: -1
+bonus_table
+  rotate: true
+  xy: 796, 330
+  size: 756, 357
+  orig: 756, 357
+  offset: 0, 0
+  index: -1
+candle_fire_00
+  rotate: true
+  xy: 1155, 904
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1
+candle_fire_01
+  rotate: true
+  xy: 1155, 720
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1
+candle_fire_02
+  rotate: true
+  xy: 1155, 536
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1
+candle_fire_03
+  rotate: true
+  xy: 1155, 352
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1
+candle_fire_04
+  rotate: true
+  xy: 1155, 168
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1
+candle_fire_05
+  rotate: false
+  xy: 2, 166
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1
+candle_fire_06
+  rotate: false
+  xy: 186, 166
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1
+candle_fire_07
+  rotate: false
+  xy: 370, 166
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1
+candle_fire_08
+  rotate: false
+  xy: 554, 166
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1
+candle_fire_09
+  rotate: false
+  xy: 738, 166
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1
+candle_fire_10
+  rotate: true
+  xy: 922, 146
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1
+candle_fire_11
+  rotate: false
+  xy: 1086, 4
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1
+candle_fire_12
+  rotate: false
+  xy: 2, 2
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1
+candle_fire_13
+  rotate: false
+  xy: 186, 2
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1
+candle_fire_14
+  rotate: false
+  xy: 370, 2
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1
+candle_fire_15
+  rotate: false
+  xy: 554, 2
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1
+candle_fire_16
+  rotate: false
+  xy: 738, 2
+  size: 182, 162
+  orig: 182, 162
+  offset: 0, 0
+  index: -1

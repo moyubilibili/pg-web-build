@@ -1,0 +1,85 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "mftrans",
+  "_duration": 0.5666666666666667,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "735322ee-b90d-40ca-87fc-d8edcaad5190"
+            }
+          },
+          {
+            "frame": 0.05,
+            "value": {
+              "__uuid__": "d655928d-d1b9-4fcf-a431-19c02df74dc5"
+            }
+          },
+          {
+            "frame": 0.1,
+            "value": {
+              "__uuid__": "f6bb2181-8068-476e-81a6-fd4ee111a00e"
+            }
+          },
+          {
+            "frame": 0.15,
+            "value": {
+              "__uuid__": "d1ce2e29-f429-40bd-a9d0-3f0b727fac22"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "e77572ee-518b-428b-9af9-3bb050b52cce"
+            }
+          },
+          {
+            "frame": 0.25,
+            "value": {
+              "__uuid__": "ed993d97-ffd0-47b2-a4d1-5afd5f108915"
+            }
+          },
+          {
+            "frame": 0.3,
+            "value": {
+              "__uuid__": "4ca01d8f-f7c6-49be-a7ce-475a4a3fcf2a"
+            }
+          },
+          {
+            "frame": 0.35,
+            "value": {
+              "__uuid__": "fb8951a8-ef05-4ff0-90a5-c0bd78ee55ca"
+            }
+          },
+          {
+            "frame": 0.4,
+            "value": {
+              "__uuid__": "bb844827-ecca-4868-9640-2663e18aca32"
+            }
+          },
+          {
+            "frame": 0.45,
+            "value": {
+              "__uuid__": "b7a59bad-629b-4716-9296-a80a54507d65"
+            }
+          },
+          {
+            "frame": 0.5,
+            "value": {
+              "__uuid__": "561aa1f5-53a5-4dd0-8211-bca7bed29657"
+            }
+          },
+          {
+            "frame": 0.55,
+            "value": {
+              "__uuid__": "fec0eff0-b185-44a0-8f3b-1b253ed3e17a"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

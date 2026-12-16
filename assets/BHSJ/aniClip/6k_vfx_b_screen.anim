@@ -1,0 +1,115 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "6k_vfx_b_screen",
+  "_duration": 0.8166666666666667,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "4ea4a9e5-c2ad-4da4-8754-3b3b3f6d8b46"
+            }
+          },
+          {
+            "frame": 0.05,
+            "value": {
+              "__uuid__": "d509bf79-266d-4153-ac99-fbb02f4c20ec"
+            }
+          },
+          {
+            "frame": 0.1,
+            "value": {
+              "__uuid__": "fecf05d0-b5a7-4ceb-b183-5d7c0a0315d6"
+            }
+          },
+          {
+            "frame": 0.15,
+            "value": {
+              "__uuid__": "430c314a-b6dc-46ba-b0ab-abb1a4cda9eb"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "77f8c9e8-42df-4752-b48a-f860a8f8567b"
+            }
+          },
+          {
+            "frame": 0.25,
+            "value": {
+              "__uuid__": "4c832bfe-27da-49c3-a08b-f948cb3946c7"
+            }
+          },
+          {
+            "frame": 0.3,
+            "value": {
+              "__uuid__": "f49ea2db-9ec9-4813-a1b8-d4b2dd7fddeb"
+            }
+          },
+          {
+            "frame": 0.35,
+            "value": {
+              "__uuid__": "44721c50-da45-4649-b50d-ffb359ee66a7"
+            }
+          },
+          {
+            "frame": 0.4,
+            "value": {
+              "__uuid__": "bcf75439-bbb1-4715-bebb-a6a4de41c1f9"
+            }
+          },
+          {
+            "frame": 0.45,
+            "value": {
+              "__uuid__": "2dd1bed2-931a-449c-997f-0c592c3dc942"
+            }
+          },
+          {
+            "frame": 0.5,
+            "value": {
+              "__uuid__": "b6940bef-3f0b-422c-b800-544cf846dd9b"
+            }
+          },
+          {
+            "frame": 0.55,
+            "value": {
+              "__uuid__": "5ef7a85c-6bcd-4cbf-a0a1-6139aaab8a74"
+            }
+          },
+          {
+            "frame": 0.6,
+            "value": {
+              "__uuid__": "c6a998b2-d0b9-41db-88c1-37e46763eb28"
+            }
+          },
+          {
+            "frame": 0.65,
+            "value": {
+              "__uuid__": "7c697dfb-5a94-4671-b4a8-c63047cc9131"
+            }
+          },
+          {
+            "frame": 0.7,
+            "value": {
+              "__uuid__": "2e61cd22-65d0-4371-b159-7c716006ad21"
+            }
+          },
+          {
+            "frame": 0.75,
+            "value": {
+              "__uuid__": "3ec739d6-d0b0-4f12-8592-23313addbd31"
+            }
+          },
+          {
+            "frame": 0.8,
+            "value": {
+              "__uuid__": "dbe3f58f-9f22-4d07-af87-2bdafc8b1e05"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

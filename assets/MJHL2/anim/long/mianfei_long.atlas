@@ -1,0 +1,1106 @@
+
+mianfei_long.png
+size: 1024,999
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1/dragon_aura_screen_mode_07
+  rotate: true
+  xy: 2, 985
+  size: 12, 15
+  orig: 12, 15
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_08
+  rotate: true
+  xy: 19, 985
+  size: 12, 15
+  orig: 12, 15
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_09
+  rotate: true
+  xy: 915, 865
+  size: 72, 83
+  orig: 72, 83
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_10
+  rotate: true
+  xy: 725, 793
+  size: 76, 99
+  orig: 76, 99
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_11
+  rotate: true
+  xy: 893, 696
+  size: 86, 123
+  orig: 86, 123
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_12
+  rotate: true
+  xy: 863, 513
+  size: 92, 151
+  orig: 92, 151
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_13
+  rotate: true
+  xy: 659, 33
+  size: 98, 201
+  orig: 98, 201
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_27
+  rotate: true
+  xy: 662, 709
+  size: 82, 229
+  orig: 82, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_28
+  rotate: true
+  xy: 654, 625
+  size: 82, 229
+  orig: 82, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_29
+  rotate: true
+  xy: 170, 567
+  size: 82, 229
+  orig: 82, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_30
+  rotate: true
+  xy: 494, 802
+  size: 72, 229
+  orig: 72, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_31
+  rotate: true
+  xy: 401, 548
+  size: 84, 229
+  orig: 84, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_32
+  rotate: true
+  xy: 632, 537
+  size: 86, 229
+  orig: 86, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_33
+  rotate: true
+  xy: 170, 479
+  size: 86, 229
+  orig: 86, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_34
+  rotate: true
+  xy: 114, 387
+  size: 90, 229
+  orig: 90, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_35
+  rotate: true
+  xy: 345, 364
+  size: 92, 229
+  orig: 92, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_36
+  rotate: true
+  xy: 495, 257
+  size: 94, 229
+  orig: 94, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_37
+  rotate: true
+  xy: 796, 419
+  size: 92, 215
+  orig: 92, 215
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_38
+  rotate: true
+  xy: 576, 353
+  size: 92, 213
+  orig: 92, 213
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_39
+  rotate: true
+  xy: 726, 229
+  size: 94, 213
+  orig: 94, 213
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_40
+  rotate: true
+  xy: 495, 161
+  size: 94, 205
+  orig: 94, 205
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_41
+  rotate: true
+  xy: 702, 133
+  size: 94, 193
+  orig: 94, 193
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_42
+  rotate: true
+  xy: 2, 102
+  size: 96, 179
+  orig: 96, 179
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_44
+  rotate: true
+  xy: 862, 18
+  size: 108, 147
+  orig: 108, 147
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_45
+  rotate: false
+  xy: 897, 128
+  size: 112, 99
+  orig: 112, 99
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_46
+  rotate: false
+  xy: 910, 784
+  size: 112, 79
+  orig: 112, 79
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_47
+  rotate: false
+  xy: 302, 950
+  size: 108, 47
+  orig: 108, 47
+  offset: 0, 0
+  index: -1
+4/dragon_normal_mode_04
+  rotate: false
+  xy: 197, 962
+  size: 43, 35
+  orig: 54, 39
+  offset: 5, 2
+  index: -1
+4/dragon_normal_mode_05
+  rotate: false
+  xy: 412, 944
+  size: 68, 53
+  orig: 78, 59
+  offset: 5, 2
+  index: -1
+4/dragon_normal_mode_06
+  rotate: false
+  xy: 885, 607
+  size: 90, 87
+  orig: 96, 93
+  offset: 3, 2
+  index: -1
+4/dragon_normal_mode_15
+  rotate: true
+  xy: 2, 294
+  size: 91, 323
+  orig: 100, 327
+  offset: 5, 2
+  index: -1
+4/dragon_normal_mode_18
+  rotate: true
+  xy: 2, 200
+  size: 92, 323
+  orig: 98, 327
+  offset: 4, 2
+  index: -1
+4/dragon_normal_mode_19
+  rotate: true
+  xy: 170, 811
+  size: 66, 322
+  orig: 72, 327
+  offset: 4, 2
+  index: -1
+4/dragon_normal_mode_20
+  rotate: true
+  xy: 170, 733
+  size: 76, 322
+  orig: 82, 327
+  offset: 3, 2
+  index: -1
+4/dragon_normal_mode_21
+  rotate: true
+  xy: 170, 651
+  size: 80, 314
+  orig: 86, 323
+  offset: 3, 4
+  index: -1
+4/dragon_normal_mode_22
+  rotate: true
+  xy: 338, 879
+  size: 62, 260
+  orig: 68, 265
+  offset: 2, 3
+  index: -1
+4/dragon_normal_mode_23
+  rotate: true
+  xy: 605, 942
+  size: 55, 215
+  orig: 62, 221
+  offset: 4, 4
+  index: -1
+4/dragon_normal_mode_24
+  rotate: true
+  xy: 822, 939
+  size: 58, 161
+  orig: 64, 165
+  offset: 4, 2
+  index: -1
+4/dragon_normal_mode_25
+  rotate: true
+  xy: 95, 976
+  size: 21, 48
+  orig: 28, 55
+  offset: 4, 5
+  index: -1
+6/dragon_particle_screen_mode_04
+  rotate: true
+  xy: 36, 977
+  size: 20, 57
+  orig: 20, 57
+  offset: 0, 0
+  index: -1
+6/dragon_particle_screen_mode_05
+  rotate: true
+  xy: 482, 943
+  size: 54, 121
+  orig: 54, 121
+  offset: 0, 0
+  index: -1
+6/dragon_particle_screen_mode_06
+  rotate: true
+  xy: 600, 876
+  size: 64, 145
+  orig: 64, 145
+  offset: 0, 0
+  index: -1
+6/dragon_particle_screen_mode_07
+  rotate: true
+  xy: 401, 458
+  size: 88, 225
+  orig: 88, 225
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_04
+  rotate: false
+  xy: 145, 971
+  size: 50, 26
+  orig: 50, 26
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_05
+  rotate: false
+  xy: 242, 961
+  size: 58, 36
+  orig: 58, 36
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_06
+  rotate: true
+  xy: 826, 793
+  size: 76, 82
+  orig: 76, 82
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_07
+  rotate: true
+  xy: 2, 401
+  size: 92, 110
+  orig: 92, 110
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_08
+  rotate: true
+  xy: 183, 100
+  size: 98, 138
+  orig: 98, 138
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_09
+  rotate: true
+  xy: 2, 2
+  size: 98, 166
+  orig: 98, 166
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_10
+  rotate: true
+  xy: 323, 76
+  size: 96, 166
+  orig: 96, 166
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_11
+  rotate: true
+  xy: 491, 63
+  size: 96, 166
+  orig: 96, 166
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_12
+  rotate: true
+  xy: 327, 174
+  size: 94, 166
+  orig: 94, 166
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_13
+  rotate: true
+  xy: 791, 325
+  size: 92, 166
+  orig: 92, 166
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_14
+  rotate: true
+  xy: 327, 270
+  size: 92, 166
+  orig: 92, 166
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_15
+  rotate: true
+  xy: 2, 495
+  size: 88, 166
+  orig: 88, 166
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_16
+  rotate: true
+  xy: 628, 447
+  size: 88, 166
+  orig: 88, 166
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_17
+  rotate: true
+  xy: 486, 634
+  size: 84, 166
+  orig: 84, 166
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_18
+  rotate: true
+  xy: 2, 585
+  size: 84, 166
+  orig: 84, 166
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_19
+  rotate: true
+  xy: 2, 671
+  size: 82, 166
+  orig: 82, 166
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_20
+  rotate: true
+  xy: 494, 720
+  size: 80, 166
+  orig: 80, 166
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_21
+  rotate: true
+  xy: 2, 755
+  size: 76, 166
+  orig: 76, 166
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_22
+  rotate: true
+  xy: 2, 833
+  size: 74, 166
+  orig: 74, 166
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_23
+  rotate: true
+  xy: 747, 871
+  size: 66, 166
+  orig: 66, 166
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_24
+  rotate: true
+  xy: 2, 909
+  size: 60, 166
+  orig: 60, 166
+  offset: 0, 0
+  index: -1
+8/dragon_trail_screen_mode_25
+  rotate: true
+  xy: 170, 888
+  size: 60, 166
+  orig: 60, 166
+  offset: 0, 0
+  index: -1
+
+mianfei_long2.png
+size: 1000,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2/dragon_effect_darken_layer_normal_mode
+  rotate: false
+  xy: 2, 396
+  size: 540, 626
+  orig: 540, 626
+  offset: 0, 0
+  index: -1
+3/dragon_effect_glow_layer_normal_mode
+  rotate: false
+  xy: 544, 396
+  size: 335, 626
+  orig: 363, 626
+  offset: 14, 0
+  index: -1
+4/dragon_normal_mode_08
+  rotate: false
+  xy: 742, 144
+  size: 122, 250
+  orig: 130, 257
+  offset: 6, 2
+  index: -1
+4/dragon_normal_mode_09
+  rotate: false
+  xy: 866, 89
+  size: 132, 305
+  orig: 138, 311
+  offset: 3, 2
+  index: -1
+6/dragon_particle_screen_mode_31
+  rotate: true
+  xy: 2, 2
+  size: 136, 381
+  orig: 136, 381
+  offset: 0, 0
+  index: -1
+6/dragon_particle_screen_mode_32
+  rotate: true
+  xy: 385, 2
+  size: 136, 381
+  orig: 136, 381
+  offset: 0, 0
+  index: -1
+7/dragon_rect_glow_screen_mode
+  rotate: true
+  xy: 2, 140
+  size: 254, 738
+  orig: 254, 738
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_35
+  rotate: false
+  xy: 881, 450
+  size: 113, 572
+  orig: 113, 572
+  offset: 0, 0
+  index: -1
+
+mianfei_long3.png
+size: 990,994
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+6/dragon_particle_screen_mode_33
+  rotate: false
+  xy: 576, 37
+  size: 136, 381
+  orig: 136, 381
+  offset: 0, 0
+  index: -1
+6/dragon_particle_screen_mode_35
+  rotate: false
+  xy: 714, 37
+  size: 136, 381
+  orig: 136, 381
+  offset: 0, 0
+  index: -1
+6/dragon_particle_screen_mode_36
+  rotate: false
+  xy: 852, 37
+  size: 136, 381
+  orig: 136, 381
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_00
+  rotate: false
+  xy: 113, 420
+  size: 107, 572
+  orig: 107, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_01
+  rotate: true
+  xy: 2, 105
+  size: 101, 572
+  orig: 101, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_02
+  rotate: false
+  xy: 331, 420
+  size: 105, 572
+  orig: 105, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_03
+  rotate: false
+  xy: 862, 420
+  size: 101, 572
+  orig: 101, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_04
+  rotate: false
+  xy: 652, 420
+  size: 103, 572
+  orig: 103, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_11
+  rotate: true
+  xy: 2, 208
+  size: 103, 572
+  orig: 103, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_22
+  rotate: false
+  xy: 438, 420
+  size: 105, 572
+  orig: 105, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_23
+  rotate: false
+  xy: 222, 420
+  size: 107, 572
+  orig: 107, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_24
+  rotate: false
+  xy: 545, 420
+  size: 105, 572
+  orig: 105, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_32
+  rotate: true
+  xy: 2, 2
+  size: 101, 572
+  orig: 101, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_33
+  rotate: true
+  xy: 2, 313
+  size: 105, 572
+  orig: 105, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_34
+  rotate: false
+  xy: 2, 420
+  size: 109, 572
+  orig: 109, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_36
+  rotate: false
+  xy: 757, 420
+  size: 103, 572
+  orig: 103, 572
+  offset: 0, 0
+  index: -1
+
+mianfei_long4.png
+size: 986,979
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+6/dragon_particle_screen_mode_26
+  rotate: false
+  xy: 714, 2
+  size: 134, 379
+  orig: 134, 379
+  offset: 0, 0
+  index: -1
+6/dragon_particle_screen_mode_27
+  rotate: false
+  xy: 850, 24
+  size: 134, 379
+  orig: 134, 379
+  offset: 0, 0
+  index: -1
+6/dragon_particle_screen_mode_37
+  rotate: false
+  xy: 2, 22
+  size: 136, 381
+  orig: 136, 381
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_08
+  rotate: true
+  xy: 208, 678
+  size: 97, 572
+  orig: 97, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_09
+  rotate: true
+  xy: 208, 383
+  size: 95, 572
+  orig: 95, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_10
+  rotate: false
+  xy: 2, 405
+  size: 99, 572
+  orig: 99, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_12
+  rotate: true
+  xy: 140, 288
+  size: 93, 572
+  orig: 93, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_13
+  rotate: true
+  xy: 140, 15
+  size: 81, 572
+  orig: 81, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_16
+  rotate: true
+  xy: 140, 193
+  size: 93, 572
+  orig: 93, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_19
+  rotate: false
+  xy: 881, 405
+  size: 95, 572
+  orig: 95, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_20
+  rotate: true
+  xy: 208, 579
+  size: 97, 572
+  orig: 97, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_21
+  rotate: false
+  xy: 103, 409
+  size: 103, 568
+  orig: 103, 568
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_28
+  rotate: true
+  xy: 208, 878
+  size: 99, 572
+  orig: 99, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_30
+  rotate: true
+  xy: 140, 98
+  size: 93, 572
+  orig: 93, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_31
+  rotate: true
+  xy: 208, 480
+  size: 97, 572
+  orig: 97, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_39
+  rotate: false
+  xy: 782, 405
+  size: 97, 572
+  orig: 97, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_40
+  rotate: true
+  xy: 208, 777
+  size: 99, 572
+  orig: 99, 572
+  offset: 0, 0
+  index: -1
+
+mianfei_long5.png
+size: 955,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+6/dragon_particle_screen_mode_28
+  rotate: false
+  xy: 107, 505
+  size: 134, 379
+  orig: 134, 379
+  offset: 0, 0
+  index: -1
+6/dragon_particle_screen_mode_29
+  rotate: true
+  xy: 574, 231
+  size: 136, 379
+  orig: 136, 379
+  offset: 0, 0
+  index: -1
+6/dragon_particle_screen_mode_30
+  rotate: true
+  xy: 574, 93
+  size: 136, 379
+  orig: 136, 379
+  offset: 0, 0
+  index: -1
+6/dragon_particle_screen_mode_34
+  rotate: true
+  xy: 107, 886
+  size: 136, 379
+  orig: 136, 379
+  offset: 0, 0
+  index: -1
+6/dragon_particle_screen_mode_39
+  rotate: false
+  xy: 243, 529
+  size: 136, 355
+  orig: 136, 355
+  offset: 0, 0
+  index: -1
+6/dragon_particle_screen_mode_41
+  rotate: false
+  xy: 381, 529
+  size: 136, 355
+  orig: 136, 355
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_05
+  rotate: true
+  xy: 2, 274
+  size: 93, 570
+  orig: 93, 570
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_06
+  rotate: true
+  xy: 2, 181
+  size: 91, 570
+  orig: 91, 570
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_07
+  rotate: false
+  xy: 855, 454
+  size: 91, 568
+  orig: 91, 568
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_15
+  rotate: true
+  xy: 2, 2
+  size: 89, 572
+  orig: 89, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_17
+  rotate: false
+  xy: 576, 450
+  size: 91, 572
+  orig: 91, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_18
+  rotate: false
+  xy: 669, 450
+  size: 91, 572
+  orig: 91, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_25
+  rotate: false
+  xy: 2, 464
+  size: 103, 558
+  orig: 103, 558
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_26
+  rotate: true
+  xy: 2, 94
+  size: 85, 566
+  orig: 85, 566
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_37
+  rotate: false
+  xy: 762, 450
+  size: 91, 572
+  orig: 91, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_38
+  rotate: true
+  xy: 2, 369
+  size: 93, 572
+  orig: 93, 572
+  offset: 0, 0
+  index: -1
+
+mianfei_long6.png
+size: 999,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1/dragon_aura_screen_mode_14
+  rotate: false
+  xy: 269, 454
+  size: 104, 223
+  orig: 104, 223
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_15
+  rotate: false
+  xy: 759, 214
+  size: 110, 229
+  orig: 110, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_16
+  rotate: false
+  xy: 831, 445
+  size: 116, 229
+  orig: 116, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_17
+  rotate: true
+  xy: 126, 2
+  size: 122, 229
+  orig: 122, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_17_2
+  rotate: true
+  xy: 126, 2
+  size: 122, 229
+  orig: 122, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_18
+  rotate: false
+  xy: 871, 214
+  size: 126, 229
+  orig: 126, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_19
+  rotate: false
+  xy: 699, 445
+  size: 130, 229
+  orig: 130, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_20
+  rotate: false
+  xy: 627, 214
+  size: 130, 229
+  orig: 130, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_21
+  rotate: false
+  xy: 863, 793
+  size: 130, 229
+  orig: 130, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_22
+  rotate: true
+  xy: 585, 82
+  size: 130, 229
+  orig: 130, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_23
+  rotate: false
+  xy: 493, 221
+  size: 132, 229
+  orig: 132, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_43
+  rotate: true
+  xy: 816, 110
+  size: 102, 165
+  orig: 102, 165
+  offset: 0, 0
+  index: -1
+4/dragon_normal_mode_07
+  rotate: true
+  xy: 388, 2
+  size: 123, 195
+  orig: 132, 203
+  offset: 4, 2
+  index: -1
+4/dragon_normal_mode_10
+  rotate: false
+  xy: 126, 126
+  size: 138, 322
+  orig: 144, 327
+  offset: 4, 2
+  index: -1
+4/dragon_normal_mode_11
+  rotate: false
+  xy: 266, 126
+  size: 120, 322
+  orig: 128, 327
+  offset: 5, 2
+  index: -1
+4/dragon_normal_mode_12
+  rotate: true
+  xy: 526, 676
+  size: 112, 323
+  orig: 118, 327
+  offset: 3, 2
+  index: -1
+4/dragon_normal_mode_13
+  rotate: false
+  xy: 391, 699
+  size: 133, 323
+  orig: 138, 327
+  offset: 3, 3
+  index: -1
+4/dragon_normal_mode_14
+  rotate: true
+  xy: 375, 452
+  size: 108, 322
+  orig: 112, 327
+  offset: 2, 2
+  index: -1
+4/dragon_normal_mode_16
+  rotate: false
+  xy: 388, 127
+  size: 103, 323
+  orig: 106, 327
+  offset: 1, 2
+  index: -1
+4/dragon_normal_mode_17
+  rotate: true
+  xy: 375, 562
+  size: 112, 322
+  orig: 118, 327
+  offset: 4, 2
+  index: -1
+6/dragon_particle_screen_mode_13
+  rotate: true
+  xy: 526, 790
+  size: 114, 331
+  orig: 114, 331
+  offset: 0, 0
+  index: -1
+6/dragon_particle_screen_mode_14
+  rotate: true
+  xy: 526, 906
+  size: 116, 335
+  orig: 116, 335
+  offset: 0, 0
+  index: -1
+6/dragon_particle_screen_mode_16
+  rotate: false
+  xy: 269, 679
+  size: 120, 343
+  orig: 120, 343
+  offset: 0, 0
+  index: -1
+6/dragon_particle_screen_mode_38
+  rotate: false
+  xy: 2, 67
+  size: 122, 381
+  orig: 122, 381
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_14
+  rotate: false
+  xy: 182, 450
+  size: 85, 572
+  orig: 85, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_27
+  rotate: false
+  xy: 93, 450
+  size: 87, 572
+  orig: 87, 572
+  offset: 0, 0
+  index: -1
+9/fast_vfx_c_29
+  rotate: false
+  xy: 2, 450
+  size: 89, 572
+  orig: 89, 572
+  offset: 0, 0
+  index: -1
+
+mianfei_long7.png
+size: 342,233
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1/dragon_aura_screen_mode_24
+  rotate: false
+  xy: 2, 2
+  size: 112, 229
+  orig: 112, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_25
+  rotate: false
+  xy: 116, 2
+  size: 112, 229
+  orig: 112, 229
+  offset: 0, 0
+  index: -1
+1/dragon_aura_screen_mode_26
+  rotate: false
+  xy: 230, 2
+  size: 110, 229
+  orig: 110, 229
+  offset: 0, 0
+  index: -1

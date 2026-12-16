@@ -1,0 +1,73 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "wildsweep",
+  "_duration": 0.31666666666666665,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "5abdedce-f50b-468e-b5b4-2588f5380403"
+            }
+          },
+          {
+            "frame": 0.03333333333333333,
+            "value": {
+              "__uuid__": "32b602af-ac2a-4419-948d-b30fec03b1ea"
+            }
+          },
+          {
+            "frame": 0.06666666666666667,
+            "value": {
+              "__uuid__": "7b7b581c-286f-4a35-b85d-3b56618d8f2c"
+            }
+          },
+          {
+            "frame": 0.1,
+            "value": {
+              "__uuid__": "9e4111e6-9751-4e01-b29e-453a06222268"
+            }
+          },
+          {
+            "frame": 0.13333333333333333,
+            "value": {
+              "__uuid__": "c6f3d5c6-ec31-43e9-9bfa-5991ef062961"
+            }
+          },
+          {
+            "frame": 0.16666666666666666,
+            "value": {
+              "__uuid__": "a8bf64a1-44cc-44e0-9ac0-11309b8d5a87"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "5f14bdb1-ea7e-4f12-a1ec-4cc19c8ca50b"
+            }
+          },
+          {
+            "frame": 0.23333333333333334,
+            "value": {
+              "__uuid__": "fbf0afc5-e5a2-4c8c-932a-c38b25e10d83"
+            }
+          },
+          {
+            "frame": 0.26666666666666666,
+            "value": {
+              "__uuid__": "966e6b50-aacf-4013-9952-d1fb26741392"
+            }
+          },
+          {
+            "frame": 0.3,
+            "value": {
+              "__uuid__": "9ee7937d-9123-403e-87e0-352eee02b72e"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

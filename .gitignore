@@ -1,0 +1,6 @@
+build/
+temp/
+library/
+local/
+node_modules/
+*.log

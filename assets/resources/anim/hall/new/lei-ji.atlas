@@ -1,0 +1,202 @@
+
+lei-ji.png
+size: 477,172
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01
+  rotate: false
+  xy: 440, 128
+  size: 18, 20
+  orig: 21, 24
+  offset: 2, 2
+  index: -1
+02
+  rotate: false
+  xy: 425, 52
+  size: 18, 21
+  orig: 20, 24
+  offset: 1, 1
+  index: -1
+03
+  rotate: false
+  xy: 440, 85
+  size: 19, 19
+  orig: 21, 21
+  offset: 1, 1
+  index: -1
+04
+  rotate: true
+  xy: 275, 32
+  size: 31, 16
+  orig: 33, 18
+  offset: 1, 1
+  index: -1
+05
+  rotate: false
+  xy: 440, 106
+  size: 17, 20
+  orig: 19, 22
+  offset: 1, 1
+  index: -1
+06
+  rotate: false
+  xy: 409, 25
+  size: 15, 23
+  orig: 18, 26
+  offset: 2, 2
+  index: -1
+07
+  rotate: false
+  xy: 460, 131
+  size: 14, 17
+  orig: 16, 19
+  offset: 1, 1
+  index: -1
+08
+  rotate: false
+  xy: 270, 7
+  size: 16, 23
+  orig: 18, 25
+  offset: 1, 1
+  index: -1
+09
+  rotate: true
+  xy: 409, 2
+  size: 21, 20
+  orig: 23, 22
+  offset: 1, 1
+  index: -1
+10
+  rotate: true
+  xy: 248, 7
+  size: 23, 20
+  orig: 25, 22
+  offset: 1, 1
+  index: -1
+11
+  rotate: true
+  xy: 390, 8
+  size: 30, 17
+  orig: 32, 19
+  offset: 1, 1
+  index: -1
+12
+  rotate: true
+  xy: 230, 6
+  size: 24, 16
+  orig: 26, 18
+  offset: 1, 1
+  index: -1
+13
+  rotate: true
+  xy: 390, 40
+  size: 33, 15
+  orig: 35, 18
+  offset: 1, 1
+  index: -1
+14
+  rotate: true
+  xy: 176, 3
+  size: 27, 20
+  orig: 30, 22
+  offset: 1, 1
+  index: -1
+15
+  rotate: true
+  xy: 426, 29
+  size: 21, 18
+  orig: 23, 20
+  offset: 1, 1
+  index: -1
+16
+  rotate: false
+  xy: 440, 150
+  size: 20, 20
+  orig: 22, 22
+  offset: 1, 1
+  index: -1
+17
+  rotate: false
+  xy: 210, 5
+  size: 18, 25
+  orig: 20, 27
+  offset: 1, 1
+  index: -1
+18
+  rotate: false
+  xy: 445, 69
+  size: 13, 14
+  orig: 15, 16
+  offset: 1, 1
+  index: -1
+19
+  rotate: false
+  xy: 198, 4
+  size: 10, 26
+  orig: 12, 29
+  offset: 1, 1
+  index: -1
+20
+  rotate: false
+  xy: 407, 50
+  size: 16, 23
+  orig: 18, 25
+  offset: 1, 1
+  index: -1
+21
+  rotate: false
+  xy: 459, 109
+  size: 15, 17
+  orig: 17, 19
+  offset: 1, 1
+  index: -1
+22
+  rotate: true
+  xy: 431, 6
+  size: 21, 18
+  orig: 23, 20
+  offset: 1, 1
+  index: -1
+23
+  rotate: true
+  xy: 462, 153
+  size: 17, 13
+  orig: 19, 15
+  offset: 1, 1
+  index: -1
+image/lj-cz-01
+  rotate: true
+  xy: 2, 2
+  size: 168, 172
+  orig: 170, 173
+  offset: 1, 1
+  index: -1
+image/lj-cz-02
+  rotate: true
+  xy: 176, 32
+  size: 138, 97
+  orig: 138, 113
+  offset: 0, 0
+  index: -1
+image/lj-cz-03
+  rotate: true
+  xy: 350, 75
+  size: 95, 88
+  orig: 95, 88
+  offset: 0, 0
+  index: -1
+image/lj-cz-04
+  rotate: true
+  xy: 275, 65
+  size: 105, 73
+  orig: 105, 73
+  offset: 0, 0
+  index: -1
+image/lj-cz-05
+  rotate: false
+  xy: 293, 3
+  size: 95, 60
+  orig: 96, 66
+  offset: 1, 6
+  index: -1

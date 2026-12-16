@@ -1,0 +1,118 @@
+
+h_ruyi_atlas_symbols.png
+size: 375,1005
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx_sparkle_01 
+  rotate: false
+  xy: 310, 775
+  size: 17, 17
+  orig: 21, 21
+  offset: 2, 2
+  index: -1
+h_ruyi_body
+  rotate: false
+  xy: 2, 242
+  size: 235, 223
+  orig: 235, 223
+  offset: 0, 0
+  index: -1
+h_ruyi_body_glow
+  rotate: false
+  xy: 2, 467
+  size: 244, 231
+  orig: 244, 231
+  offset: 0, 0
+  index: -1
+h_ruyi_head
+  rotate: true
+  xy: 108, 2
+  size: 168, 114
+  orig: 168, 114
+  offset: 0, 0
+  index: -1
+h_ruyi_head_glow
+  rotate: true
+  xy: 248, 388
+  size: 173, 120
+  orig: 176, 122
+  offset: 2, 1
+  index: -1
+h_ruyi_ribbon_head
+  rotate: true
+  xy: 224, 66
+  size: 80, 96
+  orig: 80, 96
+  offset: 0, 0
+  index: -1
+h_ruyi_ribbon_head_glow
+  rotate: true
+  xy: 2, 153
+  size: 87, 104
+  orig: 87, 104
+  offset: 0, 0
+  index: -1
+h_ruyi_ribbon_tail
+  rotate: true
+  xy: 310, 893
+  size: 110, 60
+  orig: 113, 60
+  offset: 3, 0
+  index: -1
+h_ruyi_ribbon_tail_glow
+  rotate: false
+  xy: 108, 172
+  size: 119, 68
+  orig: 122, 70
+  offset: 2, 1
+  index: -1
+h_ruyi_shdw
+  rotate: false
+  xy: 2, 700
+  size: 306, 303
+  orig: 306, 303
+  offset: 0, 0
+  index: -1
+h_ruyi_tail
+  rotate: false
+  xy: 239, 148
+  size: 133, 97
+  orig: 133, 98
+  offset: 0, 0
+  index: -1
+h_ruyi_tail_glow
+  rotate: true
+  xy: 2, 7
+  size: 139, 103
+  orig: 140, 105
+  offset: 1, 1
+  index: -1
+h_ruyi_tass_head
+  rotate: true
+  xy: 310, 794
+  size: 45, 52
+  orig: 46, 52
+  offset: 0, 0
+  index: -1
+h_ruyi_tass_head_glow
+  rotate: true
+  xy: 310, 841
+  size: 50, 56
+  orig: 57, 61
+  offset: 6, 4
+  index: -1
+h_ruyi_tass_tail
+  rotate: false
+  xy: 248, 563
+  size: 125, 135
+  orig: 125, 135
+  offset: 0, 0
+  index: -1
+h_ruyi_tass_tail_glow
+  rotate: false
+  xy: 239, 247
+  size: 133, 139
+  orig: 133, 139
+  offset: 0, 0
+  index: -1

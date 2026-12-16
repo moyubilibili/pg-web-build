@@ -1,0 +1,349 @@
+
+button_touzhu.png
+size: 2017,1081
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sb_arrow
+  rotate: false
+  xy: 1610, 130
+  size: 138, 148
+  orig: 210, 210
+  offset: 36, 30
+  index: -1
+sb_arrow_blur
+  rotate: true
+  xy: 1750, 29
+  size: 139, 147
+  orig: 210, 210
+  offset: 36, 31
+  index: -1
+sb_arrow_grey
+  rotate: true
+  xy: 1771, 170
+  size: 137, 148
+  orig: 210, 210
+  offset: 37, 30
+  index: -1
+sb_arrow_grey_blur
+  rotate: false
+  xy: 161, 8
+  size: 140, 147
+  orig: 210, 210
+  offset: 35, 31
+  index: -1
+sb_hover_spin_add_00
+  rotate: true
+  xy: 1947, 425
+  size: 54, 53
+  orig: 226, 213
+  offset: 85, 81
+  index: -1
+sb_hover_spin_add_01
+  rotate: false
+  xy: 1921, 216
+  size: 90, 91
+  orig: 226, 213
+  offset: 67, 63
+  index: -1
+sb_hover_spin_add_02
+  rotate: false
+  xy: 1921, 123
+  size: 90, 91
+  orig: 226, 213
+  offset: 67, 63
+  index: -1
+sb_hover_spin_add_03
+  rotate: true
+  xy: 1610, 20
+  size: 108, 111
+  orig: 226, 213
+  offset: 58, 52
+  index: -1
+sb_hover_spin_add_04
+  rotate: false
+  xy: 1052, 9
+  size: 184, 185
+  orig: 226, 213
+  offset: 20, 15
+  index: -1
+sb_hover_spin_add_05
+  rotate: false
+  xy: 822, 395
+  size: 196, 197
+  orig: 226, 213
+  offset: 14, 9
+  index: -1
+sb_hover_spin_add_06
+  rotate: false
+  xy: 1020, 395
+  size: 196, 197
+  orig: 226, 213
+  offset: 14, 9
+  index: -1
+sb_hover_spin_add_07
+  rotate: false
+  xy: 789, 168
+  size: 196, 197
+  orig: 226, 213
+  offset: 14, 9
+  index: -1
+sb_hover_spin_add_08
+  rotate: false
+  xy: 987, 196
+  size: 196, 197
+  orig: 226, 213
+  offset: 14, 9
+  index: -1
+sb_hover_spin_add_09
+  rotate: false
+  xy: 1185, 196
+  size: 196, 197
+  orig: 226, 213
+  offset: 14, 9
+  index: -1
+sb_hover_spin_add_10
+  rotate: false
+  xy: 1218, 395
+  size: 196, 197
+  orig: 226, 213
+  offset: 14, 9
+  index: -1
+sb_hover_spin_add_11
+  rotate: false
+  xy: 1238, 5
+  size: 188, 189
+  orig: 226, 213
+  offset: 18, 13
+  index: -1
+sb_hover_spin_add_12
+  rotate: false
+  xy: 1383, 208
+  size: 184, 185
+  orig: 226, 213
+  offset: 20, 15
+  index: -1
+sb_hover_spin_add_13
+  rotate: true
+  xy: 1774, 309
+  size: 170, 171
+  orig: 226, 213
+  offset: 26, 22
+  index: -1
+sb_vfx_a_add
+  rotate: true
+  xy: 948, 801
+  size: 278, 286
+  orig: 278, 286
+  offset: 0, 0
+  index: -1
+sb_vfx_b_add_00
+  rotate: true
+  xy: 903, 10
+  size: 156, 147
+  orig: 440, 419
+  offset: 148, 145
+  index: -1
+sb_vfx_b_add_01
+  rotate: false
+  xy: 587, 172
+  size: 200, 193
+  orig: 440, 419
+  offset: 125, 119
+  index: -1
+sb_vfx_b_add_02
+  rotate: true
+  xy: 1804, 861
+  size: 218, 211
+  orig: 440, 419
+  offset: 116, 107
+  index: -1
+sb_vfx_c_add_00
+  rotate: false
+  xy: 1899, 51
+  size: 72, 70
+  orig: 346, 340
+  offset: 141, 138
+  index: -1
+sb_vfx_c_add_01
+  rotate: false
+  xy: 731, 4
+  size: 170, 162
+  orig: 346, 340
+  offset: 92, 92
+  index: -1
+sb_vfx_c_add_02
+  rotate: false
+  xy: 306, 20
+  size: 248, 234
+  orig: 346, 340
+  offset: 52, 56
+  index: -1
+sb_vfx_c_add_03
+  rotate: false
+  xy: 338, 515
+  size: 276, 264
+  orig: 346, 340
+  offset: 38, 41
+  index: -1
+sb_vfx_c_add_04
+  rotate: false
+  xy: 1522, 813
+  size: 280, 266
+  orig: 346, 340
+  offset: 36, 40
+  index: -1
+sb_vfx_c_add_05
+  rotate: false
+  xy: 1236, 809
+  size: 284, 270
+  orig: 346, 340
+  offset: 34, 38
+  index: -1
+sb_vfx_c_add_06
+  rotate: false
+  xy: 654, 801
+  size: 292, 278
+  orig: 346, 340
+  offset: 30, 34
+  index: -1
+sb_vfx_c_add_07
+  rotate: false
+  xy: 2, 157
+  size: 302, 288
+  orig: 346, 340
+  offset: 25, 29
+  index: -1
+sb_vfx_c_add_08
+  rotate: false
+  xy: 338, 781
+  size: 314, 298
+  orig: 346, 340
+  offset: 19, 24
+  index: -1
+sb_vfx_c_add_09
+  rotate: false
+  xy: 2, 447
+  size: 324, 310
+  orig: 346, 340
+  offset: 14, 18
+  index: -1
+sb_vfx_c_add_10
+  rotate: false
+  xy: 2, 759
+  size: 334, 320
+  orig: 346, 340
+  offset: 9, 13
+  index: -1
+sb_vfx_d_add
+  rotate: false
+  xy: 328, 256
+  size: 257, 257
+  orig: 257, 257
+  offset: 0, 0
+  index: -1
+sb_vfx_e_add
+  rotate: false
+  xy: 1598, 448
+  size: 174, 174
+  orig: 174, 174
+  offset: 0, 0
+  index: -1
+zdtz/sb_hover_auto_add_00
+  rotate: true
+  xy: 1598, 280
+  size: 166, 171
+  orig: 226, 213
+  offset: 30, 22
+  index: -1
+zdtz/sb_hover_auto_add_01
+  rotate: true
+  xy: 1804, 655
+  size: 204, 205
+  orig: 226, 213
+  offset: 10, 4
+  index: -1
+zdtz/sb_hover_auto_add_02
+  rotate: false
+  xy: 616, 574
+  size: 204, 205
+  orig: 226, 213
+  offset: 10, 4
+  index: -1
+zdtz/sb_hover_auto_add_03
+  rotate: false
+  xy: 822, 594
+  size: 204, 205
+  orig: 226, 213
+  offset: 10, 4
+  index: -1
+zdtz/sb_hover_auto_add_04
+  rotate: false
+  xy: 1028, 594
+  size: 204, 205
+  orig: 226, 213
+  offset: 10, 4
+  index: -1
+zdtz/sb_hover_auto_add_05
+  rotate: false
+  xy: 616, 367
+  size: 204, 205
+  orig: 226, 213
+  offset: 10, 4
+  index: -1
+zdtz/sb_hover_auto_add_06
+  rotate: false
+  xy: 1428, 23
+  size: 180, 183
+  orig: 226, 213
+  offset: 22, 15
+  index: -1
+zdtz/sb_hover_auto_add_07
+  rotate: true
+  xy: 1236, 627
+  size: 180, 183
+  orig: 226, 213
+  offset: 22, 15
+  index: -1
+zdtz/sb_hover_auto_add_08
+  rotate: false
+  xy: 1421, 624
+  size: 180, 183
+  orig: 226, 213
+  offset: 22, 15
+  index: -1
+zdtz/sb_hover_auto_add_09
+  rotate: false
+  xy: 1603, 628
+  size: 180, 183
+  orig: 226, 213
+  offset: 22, 15
+  index: -1
+zdtz/sb_hover_auto_add_10
+  rotate: false
+  xy: 1416, 439
+  size: 180, 183
+  orig: 226, 213
+  offset: 22, 15
+  index: -1
+zdtz/sb_hover_auto_add_11
+  rotate: true
+  xy: 1785, 481
+  size: 172, 177
+  orig: 226, 213
+  offset: 27, 18
+  index: -1
+zdtz/sb_hover_auto_add_12
+  rotate: true
+  xy: 556, 2
+  size: 168, 173
+  orig: 226, 213
+  offset: 28, 21
+  index: -1
+zdtz/sb_hover_auto_add_13
+  rotate: true
+  xy: 2, 3
+  size: 152, 157
+  orig: 226, 213
+  offset: 37, 28
+  index: -1

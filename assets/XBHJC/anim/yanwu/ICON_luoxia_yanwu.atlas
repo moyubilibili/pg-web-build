@@ -1,0 +1,104 @@
+
+ICON_luoxia_yanwu.png
+size: 214,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+smoke_screen_00
+  rotate: true
+  xy: 199, 54
+  size: 31, 12
+  orig: 117, 88
+  offset: 42, 3
+  index: -1
+smoke_screen_01
+  rotate: false
+  xy: 106, 5
+  size: 75, 36
+  orig: 117, 88
+  offset: 22, 2
+  index: -1
+smoke_screen_02
+  rotate: false
+  xy: 106, 43
+  size: 91, 42
+  orig: 117, 88
+  offset: 13, 1
+  index: -1
+smoke_screen_03
+  rotate: false
+  xy: 107, 163
+  size: 99, 48
+  orig: 117, 88
+  offset: 8, 2
+  index: -1
+smoke_screen_04
+  rotate: true
+  xy: 2, 2
+  size: 101, 50
+  orig: 117, 88
+  offset: 7, 2
+  index: -1
+smoke_screen_05
+  rotate: true
+  xy: 54, 2
+  size: 101, 50
+  orig: 117, 88
+  offset: 7, 2
+  index: -1
+smoke_screen_06
+  rotate: false
+  xy: 2, 159
+  size: 103, 52
+  orig: 117, 88
+  offset: 6, 2
+  index: -1
+smoke_screen_07
+  rotate: false
+  xy: 109, 213
+  size: 103, 52
+  orig: 117, 88
+  offset: 6, 2
+  index: -1
+smoke_screen_08
+  rotate: false
+  xy: 2, 105
+  size: 103, 52
+  orig: 117, 88
+  offset: 6, 2
+  index: -1
+smoke_screen_09
+  rotate: false
+  xy: 2, 213
+  size: 105, 52
+  orig: 117, 88
+  offset: 4, 2
+  index: -1
+smoke_screen_10
+  rotate: false
+  xy: 107, 125
+  size: 105, 36
+  orig: 117, 88
+  offset: 4, 2
+  index: -1
+smoke_screen_11
+  rotate: false
+  xy: 107, 87
+  size: 105, 36
+  orig: 117, 88
+  offset: 4, 2
+  index: -1
+smoke_screen_12
+  rotate: false
+  xy: 183, 21
+  size: 19, 20
+  orig: 117, 88
+  offset: 3, 3
+  index: -1
+smoke_screen_13
+  rotate: false
+  xy: 183, 13
+  size: 7, 6
+  orig: 117, 88
+  offset: 3, 7
+  index: -1

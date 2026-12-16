@@ -1,0 +1,202 @@
+
+mianfei-mianfei.png
+size: 1863,1214
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fs
+  rotate: false
+  xy: 946, 1078
+  size: 581, 134
+  orig: 581, 134
+  offset: 0, 0
+  index: -1
+gfs_vfx_a_screen_00
+  rotate: true
+  xy: 2, 2
+  size: 256, 277
+  orig: 256, 277
+  offset: 0, 0
+  index: -1
+gfs_vfx_a_screen_13
+  rotate: true
+  xy: 2, 2
+  size: 256, 277
+  orig: 256, 277
+  offset: 0, 0
+  index: -1
+gfs_vfx_a_screen_01
+  rotate: true
+  xy: 946, 820
+  size: 256, 277
+  orig: 256, 277
+  offset: 0, 0
+  index: -1
+gfs_vfx_a_screen_02
+  rotate: true
+  xy: 1225, 820
+  size: 256, 277
+  orig: 256, 277
+  offset: 0, 0
+  index: -1
+gfs_vfx_a_screen_03
+  rotate: true
+  xy: 281, 2
+  size: 256, 277
+  orig: 256, 277
+  offset: 0, 0
+  index: -1
+gfs_vfx_a_screen_04
+  rotate: true
+  xy: 1529, 956
+  size: 256, 277
+  orig: 256, 277
+  offset: 0, 0
+  index: -1
+gfs_vfx_a_screen_05
+  rotate: true
+  xy: 560, 2
+  size: 256, 277
+  orig: 256, 277
+  offset: 0, 0
+  index: -1
+gfs_vfx_a_screen_06
+  rotate: true
+  xy: 1504, 698
+  size: 256, 277
+  orig: 256, 277
+  offset: 0, 0
+  index: -1
+gfs_vfx_a_screen_07
+  rotate: true
+  xy: 839, 2
+  size: 256, 277
+  orig: 256, 277
+  offset: 0, 0
+  index: -1
+gfs_vfx_a_screen_08
+  rotate: false
+  xy: 896, 533
+  size: 256, 277
+  orig: 256, 277
+  offset: 0, 0
+  index: -1
+gfs_vfx_a_screen_09
+  rotate: false
+  xy: 1154, 541
+  size: 256, 277
+  orig: 256, 277
+  offset: 0, 0
+  index: -1
+gfs_vfx_a_screen_10
+  rotate: true
+  xy: 940, 275
+  size: 256, 277
+  orig: 256, 277
+  offset: 0, 0
+  index: -1
+gfs_vfx_a_screen_11
+  rotate: false
+  xy: 1219, 262
+  size: 256, 277
+  orig: 256, 277
+  offset: 0, 0
+  index: -1
+gfs_vfx_a_screen_12
+  rotate: true
+  xy: 1118, 4
+  size: 256, 277
+  orig: 256, 277
+  offset: 0, 0
+  index: -1
+gfs_vfx_b_screen
+  rotate: false
+  xy: 544, 812
+  size: 400, 400
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen
+  rotate: false
+  xy: 2, 260
+  size: 540, 450
+  orig: 540, 450
+  offset: 0, 0
+  index: -1
+gfs_vfx_d_screen
+  rotate: false
+  xy: 2, 712
+  size: 540, 500
+  orig: 540, 500
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_00
+  rotate: false
+  xy: 1595, 8
+  size: 100, 96
+  orig: 100, 96
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_01
+  rotate: false
+  xy: 1675, 350
+  size: 160, 156
+  orig: 160, 156
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_02
+  rotate: true
+  xy: 1675, 508
+  size: 188, 186
+  orig: 188, 186
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_03
+  rotate: true
+  xy: 1595, 106
+  size: 194, 192
+  orig: 194, 192
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_04
+  rotate: false
+  xy: 1477, 500
+  size: 196, 196
+  orig: 196, 196
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_05
+  rotate: false
+  xy: 1477, 302
+  size: 196, 196
+  orig: 196, 196
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_06
+  rotate: true
+  xy: 1397, 60
+  size: 200, 196
+  orig: 200, 196
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_07
+  rotate: true
+  xy: 544, 260
+  size: 198, 196
+  orig: 198, 196
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_08
+  rotate: true
+  xy: 742, 260
+  size: 198, 196
+  orig: 198, 196
+  offset: 0, 0
+  index: -1
+gfs_vfx_f_add
+  rotate: false
+  xy: 544, 460
+  size: 350, 350
+  orig: 350, 350
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,20 @@
+
+baida-icon.png
+size: 517,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wild_vfx_b_screen
+  rotate: true
+  xy: 2, 2
+  size: 252, 350
+  orig: 252, 350
+  offset: 0, 0
+  index: -1
+wild_vfx_c_screen
+  rotate: true
+  xy: 354, 72
+  size: 182, 161
+  orig: 182, 161
+  offset: 0, 0
+  index: -1

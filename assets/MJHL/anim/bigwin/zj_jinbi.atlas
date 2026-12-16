@@ -1,0 +1,132 @@
+
+zj_jinbi.png
+size: 759,531
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_particle_c_02
+  rotate: false
+  xy: 334, 195
+  size: 39, 39
+  orig: 39, 39
+  offset: 0, 0
+  index: -1
+jb/bw_particle_b_00
+  rotate: false
+  xy: 476, 2
+  size: 145, 98
+  orig: 208, 208
+  offset: 30, 54
+  index: -1
+jb/bw_particle_b_01
+  rotate: false
+  xy: 609, 182
+  size: 145, 103
+  orig: 208, 208
+  offset: 29, 54
+  index: -1
+jb/bw_particle_b_02
+  rotate: true
+  xy: 476, 102
+  size: 138, 105
+  orig: 208, 208
+  offset: 35, 47
+  index: -1
+jb/bw_particle_b_03
+  rotate: false
+  xy: 623, 79
+  size: 122, 101
+  orig: 208, 208
+  offset: 48, 52
+  index: -1
+jb/bw_particle_b_04
+  rotate: false
+  xy: 612, 423
+  size: 145, 106
+  orig: 208, 208
+  offset: 38, 47
+  index: -1
+jb/bw_particle_b_05
+  rotate: false
+  xy: 609, 287
+  size: 145, 106
+  orig: 208, 208
+  offset: 37, 53
+  index: -1
+jb2/bw_particle_a_00
+  rotate: false
+  xy: 175, 375
+  size: 153, 154
+  orig: 180, 180
+  offset: 17, 11
+  index: -1
+jb2/bw_particle_a_01
+  rotate: false
+  xy: 341, 59
+  size: 133, 134
+  orig: 180, 180
+  offset: 26, 23
+  index: -1
+jb2/bw_particle_a_02
+  rotate: false
+  xy: 475, 242
+  size: 132, 135
+  orig: 180, 180
+  offset: 20, 27
+  index: -1
+jb2/bw_particle_a_03
+  rotate: false
+  xy: 174, 194
+  size: 158, 162
+  orig: 180, 180
+  offset: 10, 12
+  index: -1
+jb2/bw_particle_a_04
+  rotate: false
+  xy: 2, 358
+  size: 171, 171
+  orig: 180, 180
+  offset: 5, 5
+  index: -1
+jb2/bw_particle_a_05
+  rotate: false
+  xy: 172, 16
+  size: 167, 167
+  orig: 180, 180
+  offset: 9, 4
+  index: -1
+jb2/bw_particle_a_06
+  rotate: true
+  xy: 334, 236
+  size: 141, 139
+  orig: 180, 180
+  offset: 22, 20
+  index: -1
+jb2/bw_particle_a_07
+  rotate: false
+  xy: 479, 395
+  size: 131, 134
+  orig: 180, 180
+  offset: 22, 26
+  index: -1
+jb2/bw_particle_a_08
+  rotate: false
+  xy: 330, 379
+  size: 147, 150
+  orig: 180, 180
+  offset: 12, 20
+  index: -1
+jb2/bw_particle_a_09
+  rotate: true
+  xy: 2, 185
+  size: 171, 170
+  orig: 180, 180
+  offset: 4, 6
+  index: -1
+jb2/bw_particle_a_10
+  rotate: false
+  xy: 2, 15
+  size: 168, 168
+  orig: 180, 180
+  offset: 8, 5
+  index: -1

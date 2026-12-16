@@ -1,0 +1,321 @@
+
+mianfei-mianfei.png
+size: 948,652
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_vfx_e_02_normal
+  rotate: false
+  xy: 2, 339
+  size: 745, 148
+  orig: 748, 151
+  offset: 2, 3
+  index: -1
+efs_vfx_b_normal
+  rotate: true
+  xy: 2, 13
+  size: 324, 423
+  orig: 324, 423
+  offset: 0, 0
+  index: -1
+fsw
+  rotate: false
+  xy: 349, 489
+  size: 597, 161
+  orig: 602, 168
+  offset: 3, 3
+  index: -1
+ib_vfx_g_add
+  rotate: false
+  xy: 2, 572
+  size: 79, 78
+  orig: 79, 78
+  offset: 0, 0
+  index: -1
+ib_vfx_i_add
+  rotate: false
+  xy: 83, 544
+  size: 264, 106
+  orig: 264, 106
+  offset: 0, 0
+  index: -1
+tw_vfx_f_add
+  rotate: true
+  xy: 427, 2
+  size: 335, 339
+  orig: 335, 339
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei2.png
+size: 437,417
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+smw_vfx_d_add
+  rotate: true
+  xy: 2, 2
+  size: 413, 433
+  orig: 413, 433
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei3.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_00
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei4.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_01
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei5.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_02
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei6.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_03
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei7.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_04
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei8.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_05
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei9.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_06
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei10.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_07
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei11.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_08
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei12.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_09
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei13.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_10
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei14.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_11
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei15.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_12
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei16.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_13
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei17.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_14
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei18.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_15
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei19.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_16
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei20.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_17
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei21.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_18
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1
+
+mianfei-mianfei22.png
+size: 673,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+efx_vfx_a_add_19
+  rotate: false
+  xy: 2, 2
+  size: 669, 642
+  orig: 669, 642
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,61 @@
+
+win_freerotate.png
+size: 738,796
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+button
+  rotate: false
+  xy: 2, 414
+  size: 734, 193
+  orig: 742, 201
+  offset: 4, 4
+  index: -1
+bw_solid_a_add
+  rotate: false
+  xy: 2, 2
+  size: 410, 410
+  orig: 410, 410
+  offset: 0, 0
+  index: -1
+kais_1
+  rotate: false
+  xy: 150, 720
+  size: 138, 74
+  orig: 138, 74
+  offset: 0, 0
+  index: -1
+kais_2
+  rotate: false
+  xy: 2, 722
+  size: 146, 72
+  orig: 155, 79
+  offset: 7, 7
+  index: -1
+tw_vfx_a_add
+  rotate: false
+  xy: 290, 609
+  size: 329, 185
+  orig: 329, 185
+  offset: 0, 0
+  index: -1
+
+win_freerotate2.png
+size: 987,892
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_page
+  rotate: true
+  xy: 2, 436
+  size: 454, 983
+  orig: 454, 983
+  offset: 0, 0
+  index: -1
+tw_vfx_b_add
+  rotate: true
+  xy: 2, 2
+  size: 432, 936
+  orig: 432, 936
+  offset: 0, 0
+  index: -1

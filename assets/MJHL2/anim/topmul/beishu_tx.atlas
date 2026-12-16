@@ -1,0 +1,146 @@
+
+beishu_tx.png
+size: 934,334
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_glow_c
+  rotate: false
+  xy: 2, 112
+  size: 198, 220
+  orig: 198, 220
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_00
+  rotate: false
+  xy: 2, 2
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_01
+  rotate: false
+  xy: 202, 224
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_02
+  rotate: false
+  xy: 202, 114
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_03
+  rotate: false
+  xy: 324, 224
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_04
+  rotate: false
+  xy: 324, 114
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_05
+  rotate: false
+  xy: 446, 224
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_06
+  rotate: false
+  xy: 446, 114
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_07
+  rotate: false
+  xy: 568, 224
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_08
+  rotate: false
+  xy: 568, 114
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_09
+  rotate: false
+  xy: 690, 224
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_10
+  rotate: false
+  xy: 690, 114
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_11
+  rotate: false
+  xy: 812, 224
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_12
+  rotate: false
+  xy: 812, 114
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_13
+  rotate: false
+  xy: 124, 2
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_14
+  rotate: false
+  xy: 246, 4
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_15
+  rotate: false
+  xy: 368, 4
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_16
+  rotate: false
+  xy: 490, 4
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_17
+  rotate: false
+  xy: 612, 4
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+win_vfx_a_1x1_18
+  rotate: false
+  xy: 734, 4
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1

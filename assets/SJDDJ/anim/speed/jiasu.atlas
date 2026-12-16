@@ -1,0 +1,135 @@
+
+jiasu.png
+size: 773,872
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fs_vfx_a_screen_00
+  rotate: false
+  xy: 2, 2
+  size: 255, 868
+  orig: 255, 868
+  offset: 0, 0
+  index: -1
+fs_vfx_a_screen_01
+  rotate: false
+  xy: 259, 2
+  size: 255, 868
+  orig: 255, 868
+  offset: 0, 0
+  index: -1
+fs_vfx_a_screen_02
+  rotate: false
+  xy: 516, 2
+  size: 255, 868
+  orig: 255, 868
+  offset: 0, 0
+  index: -1
+
+jiasu2.png
+size: 773,872
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fs_vfx_a_screen_03
+  rotate: false
+  xy: 2, 2
+  size: 255, 868
+  orig: 255, 868
+  offset: 0, 0
+  index: -1
+fs_vfx_a_screen_04
+  rotate: false
+  xy: 259, 2
+  size: 255, 868
+  orig: 255, 868
+  offset: 0, 0
+  index: -1
+fs_vfx_a_screen_05
+  rotate: false
+  xy: 516, 2
+  size: 255, 868
+  orig: 255, 868
+  offset: 0, 0
+  index: -1
+
+jiasu3.png
+size: 773,872
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fs_vfx_a_screen_06
+  rotate: false
+  xy: 2, 2
+  size: 255, 868
+  orig: 255, 868
+  offset: 0, 0
+  index: -1
+fs_vfx_a_screen_07
+  rotate: false
+  xy: 259, 2
+  size: 255, 868
+  orig: 255, 868
+  offset: 0, 0
+  index: -1
+fs_vfx_a_screen_08
+  rotate: false
+  xy: 516, 2
+  size: 255, 868
+  orig: 255, 868
+  offset: 0, 0
+  index: -1
+
+jiasu4.png
+size: 773,872
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fs_vfx_a_screen_09
+  rotate: false
+  xy: 2, 2
+  size: 255, 868
+  orig: 255, 868
+  offset: 0, 0
+  index: -1
+fs_vfx_a_screen_10
+  rotate: false
+  xy: 259, 2
+  size: 255, 868
+  orig: 255, 868
+  offset: 0, 0
+  index: -1
+fs_vfx_a_screen_11
+  rotate: false
+  xy: 516, 2
+  size: 255, 868
+  orig: 255, 868
+  offset: 0, 0
+  index: -1
+
+jiasu5.png
+size: 773,872
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fs_vfx_a_screen_12
+  rotate: false
+  xy: 2, 2
+  size: 255, 868
+  orig: 255, 868
+  offset: 0, 0
+  index: -1
+fs_vfx_a_screen_13
+  rotate: false
+  xy: 259, 2
+  size: 255, 868
+  orig: 255, 868
+  offset: 0, 0
+  index: -1
+fs_vfx_a_screen_14
+  rotate: false
+  xy: 516, 2
+  size: 255, 868
+  orig: 255, 868
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,49 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "info_ani_swin_a",
+  "_duration": 0.8,
+  "curveData": {
+    "props": {
+      "opacity": [
+        {
+          "frame": 0,
+          "value": 160
+        },
+        {
+          "frame": 0.4166666666666667,
+          "value": 180
+        },
+        {
+          "frame": 0.8,
+          "value": 0
+        }
+      ],
+      "scale": [
+        {
+          "frame": 0,
+          "value": {
+            "x": 1.4,
+            "y": 1.4,
+            "__type__": "cc.Vec2"
+          }
+        },
+        {
+          "frame": 0.4166666666666667,
+          "value": {
+            "x": 1.45,
+            "y": 1.5,
+            "__type__": "cc.Vec2"
+          }
+        },
+        {
+          "frame": 0.75,
+          "value": {
+            "x": 1.5,
+            "y": 1.6,
+            "__type__": "cc.Vec2"
+          }
+        }
+      ]
+    }
+  }
+}

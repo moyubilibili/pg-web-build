@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "4e76f84a-59e5-4922-9615-4733444ee113",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 392,
+  "height": 804,
+  "platformSettings": {},
+  "subMetas": {
+    "h_pouch_atlas_symbols": {
+      "ver": "1.0.4",
+      "uuid": "7f300371-176c-41ef-b316-da6c14a019b2",
+      "rawTextureUuid": "4e76f84a-59e5-4922-9615-4733444ee113",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -1,
+      "offsetY": 2,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 386,
+      "height": 796,
+      "rawWidth": 392,
+      "rawHeight": 804,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

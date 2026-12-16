@@ -1,0 +1,19 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "rotate_free_bg",
+  "_duration": 4.033333333333333,
+  "curveData": {
+    "props": {
+      "angle": [
+        {
+          "frame": 0,
+          "value": 0
+        },
+        {
+          "frame": 4.033333333333333,
+          "value": -40
+        }
+      ]
+    }
+  }
+}

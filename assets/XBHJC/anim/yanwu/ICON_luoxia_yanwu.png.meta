@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "dc55e97b-1340-43f7-8c24-09229811e599",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 214,
+  "height": 267,
+  "platformSettings": {},
+  "subMetas": {
+    "ICON_luoxia_yanwu": {
+      "ver": "1.0.4",
+      "uuid": "11485a0d-d554-4e0e-a395-461770f0fe95",
+      "rawTextureUuid": "dc55e97b-1340-43f7-8c24-09229811e599",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 210,
+      "height": 263,
+      "rawWidth": 214,
+      "rawHeight": 267,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

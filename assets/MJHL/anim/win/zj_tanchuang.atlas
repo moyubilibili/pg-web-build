@@ -1,0 +1,230 @@
+
+zj_tanchuang.png
+size: 1984,775
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw
+  rotate: false
+  xy: 2, 5
+  size: 313, 183
+  orig: 315, 185
+  offset: 1, 1
+  index: -1
+bw_cash_pile
+  rotate: false
+  xy: 530, 15
+  size: 214, 216
+  orig: 217, 216
+  offset: 1, 0
+  index: -1
+bw_coin_pile
+  rotate: true
+  xy: 213, 205
+  size: 568, 311
+  orig: 570, 311
+  offset: 2, 0
+  index: -1
+bw_particle_a_00
+  rotate: false
+  xy: 1875, 353
+  size: 96, 96
+  orig: 104, 104
+  offset: 4, 4
+  index: -1
+bw_particle_a_01
+  rotate: false
+  xy: 1057, 3
+  size: 83, 84
+  orig: 96, 96
+  offset: 7, 6
+  index: -1
+bw_particle_a_02
+  rotate: false
+  xy: 1142, 3
+  size: 83, 84
+  orig: 96, 96
+  offset: 7, 6
+  index: -1
+bw_particle_a_03
+  rotate: false
+  xy: 1523, 4
+  size: 99, 102
+  orig: 110, 110
+  offset: 7, 4
+  index: -1
+bw_particle_a_04
+  rotate: false
+  xy: 1875, 666
+  size: 107, 107
+  orig: 114, 114
+  offset: 4, 4
+  index: -1
+bw_particle_a_05
+  rotate: false
+  xy: 1748, 2
+  size: 105, 105
+  orig: 112, 112
+  offset: 4, 3
+  index: -1
+bw_particle_a_06
+  rotate: true
+  xy: 1227, 2
+  size: 88, 87
+  orig: 98, 96
+  offset: 6, 5
+  index: -1
+bw_particle_a_07
+  rotate: false
+  xy: 1316, 6
+  size: 81, 84
+  orig: 94, 94
+  offset: 7, 5
+  index: -1
+bw_particle_a_08
+  rotate: true
+  xy: 1875, 259
+  size: 92, 94
+  orig: 104, 104
+  offset: 6, 5
+  index: -1
+bw_particle_a_09
+  rotate: false
+  xy: 1875, 558
+  size: 107, 106
+  orig: 114, 114
+  offset: 3, 4
+  index: -1
+bw_particle_a_10
+  rotate: false
+  xy: 1875, 451
+  size: 105, 105
+  orig: 112, 112
+  offset: 4, 4
+  index: -1
+bw_particle_b_00
+  rotate: true
+  xy: 1544, 108
+  size: 123, 98
+  orig: 126, 104
+  offset: 2, 2
+  index: -1
+bw_particle_b_01
+  rotate: false
+  xy: 1399, 2
+  size: 122, 103
+  orig: 126, 108
+  offset: 2, 1
+  index: -1
+bw_particle_b_02
+  rotate: true
+  xy: 1644, 109
+  size: 122, 105
+  orig: 126, 110
+  offset: 2, 1
+  index: -1
+bw_particle_b_03
+  rotate: false
+  xy: 1624, 5
+  size: 122, 101
+  orig: 126, 106
+  offset: 2, 1
+  index: -1
+bw_particle_b_04
+  rotate: true
+  xy: 1436, 108
+  size: 123, 106
+  orig: 126, 110
+  offset: 2, 1
+  index: -1
+bw_particle_b_05
+  rotate: true
+  xy: 1327, 107
+  size: 124, 107
+  orig: 128, 112
+  offset: 2, 1
+  index: -1
+bw_particle_c_01
+  rotate: false
+  xy: 1751, 178
+  size: 39, 39
+  orig: 39, 39
+  offset: 0, 0
+  index: -1
+bw_particle_c_02
+  rotate: false
+  xy: 1751, 137
+  size: 39, 39
+  orig: 39, 39
+  offset: 0, 0
+  index: -1
+bw_particle_c_03
+  rotate: false
+  xy: 1792, 192
+  size: 39, 39
+  orig: 39, 39
+  offset: 0, 0
+  index: -1
+bw_vfx_a
+  rotate: true
+  xy: 526, 233
+  size: 540, 530
+  orig: 540, 530
+  offset: 0, 0
+  index: -1
+bw_vfx_b
+  rotate: true
+  xy: 1058, 233
+  size: 540, 496
+  orig: 540, 496
+  offset: 0, 0
+  index: -1
+bw_vfx_c
+  rotate: true
+  xy: 1556, 233
+  size: 540, 317
+  orig: 540, 317
+  offset: 0, 0
+  index: -1
+bw_vfx_f
+  rotate: false
+  xy: 317, 12
+  size: 211, 191
+  orig: 211, 191
+  offset: 0, 0
+  index: -1
+bw_vfx_g
+  rotate: false
+  xy: 1187, 92
+  size: 138, 139
+  orig: 138, 139
+  offset: 0, 0
+  index: -1
+bw_yuanbao_pile
+  rotate: false
+  xy: 1057, 89
+  size: 128, 142
+  orig: 130, 145
+  offset: 1, 3
+  index: -1
+heidi
+  rotate: true
+  xy: 1875, 219
+  size: 38, 82
+  orig: 38, 82
+  offset: 0, 0
+  index: -1
+mw
+  rotate: false
+  xy: 746, 41
+  size: 309, 190
+  orig: 312, 193
+  offset: 1, 1
+  index: -1
+smw
+  rotate: true
+  xy: 2, 190
+  size: 583, 209
+  orig: 586, 211
+  offset: 1, 1
+  index: -1

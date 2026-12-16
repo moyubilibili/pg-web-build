@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "ca66d901-480c-49cd-b203-4ef780e37522",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": false,
+  "width": 610,
+  "height": 576,
+  "platformSettings": {},
+  "subMetas": {
+    "mf_mtp_coin_16": {
+      "ver": "1.0.4",
+      "uuid": "8dcc45d7-15d5-498f-b3c0-89d6b2fd05a6",
+      "rawTextureUuid": "ca66d901-480c-49cd-b203-4ef780e37522",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -3,
+      "offsetY": -2,
+      "trimX": 18,
+      "trimY": 20,
+      "width": 568,
+      "height": 540,
+      "rawWidth": 610,
+      "rawHeight": 576,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

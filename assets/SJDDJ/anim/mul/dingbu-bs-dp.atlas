@@ -1,0 +1,643 @@
+
+dingbu-bs-dp.png
+size: 1023,1011
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg_intro_01
+  rotate: false
+  xy: 2, 336
+  size: 368, 87
+  orig: 401, 98
+  offset: 3, 8
+  index: -1
+bg_intro_11
+  rotate: true
+  xy: 901, 128
+  size: 427, 98
+  orig: 433, 106
+  offset: 0, 5
+  index: -1
+bg_intro_25
+  rotate: false
+  xy: 782, 557
+  size: 239, 89
+  orig: 255, 96
+  offset: 1, 5
+  index: -1
+bg_intro_26
+  rotate: false
+  xy: 516, 984
+  size: 25, 25
+  orig: 27, 28
+  offset: 1, 2
+  index: -1
+bg_intro_27
+  rotate: true
+  xy: 928, 870
+  size: 139, 86
+  orig: 147, 98
+  offset: 3, 6
+  index: -1
+bg_intro_28
+  rotate: false
+  xy: 788, 926
+  size: 138, 83
+  orig: 153, 96
+  offset: 12, 7
+  index: -1
+bg_intro_29
+  rotate: true
+  xy: 789, 675
+  size: 145, 84
+  orig: 151, 94
+  offset: 3, 5
+  index: -1
+bg_intro_30
+  rotate: false
+  xy: 639, 842
+  size: 144, 83
+  orig: 155, 96
+  offset: 5, 7
+  index: -1
+bg_intro_31
+  rotate: false
+  xy: 638, 927
+  size: 148, 82
+  orig: 161, 96
+  offset: 6, 8
+  index: -1
+bg_intro_32
+  rotate: false
+  xy: 639, 737
+  size: 148, 83
+  orig: 161, 94
+  offset: 6, 5
+  index: -1
+bg_intro_37
+  rotate: false
+  xy: 2, 170
+  size: 695, 82
+  orig: 703, 96
+  offset: 2, 7
+  index: -1
+bg_intro_38
+  rotate: false
+  xy: 2, 86
+  size: 695, 82
+  orig: 703, 94
+  offset: 1, 6
+  index: -1
+bg_intro_39
+  rotate: false
+  xy: 2, 2
+  size: 697, 82
+  orig: 705, 96
+  offset: 2, 7
+  index: -1
+bg_intro_40
+  rotate: false
+  xy: 2, 254
+  size: 684, 80
+  orig: 705, 96
+  offset: 2, 8
+  index: -1
+bg_intro_41
+  rotate: false
+  xy: 2, 425
+  size: 676, 77
+  orig: 699, 88
+  offset: 2, 3
+  index: -1
+bg_intro_42
+  rotate: false
+  xy: 2, 504
+  size: 666, 65
+  orig: 691, 86
+  offset: 1, 9
+  index: -1
+bg_intro_43
+  rotate: false
+  xy: 2, 613
+  size: 637, 40
+  orig: 639, 42
+  offset: 1, 1
+  index: -1
+bg_intro_44
+  rotate: false
+  xy: 2, 613
+  size: 637, 40
+  orig: 639, 42
+  offset: 1, 1
+  index: -1
+bg_intro_45
+  rotate: false
+  xy: 2, 613
+  size: 637, 40
+  orig: 639, 42
+  offset: 1, 1
+  index: -1
+bg_intro_46
+  rotate: false
+  xy: 2, 613
+  size: 637, 40
+  orig: 639, 42
+  offset: 1, 1
+  index: -1
+bg_intro_47
+  rotate: false
+  xy: 2, 613
+  size: 637, 40
+  orig: 639, 42
+  offset: 1, 1
+  index: -1
+bg_intro_48
+  rotate: false
+  xy: 2, 571
+  size: 637, 40
+  orig: 639, 42
+  offset: 1, 1
+  index: -1
+bg_intro_49
+  rotate: false
+  xy: 2, 696
+  size: 636, 39
+  orig: 639, 42
+  offset: 2, 2
+  index: -1
+bg_intro_50
+  rotate: false
+  xy: 2, 655
+  size: 636, 39
+  orig: 639, 42
+  offset: 2, 2
+  index: -1
+bg_intro_51
+  rotate: false
+  xy: 2, 887
+  size: 635, 38
+  orig: 639, 42
+  offset: 2, 2
+  index: -1
+bg_intro_52
+  rotate: false
+  xy: 2, 847
+  size: 635, 38
+  orig: 639, 42
+  offset: 2, 2
+  index: -1
+bg_intro_53
+  rotate: false
+  xy: 2, 807
+  size: 635, 38
+  orig: 639, 42
+  offset: 2, 2
+  index: -1
+bg_intro_54
+  rotate: false
+  xy: 2, 767
+  size: 635, 38
+  orig: 639, 42
+  offset: 2, 2
+  index: -1
+bg_intro_55
+  rotate: false
+  xy: 2, 945
+  size: 634, 37
+  orig: 637, 40
+  offset: 1, 2
+  index: -1
+mult_2
+  rotate: true
+  xy: 875, 648
+  size: 107, 138
+  orig: 110, 142
+  offset: 1, 2
+  index: -1
+mult_x
+  rotate: true
+  xy: 785, 822
+  size: 102, 108
+  orig: 104, 112
+  offset: 2, 2
+  index: -1
+sb_vfx_b_add_00
+  rotate: true
+  xy: 895, 757
+  size: 111, 117
+  orig: 111, 117
+  offset: 0, 0
+  index: -1
+sb_vfx_b_add_01
+  rotate: false
+  xy: 641, 588
+  size: 139, 147
+  orig: 139, 147
+  offset: 0, 0
+  index: -1
+sb_vfx_b_add_02
+  rotate: true
+  xy: 680, 350
+  size: 205, 219
+  orig: 205, 219
+  offset: 0, 0
+  index: -1
+ui_mtp_bg_b
+  rotate: true
+  xy: 2, 991
+  size: 18, 512
+  orig: 18, 512
+  offset: 0, 0
+  index: -1
+
+dingbu-bs-dp2.png
+size: 1020,885
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg_intro_00
+  rotate: false
+  xy: 2, 550
+  size: 527, 136
+  orig: 533, 144
+  offset: 6, 5
+  index: -1
+bg_intro_12
+  rotate: false
+  xy: 2, 688
+  size: 500, 97
+  orig: 533, 108
+  offset: 32, 9
+  index: -1
+bg_intro_34
+  rotate: false
+  xy: 2, 170
+  size: 755, 106
+  orig: 765, 120
+  offset: 7, 6
+  index: -1
+bg_intro_35
+  rotate: false
+  xy: 2, 446
+  size: 751, 102
+  orig: 761, 118
+  offset: 6, 6
+  index: -1
+bg_intro_36
+  rotate: false
+  xy: 2, 787
+  size: 741, 96
+  orig: 759, 118
+  offset: 12, 8
+  index: -1
+bg_mtp_sweep_add_00
+  rotate: false
+  xy: 2, 278
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+bg_mtp_sweep_add_01
+  rotate: false
+  xy: 2, 2
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+sb_vfx_b_add_03
+  rotate: false
+  xy: 755, 379
+  size: 259, 251
+  orig: 259, 251
+  offset: 0, 0
+  index: -1
+sb_vfx_b_add_04
+  rotate: true
+  xy: 759, 108
+  size: 269, 259
+  orig: 269, 259
+  offset: 0, 0
+  index: -1
+sb_vfx_b_add_13
+  rotate: true
+  xy: 745, 632
+  size: 251, 255
+  orig: 251, 255
+  offset: 0, 0
+  index: -1
+
+dingbu-bs-dp3.png
+size: 889,938
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg_intro_33
+  rotate: true
+  xy: 666, 60
+  size: 876, 221
+  orig: 881, 232
+  offset: 0, 7
+  index: -1
+bns_intro_vfx_c_screen
+  rotate: false
+  xy: 2, 241
+  size: 662, 695
+  orig: 662, 695
+  offset: 0, 0
+  index: -1
+ui_mtp_glow_add
+  rotate: false
+  xy: 2, 2
+  size: 644, 237
+  orig: 644, 237
+  offset: 0, 0
+  index: -1
+
+dingbu-bs-dp4.png
+size: 958,1010
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg_intro_24
+  rotate: false
+  xy: 2, 2
+  size: 522, 168
+  orig: 525, 176
+  offset: 3, 6
+  index: -1
+bns_intro_vfx_b_add_03
+  rotate: false
+  xy: 494, 214
+  size: 452, 392
+  orig: 452, 392
+  offset: 0, 0
+  index: -1
+bns_intro_vfx_b_add_04
+  rotate: false
+  xy: 494, 608
+  size: 462, 400
+  orig: 462, 400
+  offset: 0, 0
+  index: -1
+bns_intro_vfx_b_add_05
+  rotate: false
+  xy: 2, 172
+  size: 474, 410
+  orig: 474, 410
+  offset: 0, 0
+  index: -1
+bns_intro_vfx_b_add_06
+  rotate: false
+  xy: 2, 584
+  size: 490, 424
+  orig: 490, 424
+  offset: 0, 0
+  index: -1
+
+dingbu-bs-dp5.png
+size: 976,972
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg_mtp_sweep_add_02
+  rotate: false
+  xy: 384, 370
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+bns_intro_vfx_b_add_02
+  rotate: false
+  xy: 380, 2
+  size: 428, 366
+  orig: 428, 366
+  offset: 0, 0
+  index: -1
+bns_intro_vfx_b_add_07
+  rotate: false
+  xy: 544, 538
+  size: 430, 432
+  orig: 430, 432
+  offset: 0, 0
+  index: -1
+bns_intro_vfx_b_add_08
+  rotate: true
+  xy: 2, 15
+  size: 378, 376
+  orig: 378, 376
+  offset: 0, 0
+  index: -1
+bns_intro_vfx_b_add_09
+  rotate: true
+  xy: 2, 395
+  size: 384, 380
+  orig: 384, 380
+  offset: 0, 0
+  index: -1
+ui_mtp_bg_a
+  rotate: false
+  xy: 2, 781
+  size: 540, 189
+  orig: 552, 198
+  offset: 7, 9
+  index: -1
+
+dingbu-bs-dp6.png
+size: 1005,950
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg_mtp_sweep_add_03
+  rotate: false
+  xy: 2, 782
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+bg_mtp_sweep_add_04
+  rotate: true
+  xy: 330, 248
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+bg_mtp_sweep_add_05
+  rotate: false
+  xy: 303, 80
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+bg_mtp_sweep_add_06
+  rotate: true
+  xy: 837, 2
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+bns_intro_vfx_b_add_00
+  rotate: true
+  xy: 2, 394
+  size: 386, 326
+  orig: 386, 326
+  offset: 0, 0
+  index: -1
+bns_intro_vfx_b_add_01
+  rotate: true
+  xy: 536, 536
+  size: 412, 348
+  orig: 412, 348
+  offset: 0, 0
+  index: -1
+sb_vfx_b_add_05
+  rotate: false
+  xy: 498, 259
+  size: 283, 275
+  orig: 283, 275
+  offset: 0, 0
+  index: -1
+sb_vfx_b_add_08
+  rotate: false
+  xy: 2, 91
+  size: 299, 301
+  orig: 299, 301
+  offset: 0, 0
+  index: -1
+
+dingbu-bs-dp7.png
+size: 872,1010
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg_mtp_sweep_add_07
+  rotate: false
+  xy: 2, 842
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+bg_mtp_sweep_add_08
+  rotate: false
+  xy: 2, 674
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+bg_mtp_sweep_add_09
+  rotate: false
+  xy: 2, 506
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+bg_mtp_sweep_add_10
+  rotate: false
+  xy: 2, 338
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+bg_mtp_sweep_add_11
+  rotate: true
+  xy: 536, 476
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+bg_mtp_sweep_add_12
+  rotate: false
+  xy: 2, 170
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+bg_mtp_sweep_add_13
+  rotate: true
+  xy: 704, 476
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+bg_mtp_sweep_add_14
+  rotate: false
+  xy: 2, 2
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+sb_vfx_b_add_07
+  rotate: false
+  xy: 536, 177
+  size: 297, 297
+  orig: 297, 297
+  offset: 0, 0
+  index: -1
+
+dingbu-bs-dp8.png
+size: 945,847
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg_mtp_sweep_add_15
+  rotate: true
+  xy: 2, 313
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+bg_mtp_sweep_add_16
+  rotate: true
+  xy: 170, 313
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+bg_mtp_sweep_add_17
+  rotate: true
+  xy: 338, 313
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+bg_mtp_sweep_add_18
+  rotate: true
+  xy: 506, 313
+  size: 532, 166
+  orig: 532, 166
+  offset: 0, 0
+  index: -1
+sb_vfx_b_add_06
+  rotate: true
+  xy: 2, 16
+  size: 295, 293
+  orig: 295, 293
+  offset: 0, 0
+  index: -1
+sb_vfx_b_add_09
+  rotate: true
+  xy: 674, 291
+  size: 287, 267
+  orig: 287, 267
+  offset: 0, 0
+  index: -1
+sb_vfx_b_add_10
+  rotate: true
+  xy: 568, 2
+  size: 287, 267
+  orig: 287, 267
+  offset: 0, 0
+  index: -1
+sb_vfx_b_add_11
+  rotate: true
+  xy: 297, 22
+  size: 289, 269
+  orig: 289, 269
+  offset: 0, 0
+  index: -1
+sb_vfx_b_add_12
+  rotate: true
+  xy: 674, 580
+  size: 265, 269
+  orig: 265, 269
+  offset: 0, 0
+  index: -1

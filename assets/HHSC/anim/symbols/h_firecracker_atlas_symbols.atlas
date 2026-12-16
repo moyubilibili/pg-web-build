@@ -1,0 +1,90 @@
+
+h_firecracker_atlas_symbols.png
+size: 501,533
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+h_firecracker_cracker_L_01
+  rotate: false
+  xy: 412, 398
+  size: 87, 133
+  orig: 88, 134
+  offset: 0, 0
+  index: -1
+h_firecracker_cracker_L_01_glow
+  rotate: true
+  xy: 415, 283
+  size: 113, 81
+  orig: 115, 83
+  offset: 1, 1
+  index: -1
+h_firecracker_cracker_L_02
+  rotate: false
+  xy: 187, 2
+  size: 118, 126
+  orig: 118, 126
+  offset: 0, 0
+  index: -1
+h_firecracker_cracker_L_02_glow
+  rotate: true
+  xy: 307, 8
+  size: 124, 75
+  orig: 126, 77
+  offset: 1, 1
+  index: -1
+h_firecracker_cracker_R_01
+  rotate: true
+  xy: 415, 175
+  size: 106, 76
+  orig: 107, 78
+  offset: 1, 1
+  index: -1
+h_firecracker_cracker_R_01_glow
+  rotate: false
+  xy: 187, 130
+  size: 92, 138
+  orig: 94, 140
+  offset: 1, 1
+  index: -1
+h_firecracker_cracker_R_02
+  rotate: true
+  xy: 384, 14
+  size: 118, 70
+  orig: 118, 70
+  offset: 0, 0
+  index: -1
+h_firecracker_cracker_R_02_glow
+  rotate: true
+  xy: 282, 197
+  size: 122, 131
+  orig: 124, 133
+  offset: 1, 1
+  index: -1
+h_firecracker_rope_head
+  rotate: false
+  xy: 281, 134
+  size: 119, 61
+  orig: 119, 61
+  offset: 0, 0
+  index: -1
+h_firecracker_rope_main
+  rotate: false
+  xy: 282, 321
+  size: 128, 210
+  orig: 129, 211
+  offset: 1, 1
+  index: -1
+h_firecracker_rope_main_glow
+  rotate: false
+  xy: 2, 12
+  size: 183, 256
+  orig: 183, 256
+  offset: 0, 0
+  index: -1
+h_firecracker_shdw
+  rotate: false
+  xy: 2, 270
+  size: 278, 261
+  orig: 278, 261
+  offset: 0, 0
+  index: -1

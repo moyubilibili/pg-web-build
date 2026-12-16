@@ -1,0 +1,230 @@
+
+mianfei-start.png
+size: 875,700
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg_top_glow_add
+  rotate: true
+  xy: 501, 330
+  size: 368, 372
+  orig: 368, 372
+  offset: 0, 0
+  index: -1
+bl_vfx_a_screen_00
+  rotate: false
+  xy: 271, 484
+  size: 228, 214
+  orig: 228, 214
+  offset: 0, 0
+  index: -1
+bl_vfx_a_screen_01
+  rotate: true
+  xy: 2, 2
+  size: 480, 496
+  orig: 480, 496
+  offset: 0, 0
+  index: -1
+bl_vfx_b_screen
+  rotate: false
+  xy: 42, 598
+  size: 227, 100
+  orig: 227, 100
+  offset: 0, 0
+  index: -1
+bl_vfx_c_add
+  rotate: true
+  xy: 2, 662
+  size: 36, 38
+  orig: 36, 38
+  offset: 0, 0
+  index: -1
+
+mianfei-start2.png
+size: 1000,987
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_bg
+  rotate: false
+  xy: 2, 2
+  size: 454, 983
+  orig: 454, 983
+  offset: 0, 0
+  index: -1
+bl_vfx_a_screen_04
+  rotate: false
+  xy: 458, 395
+  size: 540, 590
+  orig: 540, 590
+  offset: 0, 0
+  index: -1
+
+mianfei-start3.png
+size: 576,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_a_screen_02
+  rotate: true
+  xy: 2, 2
+  size: 540, 572
+  orig: 540, 572
+  offset: 0, 0
+  index: -1
+
+mianfei-start4.png
+size: 586,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_a_screen_03
+  rotate: true
+  xy: 2, 2
+  size: 540, 582
+  orig: 540, 582
+  offset: 0, 0
+  index: -1
+
+mianfei-start5.png
+size: 544,594
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_a_screen_05
+  rotate: false
+  xy: 2, 2
+  size: 540, 590
+  orig: 540, 590
+  offset: 0, 0
+  index: -1
+
+mianfei-start6.png
+size: 544,594
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_a_screen_06
+  rotate: false
+  xy: 2, 2
+  size: 540, 590
+  orig: 540, 590
+  offset: 0, 0
+  index: -1
+
+mianfei-start7.png
+size: 544,594
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_a_screen_07
+  rotate: false
+  xy: 2, 2
+  size: 540, 590
+  orig: 540, 590
+  offset: 0, 0
+  index: -1
+
+mianfei-start8.png
+size: 544,594
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_a_screen_08
+  rotate: false
+  xy: 2, 2
+  size: 540, 590
+  orig: 540, 590
+  offset: 0, 0
+  index: -1
+
+mianfei-start9.png
+size: 544,594
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_a_screen_09
+  rotate: false
+  xy: 2, 2
+  size: 540, 590
+  orig: 540, 590
+  offset: 0, 0
+  index: -1
+
+mianfei-start10.png
+size: 544,594
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_a_screen_10
+  rotate: false
+  xy: 2, 2
+  size: 540, 590
+  orig: 540, 590
+  offset: 0, 0
+  index: -1
+
+mianfei-start11.png
+size: 544,594
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_a_screen_11
+  rotate: false
+  xy: 2, 2
+  size: 540, 590
+  orig: 540, 590
+  offset: 0, 0
+  index: -1
+
+mianfei-start12.png
+size: 544,594
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_a_screen_12
+  rotate: false
+  xy: 2, 2
+  size: 540, 590
+  orig: 540, 590
+  offset: 0, 0
+  index: -1
+
+mianfei-start13.png
+size: 544,594
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_a_screen_13
+  rotate: false
+  xy: 2, 2
+  size: 540, 590
+  orig: 540, 590
+  offset: 0, 0
+  index: -1
+
+mianfei-start14.png
+size: 544,594
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_a_screen_14
+  rotate: false
+  xy: 2, 2
+  size: 540, 590
+  orig: 540, 590
+  offset: 0, 0
+  index: -1
+
+mianfei-start15.png
+size: 544,594
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bl_vfx_a_screen_15
+  rotate: false
+  xy: 2, 2
+  size: 540, 590
+  orig: 540, 590
+  offset: 0, 0
+  index: -1
