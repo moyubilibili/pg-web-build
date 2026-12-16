@@ -97,6 +97,86 @@ var exp_JYMT_TestServer = function () {
           score: o.base,
           double: o.mul
         };
+        if (typeof gConfig !== "undefined" && gConfig.unlimitedGold) {
+          var self = this;
+          var cfg = $JYMT_config.JYMT_config;
+          var bet = e;
+          var it = cfg.item_type;
+          var mt = cfg.item_mul;
+          var W = cfg.w, H = cfg.h;
+          var L = self._local;
+          if (!L) L = self._local = { inFree: false, freeLeft: 0 };
+          var isFree = L.inFree;
+          var paySyms = Object.keys(mt).map(Number);
+          var dup = it.duobao, freeSym = it.free, wildSym = it.wild;
+          var wts = [];
+          paySyms.sort(function (a, b) {
+            var ma = 0, mb = 0;
+            for (var k in mt[a]) ma = Math.max(ma, mt[a][k]);
+            for (var k2 in mt[b]) mb = Math.max(mb, mt[b][k2]);
+            return mb - ma;
+          });
+          for (var wi = 0; wi < paySyms.length; wi++) wts.push([paySyms[wi], Math.max(3, 10 - wi)]);
+          wts.push([dup, 2]);
+          wts.push([wildSym, 2]);
+          var wsum = 0;
+          for (wi = 0; wi < wts.length; wi++) wsum += wts[wi][1];
+          var rndSym = function () {
+            var x = Math.random() * wsum;
+            for (var i2 = 0; i2 < wts.length; i2++) { x -= wts[i2][1]; if (x < 0) return wts[i2][0]; }
+            return paySyms[0];
+          };
+          var map = [], c, r;
+          for (c = 0; c < W; c++) { var col = []; for (r = 0; r < H; r++) col.push(rndSym()); map.push(col); }
+          var scCount = 0;
+          for (c = 0; c < W; c++) for (r = 0; r < H; r++) if (map[c][r] === dup) scCount++;
+          var triggerFree = !isFree && scCount >= 3;
+          var score = {}, logoLine = {}, win = 0;
+          if (Math.random() < 0.6) {
+            var sym = paySyms[Math.floor(Math.random() * paySyms.length)];
+            var cnt = 3 + Math.floor(Math.random() * 4);
+            var keys = Object.keys(mt[sym]);
+            var maxcnt = Number(keys[keys.length - 1]);
+            if (cnt > maxcnt) cnt = maxcnt;
+            var row = Math.floor(Math.random() * H);
+            for (c = 0; c < cnt; c++) map[c][row] = sym;
+            win = Math.round((mt[sym][cnt] || 1) * bet / 8);
+            score[sym] = win;
+            logoLine[sym] = cnt;
+          }
+          var freeVal = 0, getfreeVal = 0;
+          if (isFree) {
+            if (L.freeLeft <= 0) L.inFree = false; else L.freeLeft--;
+          } else if (triggerFree) {
+            freeVal = 10;
+            L.inFree = true;
+            L.freeLeft = 9;
+          }
+          if (L.balance == null) {
+            L.balance = 200;
+            try { if (typeof gPlayer != "undefined" && gPlayer.getInfo) { var gg = Number(gPlayer.getInfo("gold")); if (gg > 0) L.balance = gg; } } catch (e9) {}
+          }
+          if (!isFree) {
+            if (L.balance < bet) L.balance = 200;
+            L.balance -= bet;
+          }
+          L.balance += win;
+          var localData = {
+            map: map,
+            score: score,
+            logo_line: logoLine,
+            free: freeVal,
+            getfree: getfreeVal,
+            free_coin: freeSym,
+            user_gold: L.balance,
+            all_score: win,
+            all_free: 0
+          };
+          setTimeout(function () {
+            gEvent.emit(cfg.msg.start, { status: 1, data: localData });
+          }, 250);
+          return [2];
+        }
         return [2, gNetWork.send($JYMT_config.JYMT_config.msg.start, r)];
       });
     });
