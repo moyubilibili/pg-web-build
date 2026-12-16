@@ -136,6 +136,119 @@ var exp_DOUJI_data = function () {
           score: i.base,
           double: i.mul
         };
+        if (typeof gConfig !== "undefined" && gConfig.unlimitedGold) {
+          var self = this;
+          var cfg = $DOUJI_config.DOUJI_config;
+          var bet = e;
+          var it = cfg.item_type;
+          var mt = cfg.item_mul;
+          var W = cfg.w, H = cfg.h;
+          var L = self._local;
+          if (!L) L = self._local = { freeLeft: 0, inFree: false };
+          var isFree = L.inFree;
+          var scatterSym = it.it_scatter;
+          var paySyms = [];
+          for (var pk in mt) { paySyms.push(Number(pk)); }
+          paySyms.sort(function (a, b) {
+            var ma = 0, mb = 0;
+            for (var k in mt[a]) ma = Math.max(ma, mt[a][k]);
+            for (var k2 in mt[b]) mb = Math.max(mb, mt[b][k2]);
+            return mb - ma;
+          });
+          var wts = [];
+          for (var wi = 0; wi < paySyms.length; wi++) wts.push([paySyms[wi], Math.max(3, 10 - wi)]);
+          wts.push([scatterSym, 6]);
+          var wsum = 0;
+          for (wi = 0; wi < wts.length; wi++) wsum += wts[wi][1];
+          var rndSym = function () {
+            var x = Math.random() * wsum;
+            for (var i2 = 0; i2 < wts.length; i2++) { x -= wts[i2][1]; if (x < 0) return wts[i2][0]; }
+            return paySyms[0];
+          };
+          var heights = [];
+          for (var hh = 0; hh < W; hh++) heights.push(H - ((hh === 0 || hh === W - 1) ? 1 : 0));
+          var makeGrid = function () {
+            var g = [], c, rr;
+            for (c = 0; c < W; c++) { var col = []; for (rr = 0; rr < heights[c]; rr++) col.push(rndSym()); g.push(col); }
+            return g;
+          };
+          var evalWays = function (g) {
+            var cells = [], amount = 0;
+            for (var qi = 0; qi < paySyms.length; qi++) {
+              var sym = paySyms[qi], cnts = [];
+              for (var c = 0; c < W; c++) {
+                var cnt = 0;
+                for (var rr = 0; rr < g[c].length; rr++) { if (g[c][rr] === sym) cnt++; }
+                if (cnt === 0) break;
+                cnts.push(cnt);
+              }
+              if (cnts.length >= 3) {
+                var ways = 1;
+                for (var ci = 0; ci < cnts.length; ci++) ways *= cnts[ci];
+                amount += (mt[sym][cnts.length] || 0) * ways;
+                for (var c2 = 0; c2 < cnts.length; c2++) for (var r2 = 0; r2 < g[c2].length; r2++) {
+                  if (g[c2][r2] === sym) cells.push([c2, r2]);
+                }
+              }
+            }
+            return { amount: amount, cells: cells };
+          };
+          var steps = [], scores = [], diss = [], totalWin = 0, guard = 0;
+          var grid = makeGrid();
+          var scCount = 0;
+          for (var c3 = 0; c3 < W; c3++) for (var r3 = 0; r3 < grid[c3].length; r3++) if (grid[c3][r3] === scatterSym) scCount++;
+          var triggerFree = !isFree && scCount >= 3;
+          while (true) {
+            var ev = evalWays(grid);
+            steps.push(grid);
+            if (ev.cells.length > 0 && guard < 6) {
+              var w = Math.round(ev.amount * bet / 10);
+              scores.push(w); totalWin += w;
+              var pos = [];
+              for (var pi = 0; pi < ev.cells.length; pi++) pos.push(ev.cells[pi][0] * 10 + ev.cells[pi][1]);
+              diss.push(pos);
+              guard++;
+              grid = makeGrid();
+            } else {
+              scores.push(0);
+              break;
+            }
+          }
+          var freeVal = 0, getfreeVal = 0;
+          if (isFree) {
+            freeVal = L.freeLeft;
+            if (L.freeLeft <= 0) L.inFree = false; else L.freeLeft--;
+          } else if (triggerFree) {
+            freeVal = 10;
+            L.inFree = true;
+            L.freeLeft = 9;
+          }
+          if (L.balance == null) {
+            L.balance = 200;
+            try { if (typeof gPlayer != "undefined" && gPlayer.getInfo) { var gg = Number(gPlayer.getInfo("gold")); if (gg > 0) L.balance = gg; } } catch (e9) {}
+          }
+          if (!isFree) {
+            if (L.balance < bet) L.balance = 200;
+            L.balance -= bet;
+          }
+          L.balance += totalWin;
+          var disArr = diss.slice();
+          disArr.push([]);
+          var localData = {
+            map: steps,
+            disappear: disArr,
+            score: scores,
+            free: freeVal,
+            getfree: getfreeVal,
+            user_gold: L.balance,
+            all_score: totalWin,
+            all_free: 0
+          };
+          setTimeout(function () {
+            gEvent.emit(cfg.msg.start, { status: 1, data: localData });
+          }, 250);
+          return [2];
+        }
         return [2, gNetWork.send($DOUJI_config.DOUJI_config.msg.start, c)];
       });
     });
