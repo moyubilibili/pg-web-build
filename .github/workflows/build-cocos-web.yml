@@ -13,6 +13,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Prepare Cocos settings (skip first-run language dialog)
+        shell: pwsh
+        run: |
+          $dir = Join-Path $env:USERPROFILE ".CocosCreator"
+          New-Item -ItemType Directory -Force -Path $dir | Out-Null
+          '{"language":"zh"}' | Out-File -FilePath (Join-Path $dir "settings.json") -Encoding ascii
+          Write-Host "settings written: $dir\settings.json"
+
       - name: Download Cocos Creator 2.4.5
         shell: pwsh
         run: |
@@ -20,10 +28,10 @@ jobs:
           Write-Host "Downloading $url ..."
           Invoke-WebRequest -Uri $url -OutFile "$env:RUNNER_TEMP\cc.zip"
           Expand-Archive -Path "$env:RUNNER_TEMP\cc.zip" -DestinationPath "$env:RUNNER_TEMP\cc" -Force
-          Get-ChildItem "$env:RUNNER_TEMP\cc" | Select-Object -First 5 Name
 
       - name: Build web-mobile
         shell: pwsh
+        timeout-minutes: 30
         run: |
           $exe = Join-Path $env:RUNNER_TEMP "cc\CocosCreator.exe"
           Write-Host "exe: $exe"
