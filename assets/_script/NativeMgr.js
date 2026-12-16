@@ -32,10 +32,10 @@ var exp_NativeMgr = function () {
   };
   _ctor.prototype.deviceCode = function () {
     var e = "";
-    if (cc.sys.os === cc.sys.OS_ANDROID) {
+    if (cc.sys.isNative && cc.sys.os === cc.sys.OS_ANDROID) {
       e = jsb.reflection.callStaticMethod(this.androidPath, "deviceCode", "()Ljava/lang/String;");
     } else {
-      cc.sys.os === cc.sys.OS_IOS && (e = jsb.reflection.callStaticMethod(this.className, "deviceCode"));
+      cc.sys.isNative && cc.sys.os === cc.sys.OS_IOS && (e = jsb.reflection.callStaticMethod(this.className, "deviceCode"));
     }
     e && "null" != e && "undefined" != e || (e = gHelper.createUUID());
     return e;
