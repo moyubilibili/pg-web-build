@@ -56,8 +56,61 @@ var exp_Hall = function (e) {
       e.bank.string = t.bank || 0;
     }, this);
   };
+  _ctor.prototype.applyTheme = function () {
+    var node = this.node;
+    var size = cc.winSize;
+    var canvas = cc.find("Canvas") || node.parent;
+    var bg = canvas.getChildByName("qh_theme_bg");
+    if (!bg) {
+      bg = new cc.Node("qh_theme_bg");
+      bg.parent = canvas;
+      bg.zIndex = -100000;
+      bg.setSiblingIndex(0);
+      bg.setContentSize(size.width, size.height);
+      var gr = bg.addComponent(cc.Graphics);
+      gr.fillColor = cc.color(8, 18, 40);
+      gr.rect(-size.width / 2, -size.height / 2, size.width, size.height);
+      gr.fill();
+      gr.fillColor = cc.color(12, 30, 62);
+      gr.rect(-size.width / 2, size.height / 2 - 420, size.width, 420);
+      gr.fill();
+      gr.fillColor = cc.color(15, 40, 84);
+      gr.rect(-size.width / 2, -size.height / 2, size.width, 180);
+      gr.fill();
+    }
+    var oldBg = node.getChildByName("bg");
+    if (oldBg) oldBg.active = false;
+    var logo = node.getChildByName("logo1");
+    if (logo) logo.active = false;
+    var top = node.getChildByName("top");
+    if (top) top.active = false;
+    var title = node.getChildByName("qh_title");
+    if (!title) {
+      title = new cc.Node("qh_title");
+      title.parent = node;
+      title.zIndex = 10000;
+      title.y = 618;
+      var lb = title.addComponent(cc.Label);
+      lb.string = "\u79cb\u534e\u7fbd\u843d\u5a31\u4e50\u57ce";
+      lb.fontSize = 34;
+      lb.lineHeight = 40;
+      lb.horizontalAlign = cc.Label.HorizontalAlign.CENTER;
+      title.color = cc.color(233, 208, 150);
+      var sub = new cc.Node("qh_sub");
+      sub.parent = node;
+      sub.zIndex = 10000;
+      sub.y = 588;
+      var lb2 = sub.addComponent(cc.Label);
+      lb2.string = "QIU HUA YU LUO  \u00b7  CASINO";
+      lb2.fontSize = 12;
+      lb2.lineHeight = 14;
+      lb2.horizontalAlign = cc.Label.HorizontalAlign.CENTER;
+      sub.color = cc.color(120, 160, 220);
+    }
+  };
   _ctor.prototype.init = function (e) {
     var t = this;
+    this.applyTheme();
     gAudio.playMusic("sound/hall_bgm");
     gPlayer.setPos($PlayerInfoMgr.PlayerPos.hall);
     this.initTypeSelet();
