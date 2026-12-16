@@ -134,7 +134,7 @@ var exp_HHSC_TestServer = function () {
             if (allWild && (mt[wildSym][3] || 0) > best) best = mt[wildSym][3] || 0;
             if (best > 0) {
               var w = Math.round(best * bet / 10);
-              lineWin[li] = w;
+              lineWin[lines.length - 1 - li] = w;
               totalWin += w;
             }
           }

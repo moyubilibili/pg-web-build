@@ -100,6 +100,96 @@ var exp_BJNTT_TestServer = function () {
           score: o.base,
           double: o.mul
         };
+        if (typeof gConfig !== "undefined" && gConfig.unlimitedGold) {
+          var self = this;
+          var cfg = $BJNTT_config.BJNTT_config;
+          var bet = e;
+          var it = cfg.item_type;
+          var mt = cfg.item_mul;
+          var W = cfg.w, H = cfg.h;
+          var L = self._local;
+          if (!L) L = self._local = { inFree: false, freeLeft: 0 };
+          var isFree = L.inFree;
+          var wildSym = it.wild, scatterSym = it.duobao;
+          var paySyms = [];
+          for (var pk in mt) { if (Number(pk) !== wildSym) paySyms.push(Number(pk)); }
+          paySyms.sort(function (a, b) {
+            var ma = 0, mb = 0;
+            for (var k in mt[a]) ma = Math.max(ma, mt[a][k]);
+            for (var k2 in mt[b]) mb = Math.max(mb, mt[b][k2]);
+            return mb - ma;
+          });
+          var wts = [];
+          for (var wi = 0; wi < paySyms.length; wi++) wts.push([paySyms[wi], Math.max(3, 10 - wi)]);
+          wts.push([scatterSym, 6]);
+          var wsum = 0;
+          for (wi = 0; wi < wts.length; wi++) wsum += wts[wi][1];
+          var rndSym = function () {
+            var x = Math.random() * wsum;
+            for (var i2 = 0; i2 < wts.length; i2++) { x -= wts[i2][1]; if (x < 0) return wts[i2][0]; }
+            return paySyms[0];
+          };
+          var map = [], c, r;
+          for (c = 0; c < W; c++) { var col = []; for (r = 0; r < H; r++) col.push(rndSym()); map.push(col); }
+          var glines = cfg.line || [];
+          var lineWin = {}, scoreWin = {}, totalWin = 0;
+          for (var li = 0; li < glines.length; li++) {
+            var ln = glines[li];
+            var bestAmt = 0;
+            for (var si = 0; si < paySyms.length; si++) {
+              var s = paySyms[si], cnt = 0;
+              for (c = 0; c < W; c++) {
+                var v = map[c][ln[c]];
+                if (v === s || v === wildSym) cnt++; else break;
+              }
+              if (cnt >= 3) {
+                var amt = (mt[s][cnt] || 0);
+                if (amt > bestAmt) bestAmt = amt;
+              }
+            }
+            if (bestAmt > 0) {
+              var w = Math.round(bestAmt * bet / 10);
+              var key = String(glines.length - 1 - li);
+              lineWin[key] = li;
+              scoreWin[key] = w;
+              totalWin += w;
+            }
+          }
+          var scCount = 0;
+          for (c = 0; c < W; c++) for (r = 0; r < H; r++) if (map[c][r] === scatterSym) scCount++;
+          var freeVal = 0, getfreeVal = 0;
+          if (isFree) {
+            if (L.freeLeft <= 0) L.inFree = false; else L.freeLeft--;
+          } else if (scCount >= 3) {
+            freeVal = 10;
+            L.inFree = true;
+            L.freeLeft = 9;
+          }
+          if (L.balance == null) {
+            L.balance = 200;
+            try { if (typeof gPlayer != "undefined" && gPlayer.getInfo) { var gg = Number(gPlayer.getInfo("gold")); if (gg > 0) L.balance = gg; } } catch (e9) {}
+          }
+          if (!isFree) {
+            if (L.balance < bet) L.balance = 200;
+            L.balance -= bet;
+          }
+          L.balance += totalWin;
+          var localData = {
+            map: map,
+            line: lineWin,
+            score: scoreWin,
+            map_double: 1,
+            free: freeVal,
+            getfree: getfreeVal,
+            user_gold: L.balance,
+            all_score: totalWin,
+            all_free: 0
+          };
+          setTimeout(function () {
+            gEvent.emit(cfg.msg.start, { status: 1, data: localData });
+          }, 250);
+          return [2];
+        }
         return [2, gNetWork.send($BJNTT_config.BJNTT_config.msg.start, l)];
       });
     });
