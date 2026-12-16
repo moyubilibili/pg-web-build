@@ -1,0 +1,788 @@
+
+zj_mianfei.png
+size: 948,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fsw
+  rotate: false
+  xy: 2, 770
+  size: 527, 130
+  orig: 529, 132
+  offset: 1, 1
+  index: -1
+gfs_vfx_a_add
+  rotate: false
+  xy: 723, 696
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_00
+  rotate: false
+  xy: 2, 932
+  size: 98, 90
+  orig: 98, 90
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_01
+  rotate: false
+  xy: 712, 898
+  size: 134, 124
+  orig: 134, 124
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_02
+  rotate: false
+  xy: 531, 716
+  size: 190, 180
+  orig: 190, 180
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_03
+  rotate: false
+  xy: 204, 554
+  size: 218, 214
+  orig: 218, 214
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_04
+  rotate: false
+  xy: 424, 486
+  size: 228, 228
+  orig: 228, 228
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_42
+  rotate: false
+  xy: 234, 254
+  size: 238, 230
+  orig: 238, 230
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_00
+  rotate: true
+  xy: 654, 466
+  size: 228, 230
+  orig: 228, 230
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_01
+  rotate: true
+  xy: 2, 324
+  size: 228, 230
+  orig: 228, 230
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_02
+  rotate: false
+  xy: 474, 234
+  size: 230, 230
+  orig: 230, 230
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_03
+  rotate: false
+  xy: 706, 234
+  size: 230, 230
+  orig: 230, 230
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_04
+  rotate: true
+  xy: 2, 90
+  size: 232, 230
+  orig: 232, 230
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_05
+  rotate: false
+  xy: 234, 22
+  size: 234, 230
+  orig: 234, 230
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_06
+  rotate: false
+  xy: 470, 2
+  size: 236, 230
+  orig: 236, 230
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_07
+  rotate: false
+  xy: 708, 2
+  size: 238, 230
+  orig: 238, 230
+  offset: 0, 0
+  index: -1
+gfs_vfx_f_add
+  rotate: false
+  xy: 2, 568
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+gfs_vfx_g_screen_00
+  rotate: false
+  xy: 346, 902
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+gfs_vfx_g_screen_01
+  rotate: false
+  xy: 468, 902
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+gfs_vfx_g_screen_02
+  rotate: false
+  xy: 590, 902
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+gfs_vfx_g_screen_03
+  rotate: false
+  xy: 224, 908
+  size: 120, 114
+  orig: 120, 114
+  offset: 0, 0
+  index: -1
+gfs_vfx_g_screen_04
+  rotate: false
+  xy: 102, 914
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+
+zj_mianfei2.png
+size: 970,944
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gfs_vfx_c_screen_05
+  rotate: false
+  xy: 728, 478
+  size: 238, 232
+  orig: 238, 232
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_06
+  rotate: false
+  xy: 728, 240
+  size: 240, 236
+  orig: 240, 236
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_07
+  rotate: false
+  xy: 2, 8
+  size: 240, 236
+  orig: 240, 236
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_12
+  rotate: false
+  xy: 244, 8
+  size: 240, 236
+  orig: 240, 236
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_13
+  rotate: false
+  xy: 486, 8
+  size: 240, 236
+  orig: 240, 236
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_14
+  rotate: false
+  xy: 728, 2
+  size: 240, 236
+  orig: 240, 236
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_08
+  rotate: false
+  xy: 2, 712
+  size: 238, 230
+  orig: 238, 230
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_09
+  rotate: false
+  xy: 242, 712
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_10
+  rotate: false
+  xy: 484, 712
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_11
+  rotate: false
+  xy: 726, 712
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_12
+  rotate: false
+  xy: 2, 246
+  size: 240, 232
+  orig: 240, 232
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_13
+  rotate: false
+  xy: 244, 246
+  size: 240, 232
+  orig: 240, 232
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_14
+  rotate: false
+  xy: 486, 246
+  size: 240, 232
+  orig: 240, 232
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_15
+  rotate: false
+  xy: 2, 480
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_16
+  rotate: false
+  xy: 244, 480
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+gfs_vfx_e_screen_17
+  rotate: false
+  xy: 486, 480
+  size: 240, 230
+  orig: 240, 230
+  offset: 0, 0
+  index: -1
+
+zj_mianfei3.png
+size: 970,966
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gfs_vfx_c_screen_08
+  rotate: false
+  xy: 2, 726
+  size: 240, 238
+  orig: 240, 238
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_09
+  rotate: false
+  xy: 244, 726
+  size: 240, 238
+  orig: 240, 238
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_10
+  rotate: false
+  xy: 486, 726
+  size: 240, 238
+  orig: 240, 238
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_11
+  rotate: false
+  xy: 728, 726
+  size: 240, 238
+  orig: 240, 238
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_15
+  rotate: false
+  xy: 2, 486
+  size: 240, 238
+  orig: 240, 238
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_16
+  rotate: false
+  xy: 244, 486
+  size: 240, 238
+  orig: 240, 238
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_17
+  rotate: false
+  xy: 486, 486
+  size: 240, 238
+  orig: 240, 238
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_18
+  rotate: false
+  xy: 728, 486
+  size: 240, 238
+  orig: 240, 238
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_19
+  rotate: false
+  xy: 2, 246
+  size: 240, 238
+  orig: 240, 238
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_20
+  rotate: false
+  xy: 244, 246
+  size: 240, 238
+  orig: 240, 238
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_21
+  rotate: false
+  xy: 486, 244
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_22
+  rotate: false
+  xy: 728, 244
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_23
+  rotate: false
+  xy: 2, 4
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_24
+  rotate: false
+  xy: 244, 4
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_25
+  rotate: false
+  xy: 486, 2
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_26
+  rotate: false
+  xy: 728, 2
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+
+zj_mianfei4.png
+size: 976,998
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gfs_particle_a_add_03
+  rotate: false
+  xy: 326, 6
+  size: 324, 489
+  orig: 324, 489
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_04
+  rotate: false
+  xy: 324, 497
+  size: 318, 499
+  orig: 318, 499
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_05
+  rotate: false
+  xy: 2, 497
+  size: 320, 499
+  orig: 320, 499
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_06
+  rotate: false
+  xy: 652, 14
+  size: 322, 489
+  orig: 322, 489
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_07
+  rotate: false
+  xy: 644, 505
+  size: 322, 491
+  orig: 322, 491
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_08
+  rotate: false
+  xy: 2, 2
+  size: 322, 493
+  orig: 322, 493
+  offset: 0, 0
+  index: -1
+
+zj_mianfei5.png
+size: 980,944
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gfs_particle_a_add_09
+  rotate: false
+  xy: 2, 463
+  size: 324, 479
+  orig: 324, 479
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_10
+  rotate: false
+  xy: 328, 24
+  size: 324, 457
+  orig: 324, 457
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_11
+  rotate: false
+  xy: 654, 485
+  size: 324, 457
+  orig: 324, 457
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_12
+  rotate: false
+  xy: 654, 26
+  size: 324, 457
+  orig: 324, 457
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_13
+  rotate: false
+  xy: 2, 2
+  size: 324, 459
+  orig: 324, 459
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_14
+  rotate: false
+  xy: 328, 483
+  size: 324, 459
+  orig: 324, 459
+  offset: 0, 0
+  index: -1
+
+zj_mianfei6.png
+size: 786,786
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gfs_vfx_b_screen_03
+  rotate: false
+  xy: 2, 394
+  size: 390, 390
+  orig: 390, 390
+  offset: 0, 0
+  index: -1
+gfs_vfx_b_screen_04
+  rotate: false
+  xy: 2, 2
+  size: 390, 390
+  orig: 390, 390
+  offset: 0, 0
+  index: -1
+gfs_vfx_b_screen_05
+  rotate: false
+  xy: 394, 394
+  size: 390, 390
+  orig: 390, 390
+  offset: 0, 0
+  index: -1
+gfs_vfx_b_screen_06
+  rotate: false
+  xy: 394, 2
+  size: 390, 390
+  orig: 390, 390
+  offset: 0, 0
+  index: -1
+
+zj_mianfei7.png
+size: 878,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gfs_vfx_b_screen_07
+  rotate: false
+  xy: 2, 632
+  size: 390, 390
+  orig: 390, 390
+  offset: 0, 0
+  index: -1
+gfs_vfx_b_screen_08
+  rotate: false
+  xy: 2, 240
+  size: 390, 390
+  orig: 390, 390
+  offset: 0, 0
+  index: -1
+gfs_vfx_b_screen_09
+  rotate: false
+  xy: 394, 632
+  size: 390, 390
+  orig: 390, 390
+  offset: 0, 0
+  index: -1
+gfs_vfx_b_screen_10
+  rotate: false
+  xy: 394, 244
+  size: 390, 386
+  orig: 390, 386
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_27
+  rotate: false
+  xy: 394, 2
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_28
+  rotate: false
+  xy: 636, 2
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+
+zj_mianfei8.png
+size: 970,1011
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gfs_particle_a_add_00
+  rotate: false
+  xy: 512, 2
+  size: 292, 281
+  orig: 292, 281
+  offset: 0, 0
+  index: -1
+gfs_vfx_b_screen_00
+  rotate: true
+  xy: 244, 23
+  size: 260, 266
+  orig: 260, 266
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_29
+  rotate: false
+  xy: 2, 769
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_30
+  rotate: false
+  xy: 244, 769
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_31
+  rotate: false
+  xy: 486, 769
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_32
+  rotate: false
+  xy: 728, 769
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_33
+  rotate: false
+  xy: 2, 527
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_34
+  rotate: false
+  xy: 244, 527
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_35
+  rotate: false
+  xy: 486, 527
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_36
+  rotate: false
+  xy: 728, 527
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_37
+  rotate: false
+  xy: 2, 285
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_38
+  rotate: false
+  xy: 244, 285
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_39
+  rotate: false
+  xy: 486, 285
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_40
+  rotate: false
+  xy: 728, 285
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+gfs_vfx_c_screen_41
+  rotate: false
+  xy: 2, 43
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+
+zj_mianfei9.png
+size: 980,847
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gfs_particle_a_add_01
+  rotate: false
+  xy: 654, 460
+  size: 324, 385
+  orig: 324, 385
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_02
+  rotate: false
+  xy: 2, 392
+  size: 324, 453
+  orig: 324, 453
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_15
+  rotate: false
+  xy: 328, 440
+  size: 324, 405
+  orig: 324, 405
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_16
+  rotate: false
+  xy: 654, 79
+  size: 324, 379
+  orig: 324, 379
+  offset: 0, 0
+  index: -1
+gfs_vfx_b_screen_02
+  rotate: false
+  xy: 2, 2
+  size: 366, 388
+  orig: 366, 388
+  offset: 0, 0
+  index: -1
+
+zj_mianfei10.png
+size: 1011,1014
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gfs_particle_a_add_17
+  rotate: false
+  xy: 310, 325
+  size: 304, 379
+  orig: 304, 379
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_18
+  rotate: true
+  xy: 2, 13
+  size: 306, 381
+  orig: 306, 381
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_19
+  rotate: true
+  xy: 389, 706
+  size: 306, 383
+  orig: 306, 383
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_20
+  rotate: false
+  xy: 2, 321
+  size: 306, 383
+  orig: 306, 383
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_21
+  rotate: true
+  xy: 2, 706
+  size: 306, 385
+  orig: 306, 385
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_22
+  rotate: false
+  xy: 725, 2
+  size: 284, 351
+  orig: 284, 351
+  offset: 0, 0
+  index: -1
+gfs_particle_a_add_23
+  rotate: false
+  xy: 616, 355
+  size: 286, 349
+  orig: 286, 349
+  offset: 0, 0
+  index: -1
+gfs_vfx_b_screen_01
+  rotate: true
+  xy: 385, 3
+  size: 320, 338
+  orig: 320, 338
+  offset: 0, 0
+  index: -1

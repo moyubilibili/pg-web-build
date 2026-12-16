@@ -1,0 +1,323 @@
+
+mfxz_xzjm.png
+size: 994,941
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bs
+  rotate: false
+  xy: 2, 795
+  size: 327, 88
+  orig: 328, 89
+  offset: 0, 1
+  index: -1
+bs_msg
+  rotate: false
+  xy: 2, 885
+  size: 426, 54
+  orig: 426, 54
+  offset: 0, 0
+  index: -1
+fs
+  rotate: false
+  xy: 430, 872
+  size: 230, 67
+  orig: 230, 67
+  offset: 0, 0
+  index: -1
+fs_selection_particle_a_add_00
+  rotate: false
+  xy: 2, 576
+  size: 316, 217
+  orig: 316, 217
+  offset: 0, 0
+  index: -1
+fs_selection_particle_a_add_01
+  rotate: false
+  xy: 320, 533
+  size: 324, 245
+  orig: 324, 245
+  offset: 0, 0
+  index: -1
+fs_selection_vfx_b_screen
+  rotate: false
+  xy: 331, 780
+  size: 324, 90
+  orig: 324, 90
+  offset: 0, 0
+  index: -1
+fss_vfx_c_add_146
+  rotate: false
+  xy: 2, 328
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
+fss_vfx_c_add_147
+  rotate: false
+  xy: 250, 285
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
+fss_vfx_c_add_148
+  rotate: false
+  xy: 498, 250
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
+fss_vfx_c_add_149
+  rotate: false
+  xy: 746, 250
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
+fss_vfx_c_add_150
+  rotate: false
+  xy: 2, 80
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
+fss_vfx_c_add_151
+  rotate: false
+  xy: 250, 37
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
+fss_vfx_c_add_152
+  rotate: false
+  xy: 498, 2
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
+fss_vfx_c_add_153
+  rotate: false
+  xy: 746, 2
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
+fss_vfx_c_add_156
+  rotate: false
+  xy: 646, 498
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
+multiplier_x1x2x3x5
+  rotate: false
+  xy: 657, 746
+  size: 313, 110
+  orig: 313, 110
+  offset: 0, 0
+  index: -1
+red_0
+  rotate: true
+  xy: 779, 858
+  size: 81, 112
+  orig: 81, 112
+  offset: 0, 0
+  index: -1
+red_2
+  rotate: true
+  xy: 662, 864
+  size: 75, 115
+  orig: 75, 115
+  offset: 0, 0
+  index: -1
+
+mfxz_xzjm2.png
+size: 892,987
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bonus_select_bg
+  rotate: false
+  xy: 2, 2
+  size: 454, 983
+  orig: 454, 983
+  offset: 0, 0
+  index: -1
+bonus_select_bg_blur
+  rotate: false
+  xy: 458, 49
+  size: 432, 936
+  orig: 432, 936
+  offset: 0, 0
+  index: -1
+
+mfxz_xzjm3.png
+size: 1018,882
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fs_selection_particle_a_add_02
+  rotate: false
+  xy: 2, 357
+  size: 320, 275
+  orig: 320, 275
+  offset: 0, 0
+  index: -1
+fs_selection_particle_a_add_03
+  rotate: false
+  xy: 2, 52
+  size: 316, 303
+  orig: 316, 303
+  offset: 0, 0
+  index: -1
+fs_selection_particle_a_add_04
+  rotate: true
+  xy: 320, 2
+  size: 324, 333
+  orig: 324, 333
+  offset: 0, 0
+  index: -1
+fs_selection_particle_a_add_05
+  rotate: true
+  xy: 655, 2
+  size: 324, 361
+  orig: 324, 361
+  offset: 0, 0
+  index: -1
+fss_vfx_a_add
+  rotate: false
+  xy: 498, 630
+  size: 500, 250
+  orig: 500, 250
+  offset: 0, 0
+  index: -1
+fss_vfx_c_add_154
+  rotate: false
+  xy: 2, 634
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
+fss_vfx_c_add_155
+  rotate: false
+  xy: 250, 634
+  size: 246, 246
+  orig: 246, 246
+  offset: 0, 0
+  index: -1
+map_a_vfx_a_add
+  rotate: false
+  xy: 324, 328
+  size: 450, 300
+  orig: 450, 300
+  offset: 0, 0
+  index: -1
+
+mfxz_xzjm4.png
+size: 826,996
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fs_vfx_d
+  rotate: true
+  xy: 2, 354
+  size: 350, 750
+  orig: 350, 750
+  offset: 0, 0
+  index: -1
+map_b_vfx_a_add
+  rotate: false
+  xy: 2, 2
+  size: 410, 350
+  orig: 410, 350
+  offset: 0, 0
+  index: -1
+map_c_vfx_a_add
+  rotate: false
+  xy: 414, 22
+  size: 410, 330
+  orig: 410, 330
+  offset: 0, 0
+  index: -1
+select_board
+  rotate: false
+  xy: 2, 706
+  size: 756, 288
+  orig: 756, 288
+  offset: 0, 0
+  index: -1
+
+mfxz_xzjm5.png
+size: 799,801
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fs_selection_particle_a_add_09
+  rotate: false
+  xy: 473, 20
+  size: 324, 453
+  orig: 324, 453
+  offset: 0, 0
+  index: -1
+fs_selection_particle_a_add_10
+  rotate: false
+  xy: 2, 328
+  size: 324, 471
+  orig: 324, 471
+  offset: 0, 0
+  index: -1
+fs_selection_particle_a_add_12
+  rotate: true
+  xy: 2, 2
+  size: 324, 469
+  orig: 324, 469
+  offset: 0, 0
+  index: -1
+fs_selection_particle_a_add_13
+  rotate: true
+  xy: 328, 475
+  size: 324, 457
+  orig: 324, 457
+  offset: 0, 0
+  index: -1
+
+mfxz_xzjm6.png
+size: 980,783
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fs_selection_particle_a_add_06
+  rotate: true
+  xy: 2, 2
+  size: 324, 387
+  orig: 324, 387
+  offset: 0, 0
+  index: -1
+fs_selection_particle_a_add_07
+  rotate: false
+  xy: 654, 370
+  size: 324, 411
+  orig: 324, 411
+  offset: 0, 0
+  index: -1
+fs_selection_particle_a_add_08
+  rotate: false
+  xy: 328, 348
+  size: 324, 433
+  orig: 324, 433
+  offset: 0, 0
+  index: -1
+fs_selection_particle_a_add_11
+  rotate: false
+  xy: 2, 328
+  size: 324, 453
+  orig: 324, 453
+  offset: 0, 0
+  index: -1
+fs_selection_particle_a_add_14
+  rotate: true
+  xy: 391, 22
+  size: 324, 385
+  orig: 324, 385
+  offset: 0, 0
+  index: -1

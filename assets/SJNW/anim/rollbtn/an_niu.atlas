@@ -1,0 +1,243 @@
+
+an_niu.png
+size: 998,940
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sb_button
+  rotate: false
+  xy: 336, 642
+  size: 186, 186
+  orig: 186, 186
+  offset: 0, 0
+  index: -1
+sb_vfx_a_00
+  rotate: false
+  xy: 56, 862
+  size: 76, 76
+  orig: 76, 76
+  offset: 0, 0
+  index: -1
+sb_vfx_a_01
+  rotate: false
+  xy: 228, 852
+  size: 86, 86
+  orig: 86, 86
+  offset: 0, 0
+  index: -1
+sb_vfx_a_02
+  rotate: false
+  xy: 316, 844
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+sb_vfx_a_03
+  rotate: false
+  xy: 412, 834
+  size: 104, 104
+  orig: 104, 104
+  offset: 0, 0
+  index: -1
+sb_vfx_a_04
+  rotate: false
+  xy: 628, 830
+  size: 108, 108
+  orig: 108, 108
+  offset: 0, 0
+  index: -1
+sb_vfx_a_05
+  rotate: false
+  xy: 518, 830
+  size: 108, 108
+  orig: 108, 108
+  offset: 0, 0
+  index: -1
+sb_vfx_c_00
+  rotate: true
+  xy: 2, 906
+  size: 32, 52
+  orig: 32, 52
+  offset: 0, 0
+  index: -1
+sb_vfx_c_01
+  rotate: false
+  xy: 134, 856
+  size: 92, 82
+  orig: 92, 82
+  offset: 0, 0
+  index: -1
+sb_vfx_c_02
+  rotate: false
+  xy: 738, 830
+  size: 122, 108
+  orig: 122, 108
+  offset: 0, 0
+  index: -1
+sb_vfx_c_03
+  rotate: false
+  xy: 2, 718
+  size: 152, 136
+  orig: 152, 136
+  offset: 0, 0
+  index: -1
+sb_vfx_c_04
+  rotate: false
+  xy: 156, 678
+  size: 178, 164
+  orig: 178, 164
+  offset: 0, 0
+  index: -1
+sb_vfx_c_05
+  rotate: false
+  xy: 524, 640
+  size: 194, 188
+  orig: 194, 188
+  offset: 0, 0
+  index: -1
+sb_vfx_c_06
+  rotate: true
+  xy: 460, 2
+  size: 206, 208
+  orig: 206, 208
+  offset: 0, 0
+  index: -1
+sb_vfx_c_07
+  rotate: true
+  xy: 670, 2
+  size: 206, 226
+  orig: 206, 226
+  offset: 0, 0
+  index: -1
+sb_vfx_c_12
+  rotate: true
+  xy: 720, 610
+  size: 192, 228
+  orig: 192, 228
+  offset: 0, 0
+  index: -1
+sb_vfx_c_13
+  rotate: true
+  xy: 206, 444
+  size: 196, 224
+  orig: 196, 224
+  offset: 0, 0
+  index: -1
+sb_vfx_c_14
+  rotate: true
+  xy: 406, 242
+  size: 198, 228
+  orig: 198, 228
+  offset: 0, 0
+  index: -1
+sb_vfx_c_15
+  rotate: true
+  xy: 636, 210
+  size: 200, 234
+  orig: 200, 234
+  offset: 0, 0
+  index: -1
+sb_vfx_c_16
+  rotate: true
+  xy: 2, 42
+  size: 202, 230
+  orig: 202, 230
+  offset: 0, 0
+  index: -1
+sb_vfx_c_17
+  rotate: true
+  xy: 234, 36
+  size: 204, 224
+  orig: 204, 224
+  offset: 0, 0
+  index: -1
+sb_vfx_c_18
+  rotate: false
+  xy: 2, 482
+  size: 202, 194
+  orig: 202, 194
+  offset: 0, 0
+  index: -1
+sb_vfx_c_19
+  rotate: false
+  xy: 432, 442
+  size: 204, 196
+  orig: 204, 196
+  offset: 0, 0
+  index: -1
+sb_vfx_c_20
+  rotate: false
+  xy: 638, 412
+  size: 204, 196
+  orig: 204, 196
+  offset: 0, 0
+  index: -1
+sb_vfx_c_21
+  rotate: true
+  xy: 2, 276
+  size: 204, 196
+  orig: 204, 196
+  offset: 0, 0
+  index: -1
+sb_vfx_c_22
+  rotate: false
+  xy: 200, 246
+  size: 204, 196
+  orig: 204, 196
+  offset: 0, 0
+  index: -1
+wh_vfx_a_add
+  rotate: false
+  xy: 862, 804
+  size: 134, 134
+  orig: 134, 134
+  offset: 0, 0
+  index: -1
+
+an_niu2.png
+size: 755,465
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sb_vfx_b
+  rotate: false
+  xy: 2, 218
+  size: 245, 245
+  orig: 245, 245
+  offset: 0, 0
+  index: -1
+sb_vfx_c_08
+  rotate: false
+  xy: 545, 225
+  size: 208, 238
+  orig: 208, 238
+  offset: 0, 0
+  index: -1
+sb_vfx_c_09
+  rotate: true
+  xy: 487, 5
+  size: 218, 228
+  orig: 218, 228
+  offset: 0, 0
+  index: -1
+sb_vfx_c_10
+  rotate: false
+  xy: 2, 2
+  size: 228, 214
+  orig: 228, 214
+  offset: 0, 0
+  index: -1
+sb_vfx_c_11
+  rotate: false
+  xy: 249, 12
+  size: 236, 222
+  orig: 236, 222
+  offset: 0, 0
+  index: -1
+spin_hover_glow
+  rotate: false
+  xy: 249, 236
+  size: 294, 227
+  orig: 294, 227
+  offset: 0, 0
+  index: -1

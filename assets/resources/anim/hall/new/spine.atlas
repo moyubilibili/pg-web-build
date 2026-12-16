@@ -1,0 +1,251 @@
+
+spine.png
+size: 906,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+192029o5fvhq9zhfsq995x
+  rotate: false
+  xy: 2, 12
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ef/saoguang/saoguang_00
+  rotate: false
+  xy: 2, 6
+  size: 2, 4
+  orig: 200, 200
+  offset: 58, 111
+  index: -1
+ef/saoguang/saoguang_01
+  rotate: true
+  xy: 817, 32
+  size: 10, 16
+  orig: 200, 200
+  offset: 55, 100
+  index: -1
+ef/saoguang/saoguang_02
+  rotate: false
+  xy: 875, 22
+  size: 13, 26
+  orig: 200, 200
+  offset: 55, 91
+  index: -1
+ef/saoguang/saoguang_03
+  rotate: false
+  xy: 879, 100
+  size: 25, 40
+  orig: 200, 200
+  offset: 48, 84
+  index: -1
+ef/saoguang/saoguang_04
+  rotate: false
+  xy: 843, 94
+  size: 34, 46
+  orig: 200, 200
+  offset: 46, 81
+  index: -1
+ef/saoguang/saoguang_05
+  rotate: false
+  xy: 797, 92
+  size: 44, 48
+  orig: 200, 200
+  offset: 45, 80
+  index: -1
+ef/saoguang/saoguang_06
+  rotate: false
+  xy: 376, 8
+  size: 50, 56
+  orig: 200, 200
+  offset: 45, 75
+  index: -1
+ef/saoguang/saoguang_07
+  rotate: false
+  xy: 262, 3
+  size: 55, 58
+  orig: 200, 200
+  offset: 45, 74
+  index: -1
+ef/saoguang/saoguang_08
+  rotate: true
+  xy: 132, 2
+  size: 59, 64
+  orig: 200, 200
+  offset: 45, 74
+  index: -1
+ef/saoguang/saoguang_09
+  rotate: true
+  xy: 428, 2
+  size: 64, 67
+  orig: 200, 200
+  offset: 45, 74
+  index: -1
+ef/saoguang/saoguang_10
+  rotate: false
+  xy: 608, 72
+  size: 66, 68
+  orig: 200, 200
+  offset: 46, 74
+  index: -1
+ef/saoguang/saoguang_11
+  rotate: false
+  xy: 538, 71
+  size: 68, 69
+  orig: 200, 200
+  offset: 48, 74
+  index: -1
+ef/saoguang/saoguang_12
+  rotate: true
+  xy: 568, 3
+  size: 66, 69
+  orig: 200, 200
+  offset: 52, 74
+  index: -1
+ef/saoguang/saoguang_13
+  rotate: true
+  xy: 497, 2
+  size: 65, 69
+  orig: 200, 200
+  offset: 57, 74
+  index: -1
+ef/saoguang/saoguang_14
+  rotate: false
+  xy: 332, 66
+  size: 67, 74
+  orig: 200, 200
+  offset: 59, 69
+  index: -1
+ef/saoguang/saoguang_15
+  rotate: false
+  xy: 132, 63
+  size: 65, 77
+  orig: 200, 200
+  offset: 64, 65
+  index: -1
+ef/saoguang/saoguang_16
+  rotate: false
+  xy: 199, 63
+  size: 64, 77
+  orig: 200, 200
+  offset: 71, 64
+  index: -1
+ef/saoguang/saoguang_17
+  rotate: false
+  xy: 265, 64
+  size: 65, 76
+  orig: 200, 200
+  offset: 75, 63
+  index: -1
+ef/saoguang/saoguang_18
+  rotate: false
+  xy: 401, 68
+  size: 64, 72
+  orig: 200, 200
+  offset: 79, 63
+  index: -1
+ef/saoguang/saoguang_19
+  rotate: false
+  xy: 639, 2
+  size: 65, 68
+  orig: 200, 200
+  offset: 84, 63
+  index: -1
+ef/saoguang/saoguang_20
+  rotate: false
+  xy: 676, 74
+  size: 66, 66
+  orig: 200, 200
+  offset: 86, 64
+  index: -1
+ef/saoguang/saoguang_21
+  rotate: false
+  xy: 706, 8
+  size: 63, 64
+  orig: 200, 200
+  offset: 89, 65
+  index: -1
+ef/saoguang/saoguang_22
+  rotate: true
+  xy: 198, 2
+  size: 59, 62
+  orig: 200, 200
+  offset: 93, 67
+  index: -1
+ef/saoguang/saoguang_23
+  rotate: false
+  xy: 319, 2
+  size: 55, 60
+  orig: 200, 200
+  offset: 97, 69
+  index: -1
+ef/saoguang/saoguang_24
+  rotate: false
+  xy: 744, 85
+  size: 51, 55
+  orig: 200, 200
+  offset: 101, 74
+  index: -1
+ef/saoguang/saoguang_25
+  rotate: false
+  xy: 771, 31
+  size: 44, 52
+  orig: 200, 200
+  offset: 107, 75
+  index: -1
+ef/saoguang/saoguang_26
+  rotate: false
+  xy: 817, 44
+  size: 36, 46
+  orig: 200, 200
+  offset: 112, 78
+  index: -1
+ef/saoguang/saoguang_27
+  rotate: true
+  xy: 771, 2
+  size: 27, 37
+  orig: 200, 200
+  offset: 119, 82
+  index: -1
+ef/saoguang/saoguang_28
+  rotate: true
+  xy: 875, 5
+  size: 15, 24
+  orig: 200, 200
+  offset: 129, 94
+  index: -1
+ef/saoguang/saoguang_29
+  rotate: false
+  xy: 2, 3
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+newzi/e
+  rotate: true
+  xy: 810, 2
+  size: 27, 30
+  orig: 30, 32
+  offset: 2, 1
+  index: -1
+newzi/n
+  rotate: false
+  xy: 855, 50
+  size: 37, 42
+  orig: 43, 44
+  offset: 1, 1
+  index: -1
+newzi/w
+  rotate: true
+  xy: 842, 2
+  size: 40, 31
+  orig: 42, 33
+  offset: 1, 1
+  index: -1
+newzi/yuan
+  rotate: false
+  xy: 467, 69
+  size: 69, 71
+  orig: 73, 73
+  offset: 2, 1
+  index: -1

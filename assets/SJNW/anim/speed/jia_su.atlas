@@ -1,0 +1,633 @@
+
+jia_su.png
+size: 1003,986
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fs_vfx_a_00
+  rotate: false
+  xy: 2, 956
+  size: 88, 28
+  orig: 88, 28
+  offset: 0, 0
+  index: -1
+fs_vfx_a_01
+  rotate: false
+  xy: 92, 946
+  size: 112, 38
+  orig: 112, 38
+  offset: 0, 0
+  index: -1
+fs_vfx_a_02
+  rotate: false
+  xy: 206, 936
+  size: 124, 48
+  orig: 124, 48
+  offset: 0, 0
+  index: -1
+fs_vfx_a_03
+  rotate: false
+  xy: 332, 928
+  size: 124, 56
+  orig: 124, 56
+  offset: 0, 0
+  index: -1
+fs_vfx_a_04
+  rotate: false
+  xy: 458, 918
+  size: 134, 66
+  orig: 134, 66
+  offset: 0, 0
+  index: -1
+fs_vfx_a_05
+  rotate: false
+  xy: 594, 908
+  size: 134, 76
+  orig: 134, 76
+  offset: 0, 0
+  index: -1
+fs_vfx_a_06
+  rotate: false
+  xy: 2, 858
+  size: 154, 86
+  orig: 154, 86
+  offset: 0, 0
+  index: -1
+fs_vfx_a_07
+  rotate: false
+  xy: 158, 838
+  size: 156, 96
+  orig: 156, 96
+  offset: 0, 0
+  index: -1
+fs_vfx_a_08
+  rotate: false
+  xy: 544, 806
+  size: 160, 100
+  orig: 160, 100
+  offset: 0, 0
+  index: -1
+fs_vfx_a_09
+  rotate: false
+  xy: 2, 734
+  size: 164, 102
+  orig: 164, 102
+  offset: 0, 0
+  index: -1
+fs_vfx_a_10
+  rotate: false
+  xy: 168, 712
+  size: 168, 108
+  orig: 168, 108
+  offset: 0, 0
+  index: -1
+fs_vfx_a_11
+  rotate: false
+  xy: 338, 708
+  size: 172, 112
+  orig: 172, 112
+  offset: 0, 0
+  index: -1
+fs_vfx_a_12
+  rotate: false
+  xy: 442, 574
+  size: 176, 116
+  orig: 176, 116
+  offset: 0, 0
+  index: -1
+fs_vfx_a_13
+  rotate: false
+  xy: 620, 566
+  size: 180, 122
+  orig: 180, 122
+  offset: 0, 0
+  index: -1
+fs_vfx_a_14
+  rotate: false
+  xy: 802, 560
+  size: 182, 128
+  orig: 182, 128
+  offset: 0, 0
+  index: -1
+fs_vfx_a_15
+  rotate: false
+  xy: 2, 464
+  size: 186, 134
+  orig: 186, 134
+  offset: 0, 0
+  index: -1
+fs_vfx_a_16
+  rotate: false
+  xy: 423, 432
+  size: 190, 140
+  orig: 190, 140
+  offset: 0, 0
+  index: -1
+fs_vfx_a_21
+  rotate: false
+  xy: 512, 692
+  size: 208, 108
+  orig: 208, 108
+  offset: 0, 0
+  index: -1
+fs_vfx_a_22
+  rotate: false
+  xy: 722, 690
+  size: 212, 110
+  orig: 212, 110
+  offset: 0, 0
+  index: -1
+fs_vfx_a_23
+  rotate: false
+  xy: 224, 594
+  size: 216, 112
+  orig: 216, 112
+  offset: 0, 0
+  index: -1
+fs_vfx_a_24
+  rotate: false
+  xy: 2, 600
+  size: 220, 110
+  orig: 220, 110
+  offset: 0, 0
+  index: -1
+fs_vfx_a_25
+  rotate: false
+  xy: 706, 802
+  size: 224, 96
+  orig: 224, 96
+  offset: 0, 0
+  index: -1
+fs_vfx_a_26
+  rotate: false
+  xy: 316, 822
+  size: 226, 94
+  orig: 226, 94
+  offset: 0, 0
+  index: -1
+fs_vfx_a_27
+  rotate: false
+  xy: 730, 900
+  size: 230, 84
+  orig: 230, 84
+  offset: 0, 0
+  index: -1
+fs_vfx_b_00
+  rotate: true
+  xy: 2, 44
+  size: 140, 217
+  orig: 140, 217
+  offset: 0, 0
+  index: -1
+fs_vfx_b_01
+  rotate: true
+  xy: 221, 10
+  size: 142, 195
+  orig: 142, 195
+  offset: 0, 0
+  index: -1
+fs_vfx_b_02
+  rotate: true
+  xy: 719, 243
+  size: 138, 199
+  orig: 138, 199
+  offset: 0, 0
+  index: -1
+fs_vfx_b_03
+  rotate: true
+  xy: 418, 2
+  size: 142, 193
+  orig: 142, 193
+  offset: 0, 0
+  index: -1
+fs_vfx_b_10
+  rotate: true
+  xy: 2, 186
+  size: 138, 225
+  orig: 138, 225
+  offset: 0, 0
+  index: -1
+fs_vfx_b_13
+  rotate: true
+  xy: 229, 154
+  size: 138, 235
+  orig: 138, 235
+  offset: 0, 0
+  index: -1
+fs_vfx_b_15
+  rotate: true
+  xy: 466, 146
+  size: 138, 243
+  orig: 138, 243
+  offset: 0, 0
+  index: -1
+fs_vfx_b_16
+  rotate: true
+  xy: 2, 326
+  size: 136, 249
+  orig: 136, 249
+  offset: 0, 0
+  index: -1
+fs_vfx_b_17
+  rotate: true
+  xy: 190, 464
+  size: 128, 231
+  orig: 128, 231
+  offset: 0, 0
+  index: -1
+fs_vfx_b_18
+  rotate: true
+  xy: 615, 424
+  size: 134, 235
+  orig: 134, 235
+  offset: 0, 0
+  index: -1
+fs_vfx_b_19
+  rotate: true
+  xy: 253, 294
+  size: 136, 227
+  orig: 136, 227
+  offset: 0, 0
+  index: -1
+fs_vfx_b_21
+  rotate: true
+  xy: 482, 286
+  size: 136, 235
+  orig: 136, 235
+  offset: 0, 0
+  index: -1
+fs_vfx_b_23
+  rotate: true
+  xy: 711, 103
+  size: 138, 213
+  orig: 138, 213
+  offset: 0, 0
+  index: -1
+fs_vfx_e_00
+  rotate: true
+  xy: 852, 383
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+
+jia_su2.png
+size: 1020,904
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fs_vfx_a_17
+  rotate: false
+  xy: 647, 612
+  size: 194, 146
+  orig: 194, 146
+  offset: 0, 0
+  index: -1
+fs_vfx_b_04
+  rotate: true
+  xy: 738, 2
+  size: 152, 191
+  orig: 152, 191
+  offset: 0, 0
+  index: -1
+fs_vfx_b_05
+  rotate: true
+  xy: 2, 614
+  size: 144, 195
+  orig: 144, 195
+  offset: 0, 0
+  index: -1
+fs_vfx_b_06
+  rotate: true
+  xy: 2, 464
+  size: 148, 199
+  orig: 148, 199
+  offset: 0, 0
+  index: -1
+fs_vfx_b_07
+  rotate: true
+  xy: 533, 4
+  size: 150, 203
+  orig: 150, 203
+  offset: 0, 0
+  index: -1
+fs_vfx_b_08
+  rotate: true
+  xy: 199, 614
+  size: 144, 205
+  orig: 144, 205
+  offset: 0, 0
+  index: -1
+fs_vfx_b_09
+  rotate: true
+  xy: 2, 760
+  size: 142, 219
+  orig: 142, 219
+  offset: 0, 0
+  index: -1
+fs_vfx_b_11
+  rotate: true
+  xy: 223, 760
+  size: 142, 225
+  orig: 142, 225
+  offset: 0, 0
+  index: -1
+fs_vfx_b_12
+  rotate: true
+  xy: 203, 464
+  size: 148, 229
+  orig: 148, 229
+  offset: 0, 0
+  index: -1
+fs_vfx_b_14
+  rotate: true
+  xy: 406, 614
+  size: 144, 239
+  orig: 144, 239
+  offset: 0, 0
+  index: -1
+fs_vfx_b_20
+  rotate: true
+  xy: 450, 760
+  size: 142, 229
+  orig: 142, 229
+  offset: 0, 0
+  index: -1
+fs_vfx_b_22
+  rotate: true
+  xy: 681, 760
+  size: 142, 209
+  orig: 142, 209
+  offset: 0, 0
+  index: -1
+fs_vfx_e_01
+  rotate: false
+  xy: 843, 609
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+fs_vfx_e_02
+  rotate: false
+  xy: 434, 463
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+fs_vfx_e_03
+  rotate: false
+  xy: 611, 461
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+fs_vfx_e_04
+  rotate: false
+  xy: 788, 458
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+fs_vfx_e_05
+  rotate: false
+  xy: 2, 313
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+fs_vfx_e_06
+  rotate: false
+  xy: 179, 313
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+fs_vfx_e_07
+  rotate: false
+  xy: 356, 312
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+fs_vfx_e_08
+  rotate: false
+  xy: 533, 310
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+fs_vfx_e_09
+  rotate: false
+  xy: 710, 307
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+fs_vfx_e_10
+  rotate: false
+  xy: 2, 162
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+fs_vfx_e_11
+  rotate: false
+  xy: 179, 162
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+fs_vfx_e_12
+  rotate: false
+  xy: 356, 161
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+fs_vfx_e_13
+  rotate: false
+  xy: 533, 159
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+fs_vfx_e_14
+  rotate: false
+  xy: 710, 156
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+fs_vfx_e_15
+  rotate: false
+  xy: 2, 11
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+fs_vfx_e_16
+  rotate: false
+  xy: 179, 11
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+fs_vfx_e_17
+  rotate: false
+  xy: 356, 10
+  size: 175, 149
+  orig: 175, 149
+  offset: 0, 0
+  index: -1
+
+jia_su3.png
+size: 908,996
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fs_vfx_a_18
+  rotate: false
+  xy: 2, 840
+  size: 198, 154
+  orig: 198, 154
+  offset: 0, 0
+  index: -1
+fs_vfx_a_19
+  rotate: false
+  xy: 410, 834
+  size: 200, 160
+  orig: 200, 160
+  offset: 0, 0
+  index: -1
+fs_vfx_a_20
+  rotate: false
+  xy: 202, 836
+  size: 206, 158
+  orig: 206, 158
+  offset: 0, 0
+  index: -1
+fs_vfx_c_00
+  rotate: true
+  xy: 612, 788
+  size: 206, 294
+  orig: 206, 294
+  offset: 0, 0
+  index: -1
+fs_vfx_c_01
+  rotate: true
+  xy: 2, 628
+  size: 206, 294
+  orig: 206, 294
+  offset: 0, 0
+  index: -1
+fs_vfx_c_02
+  rotate: true
+  xy: 298, 626
+  size: 206, 294
+  orig: 206, 294
+  offset: 0, 0
+  index: -1
+fs_vfx_c_03
+  rotate: true
+  xy: 594, 580
+  size: 206, 294
+  orig: 206, 294
+  offset: 0, 0
+  index: -1
+fs_vfx_c_04
+  rotate: true
+  xy: 2, 420
+  size: 206, 294
+  orig: 206, 294
+  offset: 0, 0
+  index: -1
+fs_vfx_c_05
+  rotate: true
+  xy: 298, 418
+  size: 206, 294
+  orig: 206, 294
+  offset: 0, 0
+  index: -1
+fs_vfx_c_06
+  rotate: true
+  xy: 594, 372
+  size: 206, 294
+  orig: 206, 294
+  offset: 0, 0
+  index: -1
+fs_vfx_c_07
+  rotate: true
+  xy: 2, 212
+  size: 206, 294
+  orig: 206, 294
+  offset: 0, 0
+  index: -1
+fs_vfx_c_08
+  rotate: true
+  xy: 298, 210
+  size: 206, 294
+  orig: 206, 294
+  offset: 0, 0
+  index: -1
+fs_vfx_c_09
+  rotate: true
+  xy: 594, 164
+  size: 206, 294
+  orig: 206, 294
+  offset: 0, 0
+  index: -1
+fs_vfx_c_10
+  rotate: true
+  xy: 2, 4
+  size: 206, 294
+  orig: 206, 294
+  offset: 0, 0
+  index: -1
+fs_vfx_c_11
+  rotate: true
+  xy: 298, 2
+  size: 206, 294
+  orig: 206, 294
+  offset: 0, 0
+  index: -1
+
+jia_su4.png
+size: 962,562
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fs_vfx_c_12
+  rotate: true
+  xy: 2, 2
+  size: 206, 294
+  orig: 206, 294
+  offset: 0, 0
+  index: -1
+fs_vfx_c_13
+  rotate: false
+  xy: 754, 266
+  size: 206, 294
+  orig: 206, 294
+  offset: 0, 0
+  index: -1
+fs_vfx_c_14
+  rotate: true
+  xy: 298, 2
+  size: 206, 294
+  orig: 206, 294
+  offset: 0, 0
+  index: -1
+fs_vfx_c_15
+  rotate: true
+  xy: 594, 2
+  size: 206, 294
+  orig: 206, 294
+  offset: 0, 0
+  index: -1
+fs_vfx_d
+  rotate: true
+  xy: 2, 210
+  size: 350, 750
+  orig: 350, 750
+  offset: 0, 0
+  index: -1

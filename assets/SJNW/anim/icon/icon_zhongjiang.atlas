@@ -1,0 +1,355 @@
+
+icon_zhongjiang.png
+size: 1024,1015
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wh_vfx_a_add
+  rotate: false
+  xy: 864, 688
+  size: 134, 134
+  orig: 134, 134
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_00
+  rotate: false
+  xy: 2, 494
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_01
+  rotate: false
+  xy: 2, 324
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_02
+  rotate: false
+  xy: 2, 154
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_03
+  rotate: false
+  xy: 371, 845
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_04
+  rotate: false
+  xy: 541, 845
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_05
+  rotate: false
+  xy: 711, 845
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_06
+  rotate: false
+  xy: 172, 301
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_07
+  rotate: false
+  xy: 172, 131
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_08
+  rotate: false
+  xy: 184, 674
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_09
+  rotate: false
+  xy: 354, 675
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_10
+  rotate: false
+  xy: 524, 675
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_11
+  rotate: false
+  xy: 694, 675
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_12
+  rotate: false
+  xy: 391, 505
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_13
+  rotate: false
+  xy: 561, 505
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_14
+  rotate: false
+  xy: 731, 505
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_15
+  rotate: false
+  xy: 342, 317
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_16
+  rotate: false
+  xy: 342, 147
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_b_add_17
+  rotate: false
+  xy: 512, 335
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1
+wh_vfx_c_add_00
+  rotate: false
+  xy: 938, 478
+  size: 84, 84
+  orig: 84, 84
+  offset: 0, 0
+  index: -1
+wh_vfx_d_screen_00
+  rotate: false
+  xy: 677, 173
+  size: 74, 74
+  orig: 74, 74
+  offset: 0, 0
+  index: -1
+wh_vfx_d_screen_01
+  rotate: false
+  xy: 938, 394
+  size: 80, 82
+  orig: 80, 82
+  offset: 0, 0
+  index: -1
+wh_vfx_d_screen_03
+  rotate: true
+  xy: 920, 185
+  size: 92, 96
+  orig: 92, 96
+  offset: 0, 0
+  index: -1
+wh_vfx_d_screen_04
+  rotate: true
+  xy: 920, 279
+  size: 98, 102
+  orig: 98, 102
+  offset: 0, 0
+  index: -1
+wh_vfx_d_screen_06
+  rotate: false
+  xy: 836, 73
+  size: 108, 110
+  orig: 108, 110
+  offset: 0, 0
+  index: -1
+wh_vfx_d_screen_07
+  rotate: false
+  xy: 804, 253
+  size: 114, 116
+  orig: 114, 116
+  offset: 0, 0
+  index: -1
+wh_vfx_d_screen_08
+  rotate: false
+  xy: 596, 49
+  size: 118, 120
+  orig: 118, 120
+  offset: 0, 0
+  index: -1
+wh_vfx_d_screen_09
+  rotate: false
+  xy: 814, 379
+  size: 122, 124
+  orig: 122, 124
+  offset: 0, 0
+  index: -1
+wh_vfx_d_screen_10
+  rotate: true
+  xy: 342, 19
+  size: 126, 130
+  orig: 126, 130
+  offset: 0, 0
+  index: -1
+wh_vfx_d_screen_11
+  rotate: false
+  xy: 682, 371
+  size: 130, 132
+  orig: 130, 132
+  offset: 0, 0
+  index: -1
+wh_vfx_e_normal_00
+  rotate: false
+  xy: 2, 2
+  size: 145, 150
+  orig: 151, 157
+  offset: 5, 1
+  index: -1
+wh_vfx_e_normal_01
+  rotate: false
+  xy: 512, 171
+  size: 163, 162
+  orig: 169, 169
+  offset: 5, 3
+  index: -1
+wh_vfx_e_normal_02
+  rotate: true
+  xy: 195, 849
+  size: 164, 174
+  orig: 171, 179
+  offset: 6, 2
+  index: -1
+wh_vfx_e_normal_03
+  rotate: false
+  xy: 2, 664
+  size: 180, 178
+  orig: 187, 185
+  offset: 4, 4
+  index: -1
+wh_vfx_e_normal_04
+  rotate: false
+  xy: 2, 844
+  size: 191, 169
+  orig: 197, 175
+  offset: 3, 4
+  index: -1
+wh_vfx_e_normal_05
+  rotate: true
+  xy: 172, 471
+  size: 191, 117
+  orig: 199, 161
+  offset: 3, 39
+  index: -1
+wh_vfx_e_normal_06
+  rotate: true
+  xy: 881, 824
+  size: 189, 124
+  orig: 193, 129
+  offset: 2, 1
+  index: -1
+wh_vfx_e_normal_07
+  rotate: false
+  xy: 149, 37
+  size: 191, 92
+  orig: 199, 107
+  offset: 4, 9
+  index: -1
+wh_vfx_e_normal_08
+  rotate: true
+  xy: 291, 487
+  size: 185, 98
+  orig: 193, 107
+  offset: 6, 1
+  index: -1
+wh_vfx_f_add_00
+  rotate: false
+  xy: 901, 564
+  size: 120, 122
+  orig: 120, 122
+  offset: 0, 0
+  index: -1
+wh_vfx_f_add_01
+  rotate: false
+  xy: 474, 23
+  size: 120, 122
+  orig: 120, 122
+  offset: 0, 0
+  index: -1
+wh_vfx_f_add_02
+  rotate: false
+  xy: 682, 249
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+wh_vfx_f_add_03
+  rotate: false
+  xy: 716, 53
+  size: 118, 118
+  orig: 118, 118
+  offset: 0, 0
+  index: -1
+
+icon_zhongjiang2.png
+size: 304,196
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wh_vfx_c_add_01
+  rotate: false
+  xy: 216, 18
+  size: 86, 86
+  orig: 86, 86
+  offset: 0, 0
+  index: -1
+wh_vfx_c_add_02
+  rotate: false
+  xy: 2, 2
+  size: 86, 86
+  orig: 86, 86
+  offset: 0, 0
+  index: -1
+wh_vfx_c_add_03
+  rotate: false
+  xy: 90, 2
+  size: 86, 86
+  orig: 86, 86
+  offset: 0, 0
+  index: -1
+wh_vfx_d_screen_02
+  rotate: false
+  xy: 216, 106
+  size: 86, 88
+  orig: 86, 88
+  offset: 0, 0
+  index: -1
+wh_vfx_d_screen_05
+  rotate: true
+  xy: 2, 90
+  size: 104, 106
+  orig: 104, 106
+  offset: 0, 0
+  index: -1
+wh_vfx_f_add_04
+  rotate: false
+  xy: 110, 90
+  size: 104, 104
+  orig: 104, 104
+  offset: 0, 0
+  index: -1

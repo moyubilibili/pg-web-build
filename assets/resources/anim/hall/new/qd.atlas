@@ -1,0 +1,20 @@
+
+qd.png
+size: 117,86
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+rwxt_rkbook1
+  rotate: true
+  xy: 64, 12
+  size: 72, 51
+  orig: 79, 57
+  offset: 4, 5
+  index: -1
+rwxt_rkbook2
+  rotate: true
+  xy: 2, 2
+  size: 82, 60
+  orig: 86, 65
+  offset: 2, 3
+  index: -1

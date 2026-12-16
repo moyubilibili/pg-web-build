@@ -1,0 +1,76 @@
+
+zhuan-pan.png
+size: 468,222
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/01
+  rotate: true
+  xy: 2, 2
+  size: 39, 36
+  orig: 40, 38
+  offset: 1, 1
+  index: -1
+image/02
+  rotate: false
+  xy: 86, 7
+  size: 40, 34
+  orig: 42, 35
+  offset: 1, 0
+  index: -1
+image/03
+  rotate: false
+  xy: 40, 6
+  size: 44, 35
+  orig: 46, 36
+  offset: 1, 0
+  index: -1
+image/04
+  rotate: true
+  xy: 280, 28
+  size: 42, 36
+  orig: 43, 36
+  offset: 1, 0
+  index: -1
+image/05
+  rotate: false
+  xy: 227, 22
+  size: 51, 48
+  orig: 52, 49
+  offset: 1, 1
+  index: -1
+image/zhuan-pan-01
+  rotate: false
+  xy: 2, 43
+  size: 167, 177
+  orig: 176, 179
+  offset: 7, 1
+  index: -1
+image/zhuan-pan-02
+  rotate: false
+  xy: 321, 75
+  size: 145, 145
+  orig: 145, 145
+  offset: 0, 0
+  index: -1
+image/zhuan-pan-03
+  rotate: false
+  xy: 171, 16
+  size: 54, 54
+  orig: 56, 55
+  offset: 1, 0
+  index: -1
+image/zhuan-pan-04
+  rotate: true
+  xy: 321, 3
+  size: 70, 136
+  orig: 82, 139
+  offset: 11, 2
+  index: -1
+image/zhuan-pan-05
+  rotate: false
+  xy: 171, 72
+  size: 148, 148
+  orig: 150, 150
+  offset: 1, 1
+  index: -1
